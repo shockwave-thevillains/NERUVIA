@@ -19,6 +19,6 @@ header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.92);backdro
 main{max-width:1120px;margin:0 auto;padding:clamp(40px,6vw,72px) clamp(20px,5vw,40px) 96px}
 .eyebrow{font-family:var(--f-mono);font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink)}
 .eyebrow::before{content:"";display:inline-block;width:9px;height:9px;background:var(--cyan);margin-right:10px;vertical-align:baseline}
-h1{font-size:clamp(38px,6vw,68px);line-height:1.02;letter-spacing:-.035em;margin:14px 0 16px;max-width:16ch}
+h1{font-size:clamp(38px,6vw,68px);line-height:1.02;letter-spacing:-.035em;margin:14px 0 16px;max-width:16ch;text-wrap:balance}
 .lead{font-size:18px;color:var(--muted);max-width:58ch}
 .note{margin-top:20px;display:inline-block;font-size:14px;color:var(--muted);border:1px dashed var(--line);border-radius:12px;padding:10px 14px}

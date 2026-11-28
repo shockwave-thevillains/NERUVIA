@@ -13,6 +13,8 @@
 .msg.err{color:var(--bad)}
 .msg.ok{color:var(--ok)}
 .head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
+.head>div{flex:1 1 260px;min-width:0}
+#p-email{overflow-wrap:anywhere}
 .stats{margin:32px 0 8px;display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
 .stat{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px 20px}
 .stat b{display:block;font-family:var(--f-pixel);font-size:clamp(22px,3vw,32px);font-weight:400;color:var(--ink);line-height:1.2}
@@ -20,15 +22,17 @@
 .blok{margin-top:28px;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:22px}
 .blok h2{font-size:20px;line-height:1.25;letter-spacing:-.01em}
 .sub{font-size:14px;color:var(--muted);margin-top:2px}
-.chart{margin-top:14px}
-.chart svg{display:block;width:100%;height:auto}
+.chart{margin-top:14px;overflow-x:auto}
+.chart svg{display:block;width:100%;min-width:480px;height:auto}
+.chart:focus-visible,.tw:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
 .chart .bar{fill:var(--ink)}
 .chart .bar.ini{fill:var(--cyan);stroke:var(--ink);stroke-width:1}
 .chart .nol{fill:var(--line)}
 .chart text{font:400 16px var(--f-mono);fill:var(--ink)}
 .chart text.tgl{fill:var(--muted)}
 .rows{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:10px}
-.rows li{display:grid;grid-template-columns:minmax(110px,180px) 1fr auto;gap:12px;align-items:center;font-size:15px}
+.rows li{display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr) auto;gap:12px;align-items:center;font-size:15px}
+.rows li>span{min-width:0;overflow-wrap:anywhere}
 .rows svg{display:block;width:100%;height:10px}
 .rows .bg{fill:#fff;stroke:var(--line)}
 .rows .fg{fill:var(--ink)}
@@ -38,11 +42,12 @@ table{width:100%;border-collapse:collapse;font-size:14px}
 th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
 th{font-family:var(--f-mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:400}
 td.kosong{color:var(--muted);white-space:normal}
+#t-baru td:nth-child(2){white-space:normal;overflow-wrap:anywhere;min-width:140px}
 .next{margin-top:28px;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
 .soon{border:1px dashed var(--line);border-radius:20px;padding:18px 20px}
 .soon h2{font-size:18px;line-height:1.25;letter-spacing:-.01em;margin-bottom:6px}
 .soon p{font-size:14px;color:var(--muted)}
-@media (max-width:520px){.rows li{grid-template-columns:1fr auto}.rows svg{grid-column:1/-1;grid-row:2}}
+@media (max-width:520px){.rows li{grid-template-columns:minmax(0,1fr) auto}.rows svg{grid-column:1/-1;grid-row:2}}
 .editor{margin-top:18px;display:grid;gap:10px}
 .editor label,.unggah label{font-family:var(--f-mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
 .editor input,.editor textarea,.unggah input[type=file]{width:100%;border-radius:12px;border:1px solid var(--line);background:#fff;color:var(--ink);padding:10px 14px;font:400 16px var(--f-main)}

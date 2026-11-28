@@ -96,17 +96,22 @@
   function ambilJson(path) { return ambil(path).then(function (r) { return r.json(); }); }
   function jumlahOk(x) { return typeof x === 'number' && isFinite(x) && x >= 0 && Math.floor(x) === x && x < 1e9; }
 
+  /* Label di atas batang selebar satu slot (40 satuan viewBox): angka besar disingkat supaya tidak saling menimpa. */
+  function angkaRingkas(v) { return v < 10000 ? String(v) : v < 1e6 ? Math.floor(v / 1000) + 'k' : Math.floor(v / 1e6) + 'jt'; }
   function gambarHari(petaHari) {
     var n = 14, W = 560, H = 176, alas = 142, tinggi = 112, slot = W / n, lebar = 26, nilai = [], tanggal = [], maks = 1, jumlah = 0, i;
     for (i = n - 1; i >= 0; i--) { var tg = tglWib(i), v = petaHari[tg] || 0; tanggal.push(tg); nilai.push(v); jumlah += v; if (v > maks) maks = v; }
     var g = svg('svg', { viewBox: '0 0 ' + W + ' ' + H, role: 'img', 'aria-label': 'Grafik batang pendaftar per hari, 14 hari terakhir. Total ' + jumlah + ', hari ini ' + nilai[n - 1] + '.' });
     for (i = 0; i < n; i++) {
       var x = i * slot + (slot - lebar) / 2, h = nilai[i] ? Math.max(3, nilai[i] / maks * tinggi) : 2;
-      g.appendChild(svg('rect', { x: x, y: alas - h, width: lebar, height: h, rx: 3, 'class': nilai[i] ? (i === n - 1 ? 'bar ini' : 'bar') : 'nol' }));
-      if (nilai[i]) g.appendChild(svg('text', { x: x + lebar / 2, y: alas - h - 6, 'text-anchor': 'middle' }, String(nilai[i])));
+      var batang = svg('rect', { x: x, y: alas - h, width: lebar, height: h, rx: 3, 'class': nilai[i] ? (i === n - 1 ? 'bar ini' : 'bar') : 'nol' });
+      batang.appendChild(svg('title', {}, tanggal[i] + ': ' + nilai[i]));                       /* angka utuh saat disorot */
+      g.appendChild(batang);
+      if (nilai[i]) g.appendChild(svg('text', { x: x + lebar / 2, y: alas - h - 6, 'text-anchor': 'middle' }, angkaRingkas(nilai[i])));
       g.appendChild(svg('text', { x: x + lebar / 2, y: alas + 18, 'text-anchor': 'middle', 'class': 'tgl' }, tanggal[i].slice(8)));
     }
     cHari.textContent = ''; cHari.appendChild(g);
+    cHari.scrollLeft = cHari.scrollWidth;                     /* di layar sempit hari ini (paling kanan) langsung terlihat */
     return nilai;
   }
   function gambarJalur(baris) {

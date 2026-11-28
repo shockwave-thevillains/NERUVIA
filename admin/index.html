@@ -51,7 +51,7 @@
     <section class="blok" aria-labelledby="h-hari">
       <h2 id="h-hari">Pendaftar per hari</h2>
       <p class="sub">14 hari terakhir, menurut tanggal WIB. Batang cyan adalah hari ini.</p>
-      <div id="c-hari" class="chart"></div>
+      <div id="c-hari" class="chart" tabindex="0" role="region" aria-label="Grafik pendaftar per hari, bisa digeser ke samping"></div>
     </section>
 
     <section class="blok" aria-labelledby="h-jalur">
@@ -65,7 +65,7 @@
         <div><h2 id="h-baru">Pendaftar terbaru</h2><p class="sub">10 terakhir, email disamarkan.</p></div>
         <button type="button" class="f" id="b-csv">Unduh semua (CSV)</button>
       </div>
-      <div class="tw"><table id="t-baru">
+      <div class="tw" tabindex="0" role="region" aria-label="Tabel pendaftar terbaru, bisa digeser ke samping"><table id="t-baru">
         <caption class="sr">Sepuluh pendaftar waitlist terbaru</caption>
         <thead><tr><th scope="col">Waktu (WIB)</th><th scope="col">Nama</th><th scope="col">Email</th><th scope="col">Level</th></tr></thead>
         <tbody></tbody>
