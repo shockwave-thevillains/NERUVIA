@@ -194,6 +194,7 @@ Kode keluar seragam di alat gerbang: 0 lulus, 1 gagal, 2 lulus tetapi uji browse
 | `tools/uji-gerak.mjs` | Saat animasi atau transisi berubah | Perilaku "kurangi gerak" di tujuh halaman |
 | `tools/uji-404.mjs` | Saat `404.html` atau jangkar `#waitlist-d` berubah | Halaman 404: rujukan, meta CSP, alamat tidak dipantulkan, peniruan Vercel dan GitHub Pages |
 | `tools/uji-tautan-belajar.mjs` | Saat `#modul-d`, tautan ke Ruang Belajar, atau transisi antarbagian berubah | Tautan landing ke Ruang Belajar: tujuan, atribut, gaya, area ketuk, keyboard, tanpa JavaScript, subfolder |
+| `tools/uji-tautan.mjs` | Saat halaman, tautan, `id` tujuan, aset yang dirujuk, menu, pengalihan, atau skrip gulir jangkar berubah | Semua tautan internal statis dan diklik di browser, pendaratan jangkar landing, subfolder, daftar tautan eksternal |
 | `tools/uji-viewport.mjs` | Saat tata letak, gaya, atau teks halaman mana pun berubah | Tujuh halaman pada lima lebar: teks keluar, terpotong, menimpa, tertutup, hilang; gulir samping; area ketuk; huruf kecil; tidak memeriksa CSP |
 | `tools/uji-keyboard.mjs` | Saat elemen interaktif, gaya fokus, header, menu, form, soal, atau galeri berubah | Urutan Tab, cincin fokus, fokus tertutup, perilaku keyboard, masukan jahat |
 | `tools/uji-latihan-interaktif.mjs`, `tools/uji-lanjut-belajar.mjs`, `tools/uji-impor-progres.mjs` | Saat bagian terkait berubah | Latihan interaktif, tombol Lanjut, impor progres (data rusak dan payload jahat) |

@@ -1,0 +1,1026 @@
+{
+ "diperiksa": "Minggu 29 November 2026 sekitar 04:08-04:14 WIB (kegiatan D2)",
+ "catatan": "\"ada\" berarti halaman atau pelajaran tercantum di katalog Claude Academy; isinya tidak dibandingkan dengan klaim di dokumen. \"belum_terverifikasi\" dan \"belum_diperiksa\" tidak berarti rusak.",
+ "tautan": {
+  "https://academy.claude.com/courses": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://academy.claude.com/courses/ai-capabilities-and-limitations/how-ai-gets-its-character": {
+   "status": "ada",
+   "cara": "konektor Claude_Academy (hanya membaca)"
+  },
+  "https://academy.claude.com/courses/ai-capabilities-and-limitations/knowledge": {
+   "status": "ada",
+   "cara": "konektor Claude_Academy (hanya membaca)"
+  },
+  "https://academy.claude.com/courses/ai-capabilities-and-limitations/next-token-prediction": {
+   "status": "ada",
+   "cara": "konektor Claude_Academy (hanya membaca)"
+  },
+  "https://academy.claude.com/courses/ai-capabilities-and-limitations/steerability": {
+   "status": "ada",
+   "cara": "konektor Claude_Academy (hanya membaca)"
+  },
+  "https://academy.claude.com/courses/ai-capabilities-and-limitations/try-it-out-y02xgkpa6wa7": {
+   "status": "ada",
+   "cara": "konektor Claude_Academy (hanya membaca)"
+  },
+  "https://academy.claude.com/courses/ai-capabilities-and-limitations/what-we-mean-by-ai": {
+   "status": "ada",
+   "cara": "konektor Claude_Academy (hanya membaca)"
+  },
+  "https://academy.claude.com/courses/ai-capabilities-and-limitations/working-memory": {
+   "status": "ada",
+   "cara": "konektor Claude_Academy (hanya membaca)"
+  },
+  "https://academy.claude.com/courses/ai-fluency-for-builders/stand-behind-what-you-build": {
+   "status": "ada",
+   "cara": "konektor Claude_Academy (hanya membaca)"
+  },
+  "https://academy.claude.com/courses/ai-fluency-for-creative-work/delegation-and-diligence": {
+   "status": "ada",
+   "cara": "konektor Claude_Academy (hanya membaca)"
+  },
+  "https://academy.claude.com/courses/ai-fluency-for-creative-work/the-creative-value-lens": {
+   "status": "ada",
+   "cara": "konektor Claude_Academy (hanya membaca)"
+  },
+  "https://academy.claude.com/courses/ai-fluency-for-nonprofits/data-analysis-with-ai": {
+   "status": "ada",
+   "cara": "konektor Claude_Academy (hanya membaca)"
+  },
+  "https://academy.claude.com/courses/ai-fluency-for-nonprofits/researching-with-ai": {
+   "status": "ada",
+   "cara": "konektor Claude_Academy (hanya membaca)"
+  },
+  "https://academy.claude.com/courses/ai-fluency-for-nonprofits/understanding-privacy-and-data": {
+   "status": "ada",
+   "cara": "konektor Claude_Academy (hanya membaca)"
+  },
+  "https://academy.claude.com/courses/ai-fluency-for-nonprofits/workflow-augmentation": {
+   "status": "ada",
+   "cara": "konektor Claude_Academy (hanya membaca)"
+  },
+  "https://academy.claude.com/courses/ai-fluency-for-nonprofits/writing-with-ai": {
+   "status": "ada",
+   "cara": "konektor Claude_Academy (hanya membaca)"
+  },
+  "https://academy.claude.com/courses/ai-fluency-for-small-businesses/ai-capabilities-and-limits": {
+   "status": "ada",
+   "cara": "konektor Claude_Academy (hanya membaca)"
+  },
+  "https://academy.claude.com/courses/ai-fluency-for-small-businesses/researching-with-ai": {
+   "status": "ada",
+   "cara": "konektor Claude_Academy (hanya membaca)"
+  },
+  "https://academy.claude.com/courses/ai-fluency-for-small-businesses/tying-it-all-together": {
+   "status": "ada",
+   "cara": "konektor Claude_Academy (hanya membaca)"
+  },
+  "https://academy.claude.com/courses/ai-fluency-for-small-businesses/using-data-with-ai": {
+   "status": "ada",
+   "cara": "konektor Claude_Academy (hanya membaca)"
+  },
+  "https://academy.claude.com/courses/ai-fluency-for-students/ai-as-a-learning-partner": {
+   "status": "ada",
+   "cara": "konektor Claude_Academy (hanya membaca)"
+  },
+  "https://academy.claude.com/courses/ai-fluency-for-students/ai-fluency-framework": {
+   "status": "ada",
+   "cara": "konektor Claude_Academy (hanya membaca)"
+  },
+  "https://academy.claude.com/courses/ai-fluency-for-students/being-the-human-in-the-loop": {
+   "status": "ada",
+   "cara": "konektor Claude_Academy (hanya membaca)"
+  },
+  "https://academy.claude.com/courses/ai-fluency-framework-foundations": {
+   "status": "ada",
+   "cara": "konektor Claude_Academy (hanya membaca)"
+  },
+  "https://academy.claude.com/courses/ai-fluency-framework-foundations/a-closer-look-at-delegation": {
+   "status": "ada",
+   "cara": "konektor Claude_Academy (hanya membaca)"
+  },
+  "https://academy.claude.com/courses/ai-fluency-framework-foundations/a-closer-look-at-diligence": {
+   "status": "ada",
+   "cara": "konektor Claude_Academy (hanya membaca)"
+  },
+  "https://academy.claude.com/courses/ai-fluency-framework-foundations/a-closer-look-at-discernment": {
+   "status": "ada",
+   "cara": "konektor Claude_Academy (hanya membaca)"
+  },
+  "https://academy.claude.com/courses/ai-fluency-framework-foundations/effective-prompting-techniques": {
+   "status": "ada",
+   "cara": "konektor Claude_Academy (hanya membaca)"
+  },
+  "https://academy.claude.com/courses/ai-fluency-framework-foundations/generative-ai-fundamentals": {
+   "status": "ada",
+   "cara": "konektor Claude_Academy (hanya membaca)"
+  },
+  "https://academy.claude.com/courses/building-with-the-claude-api/being-clear-and-direct": {
+   "status": "ada",
+   "cara": "konektor Claude_Academy (hanya membaca)"
+  },
+  "https://academy.claude.com/courses/building-with-the-claude-api/chaining-workflows": {
+   "status": "ada",
+   "cara": "konektor Claude_Academy (hanya membaca)"
+  },
+  "https://academy.claude.com/courses/building-with-the-claude-api/prompt-engineering": {
+   "status": "ada",
+   "cara": "konektor Claude_Academy (hanya membaca)"
+  },
+  "https://academy.claude.com/courses/building-with-the-claude-api/providing-examples": {
+   "status": "ada",
+   "cara": "konektor Claude_Academy (hanya membaca)"
+  },
+  "https://academy.claude.com/courses/building-with-the-claude-api/workflows-vs-agents": {
+   "status": "ada",
+   "cara": "konektor Claude_Academy (hanya membaca)"
+  },
+  "https://academy.claude.com/courses/claude-101": {
+   "status": "ada",
+   "cara": "konektor Claude_Academy (hanya membaca)"
+  },
+  "https://academy.claude.com/courses/claude-101/getting-better-results": {
+   "status": "ada",
+   "cara": "konektor Claude_Academy (hanya membaca)"
+  },
+  "https://academy.claude.com/courses/claude-101/introduction-to-projects": {
+   "status": "ada",
+   "cara": "konektor Claude_Academy (hanya membaca)"
+  },
+  "https://academy.claude.com/courses/claude-platform-101/the-agent-loop-explained": {
+   "status": "ada",
+   "cara": "konektor Claude_Academy (hanya membaca)"
+  },
+  "https://academy.claude.com/courses/claude-with-amazon-bedrock/pdf-support": {
+   "status": "ada",
+   "cara": "konektor Claude_Academy (hanya membaca)"
+  },
+  "https://academy.claude.com/courses/introduction-to-claude-cowork/permissions-usage-choosing-your-model": {
+   "status": "ada",
+   "cara": "konektor Claude_Academy (hanya membaca)"
+  },
+  "https://academy.claude.com/courses/introduction-to-claude-cowork/the-task-loop": {
+   "status": "ada",
+   "cara": "konektor Claude_Academy (hanya membaca)"
+  },
+  "https://academy.claude.com/courses/introduction-to-evals/iterate-the-prompt-before-you-upgrade-the-model": {
+   "status": "ada",
+   "cara": "konektor Claude_Academy (hanya membaca)"
+  },
+  "https://academy.claude.com/tutorials/can-you-trust-what-ai-tells-you": {
+   "status": "ada",
+   "cara": "konektor Claude_Academy (hanya membaca)"
+  },
+  "https://academy.claude.com/tutorials/connect-your-tools-to-unlock-a-smarter-more-capable-ai-companion": {
+   "status": "ada",
+   "cara": "konektor Claude_Academy (hanya membaca)"
+  },
+  "https://academy.claude.com/tutorials/discernment-toolkit": {
+   "status": "ada",
+   "cara": "konektor Claude_Academy (hanya membaca)"
+  },
+  "https://academy.claude.com/tutorials/getting-started-with-claude-security": {
+   "status": "ada",
+   "cara": "konektor Claude_Academy (hanya membaca)"
+  },
+  "https://academy.claude.com/tutorials/teach-claude-your-way-of-working-using-skills": {
+   "status": "ada",
+   "cara": "konektor Claude_Academy (hanya membaca)"
+  },
+  "https://academy.claude.com/tutorials/the-ai-fluency-index": {
+   "status": "ada",
+   "cara": "konektor Claude_Academy (hanya membaca)"
+  },
+  "https://academy.claude.com/tutorials/what-does-ai-know-about-me": {
+   "status": "ada",
+   "cara": "konektor Claude_Academy (hanya membaca)"
+  },
+  "https://academy.claude.com/tutorials/what-is-sycophancy-in-ai-models": {
+   "status": "ada",
+   "cara": "konektor Claude_Academy (hanya membaca)"
+  },
+  "https://academy.claude.com/tutorials/why-do-ai-models-hallucinate": {
+   "status": "ada",
+   "cara": "konektor Claude_Academy (hanya membaca)"
+  },
+  "https://academy.claude.com/tutorials/why-does-bias-exist-in-ai-models": {
+   "status": "ada",
+   "cara": "konektor Claude_Academy (hanya membaca)"
+  },
+  "https://academy.claude.com/tutorials/write-a-prompt-your-app-can-ship": {
+   "status": "ada",
+   "cara": "konektor Claude_Academy (hanya membaca)"
+  },
+  "https://academy.claude.com/tutorials/writing-an-ai-diligence-statement": {
+   "status": "ada",
+   "cara": "konektor Claude_Academy (hanya membaca)"
+  },
+  "https://academy.claude.com/use-cases/adapt-a-standard-textbook-page-to-every-reading-level": {
+   "status": "ada",
+   "cara": "konektor Claude_Academy (hanya membaca)"
+  },
+  "https://academy.claude.com/use-cases/adapt-content-across-platforms": {
+   "status": "ada",
+   "cara": "konektor Claude_Academy (hanya membaca)"
+  },
+  "https://academy.claude.com/use-cases/create-custom-course-materials": {
+   "status": "ada",
+   "cara": "konektor Claude_Academy (hanya membaca)"
+  },
+  "https://academy.claude.com/use-cases/create-sales-reports": {
+   "status": "ada",
+   "cara": "konektor Claude_Academy (hanya membaca)"
+  },
+  "https://academy.claude.com/use-cases/generate-project-status-reports": {
+   "status": "ada",
+   "cara": "konektor Claude_Academy (hanya membaca)"
+  },
+  "https://academy.claude.com/use-cases/map-your-lit-review-mid-conversation": {
+   "status": "ada",
+   "cara": "konektor Claude_Academy (hanya membaca)"
+  },
+  "https://academy.claude.com/use-cases/meeting-notes-and-filed-tasks-from-a-call-transcript": {
+   "status": "ada",
+   "cara": "konektor Claude_Academy (hanya membaca)"
+  },
+  "https://academy.claude.com/use-cases/my-voice": {
+   "status": "ada",
+   "cara": "konektor Claude_Academy (hanya membaca)"
+  },
+  "https://academy.claude.com/use-cases/on-brand-content": {
+   "status": "ada",
+   "cara": "konektor Claude_Academy (hanya membaca)"
+  },
+  "https://academy.claude.com/use-cases/organize-your-business-finances": {
+   "status": "ada",
+   "cara": "konektor Claude_Academy (hanya membaca)"
+  },
+  "https://academy.claude.com/use-cases/plan-your-literature-review": {
+   "status": "ada",
+   "cara": "konektor Claude_Academy (hanya membaca)"
+  },
+  "https://academy.claude.com/use-cases/prd-from-a-one-pager": {
+   "status": "ada",
+   "cara": "konektor Claude_Academy (hanya membaca)"
+  },
+  "https://academy.claude.com/use-cases/uxr-synthesis": {
+   "status": "ada",
+   "cara": "konektor Claude_Academy (hanya membaca)"
+  },
+  "https://ai.google.dev/gemini-api/docs/prompting-strategies": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://ai.google.dev/gemini-api/docs/prompting-strategies.md.txt": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://aistudio.google.com/docs/prompting-strategies": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://apastyle.apa.org/blog/cite-generative-ai-references": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://apastyle.apa.org/instructional-aids/ai-contribution-statement.pdf": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://arxiv.org/abs/2410.13961": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://arxiv.org/html/2310.13548v4": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://arxiv.org/html/2312.03173v1": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://arxiv.org/html/2507.05629v2": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://avora.id/blog/berapa-persen-potongan-platform-creator": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://blog.coursera.org/coursera-specializations-focused-programs-in": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://blog.coursera.org/introducing-coursera-plus-a-subscription-plan-for-unlimited-learning": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://blog.google/products-and-platforms/products/workspace/google-gemini-workspace-ai-prompt-tips/": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://buildwithangga.com/kelas/ai-product-engineering-untuk-pemula-dengan-laravel-13": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://chibe.upenn.edu/publications/generative-ai-without-guardrails-can-harm-learning-evidence-from-high-school-mathematics": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://civicdesign.org/subtopics/machine-translation/": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://classcentral.com/help/coursera-subscriptions": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://classcentral.com/help/how-much-coursera-cost": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://cloud.google.com/discover/what-are-ai-hallucinations": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://content-security-policy.com/examples/meta": {
+   "status": "belum_diperiksa",
+   "cara": "ditambahkan D1 sesudah putaran pemeriksaan; tidak dibuka"
+  },
+  "https://copyright.gov/newsnet/2025/1060.html": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://data.jsdelivr.com/v1/spec.yaml": {
+   "status": "belum_diperiksa",
+   "cara": "ditambahkan D1 sesudah putaran pemeriksaan; tidak dibuka"
+  },
+  "https://developer.mozilla.org/docs/Web/Security/Subresource_Integrity": {
+   "status": "belum_diperiksa",
+   "cara": "ditambahkan D1 sesudah putaran pemeriksaan; tidak dibuka"
+  },
+  "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Content-Security-Policy/frame-ancestors": {
+   "status": "belum_diperiksa",
+   "cara": "ditambahkan D1 sesudah putaran pemeriksaan; tidak dibuka"
+  },
+  "https://developer.x.com/cards/markup": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://developers.facebook.com/docs/sharing/webmasters/images": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://developers.google.com/machine-learning/crash-course/fairness/types-of-bias": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://developers.google.com/machine-learning/crash-course/llm/transformers": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://developers.google.com/machine-learning/intro-to-ml/what-is-ml": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://developers.google.com/search/docs/advanced/crawling/block-indexing": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://developers.google.com/search/docs/advanced/guidelines/duplicate-content": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://developers.google.com/search/reference/robots_txt": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://developers.google.com/search/updates": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://developers.google.com/style/tone": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://digital.gov.bc.ca/ai/copilot/prompts/": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://digital.gov.bc.ca/ai/outputs/": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://digital.gov/guides/plain-language/principles/write-for-reader": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://digital.gov/resources/introduction-to-translation-technology": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://digital.govt.nz/standards-and-guidance/technology-and-architecture/artificial-intelligence/responsible-ai-guidance-for-the-public-service-genai/genai-foundations/accountability-responsibility": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://djkpm.komdigi.go.id/assets/files/kajian-pemanfaatan-kecerdasan-artifisial-dalam-komunikasi-pemerintah_komdigi.pdf": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/prompts/break-down-prompts": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/prompts/break-down-prompts": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/prompts/few-shot-examples": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-custom-404-page-for-your-github-pages-site": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://docs.midtrans.com/docs/what-are-the-legal-documents-required-for-midtrans-account-registration": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://docs.spring.io/spring-ai/reference/2.0/api/effective-agents.html": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://ecp.engineering.utoronto.ca/online-handbook/the-writing-process/revising-editing-and-proofreading/": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://ed.stanford.edu/news/how-spot-fake-news-online": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://freeacademy.ai/lessons/pm-status-reports-ai": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://gnld.siberkreasi.id/modul/": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://guide.businesscommunication.wisc.edu/communication-prof-aud/email-strategies/": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://guides.lib.utexas.edu/sw310/synthesis": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://guides.library.duke.edu/citing/plagiarism": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://guides.library.illinois.edu/datacleaning/spreadsheetdata": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://guides.library.vcu.edu/ai/factcheck": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://ia.acs.org.au/article/2024/humans-outperform-ai-in-australian-govt-trial.html": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://ico.org.uk/for-organisations/advice-and-services/audits/data-protection-audit-framework/toolkits/artificial-intelligence/human-review/": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/direct-marketing-guidance/respect-peoples-preferences": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://inet.detik.com/cyberlife/d-7276233/kursus-ai-dan-chatgpt-paling-lengkap-dan-terjangkau-cuma-di-detikcourse": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://info.deeplearning.ai/knowledge-base/types-of-memberships": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://info.deeplearning.ai/knowledge-base/what-do-i-get-with-the-deeplearning.ai-pro-membership-that-i-dont-get-for-free": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://infopublik.id/kategori/nasional-ekonomi-bisnis/991211/kemkomdigi-beri-peringatan-7-pse-wajib-daftar-sebelum-1-oktober-2026": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://jdih.komdigi.go.id/produk_hukum/view/id/759/t/peraturan+menteri+komunikasi+dan+informatika+nomor+5+tahun+2020": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://jdih.komdigi.go.id/produk_hukum/view/id/832/t/undangundang+nomor+27+tahun+2022": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://jmu.edu/uwc/link-library/writing-process/outlining.shtml": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://keuangan.kontan.co.id/news/payment-gateway-topang-ekosistem-pembayaran-digital": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://knowledge.wharton.upenn.edu/article/without-guardrails-generative-ai-can-harm-education/": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://learn.microsoft.com/ai/playbook/technology-guidance/generative-ai/working-with-llms/prompt-engineer-recommend": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://learn.microsoft.com/en-gb/training/modules/apply-responsible-ai-principles/2-consider-the-fairness-principle": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://learn.microsoft.com/en-us/ai/playbook/technology-guidance/generative-ai/working-with-llms/prompt-engineering": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/prompt-engineering": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://learn.microsoft.com/en-us/dotnet/ai/conceptual/zero-shot-learning": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://learn.microsoft.com/en-us/training/modules/aaai-apply-task-decomposition-multi-agent-azure/2-design-prompt-chain-workflows": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://learn.microsoft.com/en-us/training/modules/copilot-productivity-workflows/6-use-copilot-across-microsoft-365-apps-complete-task-start-finish": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://learn.microsoft.com/en-us/training/modules/introduction-large-language-models/3-large-language-model-core-concepts": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://learn.microsoft.com/en-us/training/modules/what-generative-ai": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://learn.microsoft.com/en-us/training/support/learn-content-types": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://lib.ugm.ac.id/wp-content/uploads/sites/44/2025/04/panduan_penggunaan_generative_ai_di_perguruan_tinggi.pdf": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://libguides.londonmet.ac.uk/ai/checking-outputs": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://libguides.northwestern.edu/ai-tools-research/evaluatingaigeneratedcontent": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://library.bu.edu/gen-ai/verifying-citing": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://library.port.ac.uk/academic-support/reading-and-research-skills/avoiding-plagiarism": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://ltsa.sheridancollege.ca/apps/docs/Student%20Guide%20-%20Using%20AI%20as%20Your%20Tutor.pdf": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://mailchimp.com/help/single-opt-in-vs-double-opt-in/": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://midtrans.com/passport": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://misinforeview.hks.harvard.edu/wp-content/uploads/2021/02/breakstone_lateral_reading_online_course_20210223.pdf": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://myapps.northcarolina.edu/it/wp-content/uploads/sites/21/2026/05/Copilot_Output_Review_Checklist_UNC2.pdf": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://news.ddtc.co.id/berita/nasional/1819765/ada-pp-baru-omzet-hingga-rp500-juta-bebas-pajak-masih-berlaku": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://news.ddtc.co.id/berita/nasional/1821328/world-bank-soroti-ambang-batas-pkp-dan-fasilitas-pembebasan-ppn": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://news.microsoft.com/source/features/ai/why-ai-sometimes-gets-it-wrong-and-big-strides-to-address-it/": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://oerc.ox.ac.uk/ai-centre/ai-centre-news/the-question-of-ai-detection": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://ogp.me/": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://openlab.citytech.cuny.edu/eng-1101-o112-16664/paper-resources/brainstorming-outlining-and-organizing": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://our-languages.canada.ca/en/writing-tips-plus/clear-communication-write-relevant-and-effective-emails": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://owl.purdue.edu/owl/general_writing/the_writing_process/developing_an_outline/how_to_outline.html": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://owl.purdue.edu/owl/graduate_writing/introduction_to_writing/revising_and_editing.html": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://owl.purdue.edu/owl/research_and_citation/conducting_research/research_overview/synthesizing_sources.html": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://pages.nist.gov/800-63-4/sp800-63b/authenticators/": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://pajak.go.id/sites/default/files/2026-10/FAQ%20PP%20NOMOR%2020%20TAHUN%202026%20Penyesuaian%20Pengaturan%20di%20Bidang%20Pajak%20Penghasilan.pdf": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://papers.ssrn.com/abstract=4895486": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://paymentreview.com/comparisons/midtrans-vs-xendit/": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://platform.claude.com/docs/en/build-with-claude/context-windows": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://platform.claude.com/docs/en/build-with-claude/multilingual-support": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/be-clear-and-direct": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/chain-prompts": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/long-context-tips": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/multishot-prompting": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/system-prompts": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC12179260/": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://poorvucenter.yale.edu/print/69093": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://privacy.claude.com/en/articles/10023580-is-my-data-used-for-model-training": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/16507066/": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://raw.githubusercontent.com/jsdelivr/data.jsdelivr.com/HEAD/README.md": {
+   "status": "belum_diperiksa",
+   "cara": "ditambahkan D1 sesudah putaran pemeriksaan; tidak dibuka"
+  },
+  "https://researchguides.library.wisc.edu/GenerativeAI/Citing": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://rviscomi.github.io/capo.js/user/validation": {
+   "status": "belum_diperiksa",
+   "cara": "ditambahkan D1 sesudah putaran pemeriksaan; tidak dibuka"
+  },
+  "https://saalck.pressbooks.pub/bcomm/chapter/message-strategy-concise/": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://schema.org/coursePrerequisites": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://school-education.ec.europa.eu/en/discover/publications/guidance-generative-ai-education-and-research": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://security.snyk.io/package/npm/lenis/versions?page=1": {
+   "status": "belum_diperiksa",
+   "cara": "ditambahkan D1 sesudah putaran pemeriksaan; tidak dibuka"
+  },
+  "https://sgs.utoronto.ca/wp-content/uploads/2024/10/How-to-Synthesize.pdf": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://simplelocalize.io/blog/posts/tone-of-voice-formality-across-cultures/": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://sitemaps.org/protocol.html": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://stuff.mit.edu/afs/athena/course/21/21.guide/experts.htm": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://supabase.com/docs/guides/auth/auth-captcha": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://supabase.com/docs/guides/auth/password-security": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://supabase.com/docs/guides/auth/rate-limits": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://support.claude.com/en/articles/10008684-enabling-and-using-the-analysis-tool": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://support.google.com/a/answer/14229414": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://support.google.com/a/answer/81126": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://support.google.com/docs/answer/190843?hl=en": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://support.google.com/gemini/answer/14143489": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://support.google.com/mail/answer/15263077?hl=en": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://support.microsoft.com/en-us/Microsoft-365-Copilot/iterate-copilot-output": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://support.microsoft.com/en-us/microsoft-365-copilot/validate-a-copilot-generated-decision-brief-before-you-share-it": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://support.microsoft.com/en-us/microsoft-365-copilot/validate-copilot-output": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://support.microsoft.com/en-us/topic/36dcc853-61be-4913-b012-2d0a7717e2fd": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://support.microsoft.com/en-us/topic/learn-about-copilot-prompts-f6c3b467-f07c-4db1-ae54-ffac96184dd5": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://support.microsoft.com/office/7a13758f-d61e-4a56-8440-f2c9a07802ec": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://support.microsoft.com/office/top-ten-ways-to-clean-your-data-2844b620-677c-47a7-ac3e-c2e157d1db19": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://trailhead.salesforce.com/content/learn/modules/effective-emails-quick-look/learn-tips-for-writing-effective-emails": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://trailhead.salesforce.com/content/learn/modules/secure-use-of-generative-artificial-intelligence-in-the-workplace/use-human-in-the-loop-practices-in-your-business": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://vercel.com/docs/routing/custom-404-pages": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://vercel.com/kb/guide/are-vercel-preview-deployment-indexed-by-search-engines": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://w3.org/WAI/ARIA/apg/patterns/button": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://wiki.creativecommons.org/Recommended_practices_for_attribution": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://workspace.google.com/intl/en_ph/resources/ai/writing-effective-prompts": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://writingcenter.tamu.edu/ai-support/using-ai-for-writing-assistance": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://writingcenter.ucdavis.edu/writing-resources/writing-with-AI-quick-guide": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://writingcenter.unc.edu/handouts/audience/": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://www.aft.org/ae/fall2013/dunlosky": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://www.antaranews.com/berita/5697901/bi-perluas-kebijakan-mdr-qris-0-persen-untuk-pelaku-umkm": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://www.anthropic.com/engineering/building-effective-agents": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://www.anthropic.com/research/towards-understanding-sycophancy-in-language-models": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://www.bca.co.id/id/informasi/news-and-features/2026/09/01/18/50/informasi-penyesuaian-merchant-discount-rate-mdr-transaksi-qris": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://www.bi.go.id/id/publikasi/ruang-media/cerita-bi/Pages/mdr-QRIS.aspx": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2815926.aspx": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://www.chicagobooth.edu/review/you-dont-need-ai-emails": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://www.cisa.gov/secure-yourself-your-family": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://www.copyright.gov/circs/circ33.pdf": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://www.copyright.gov/help/faq/faq-protect.html": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://www.coursera.org/learn/no-code-ai-agents": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://www.coursera.org/professional-certificates/google-cybersecurity": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://www.cyber.gov.au/sites/default/files/2023-08/Small-Business-Indonesian.pdf": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://www.dicoding.com/academies/123": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://www.eset.com/za/about/newsroom/press-releases-za/products/can-you-safely-share-personal-information-with-ai-chatbots/": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://www.freecodecamp.org/news/sponsors/": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://www.gwern.net/docs/www/www.supermemo.com/b8dff5897e857f429b8d60f585a60003b38a831d.html": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://www.it.northwestern.edu/departments/it-services-support/teaching/teach-tech/2024/ai-study-buddy.html": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://www.khanacademy.org/about": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://www.khanacademy.org/about/supporters": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://www.matthewswong.com/en/indonesia/payment-gateway-fees/": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://www.microsoft.com/en-ie/skills-for-jobs/agents": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online/always-back-up-your-most-important-data": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online/three-random-words": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://www.netacad.com/courses/introduction-to-cybersecurity?courseLang=en-US": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://www.noslangues-ourlanguages.gc.ca/en/blogue-blog/secrets-du-resume-writing-a-summary-eng": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://www.pajak.go.id/id/artikel/pp-202026-tarif-pph-05-bagi-umkm-orang-pribadi-berlaku-selamanya": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://www.priv.gc.ca/en/privacy-topics/technology/artificial-intelligence/ai-chatbots_ind/": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://www.psychologicalscience.org/journals/pspi/1529100612453266/": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://www.rfc-editor.org/rfc/rfc8058": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://www.scu.edu/provost/writingcenter/resources/study-guides/reverse-outlining/": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://www.teqsa.gov.au/guides-resources/protecting-academic-integrity/academic-integrity-toolkit/risks-academic-integrity-ai/detecting-plagiarism-ai-generated-text-student-assessments-and-securing-take-home-written-assessments": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://www.unb.ca/fredericton/cetl/services/teaching-tips/instructional-methods/effective-learning-techniques.html": {
+   "status": "belum_terverifikasi",
+   "cara": "WebFetch: permintaan izin tidak terjawab di run tanpa pengawas"
+  },
+  "https://www.w3.org/TR/sri-2/": {
+   "status": "belum_diperiksa",
+   "cara": "ditambahkan D1 sesudah putaran pemeriksaan; tidak dibuka"
+  }
+ }
+}
