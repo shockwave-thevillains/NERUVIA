@@ -55,6 +55,8 @@ a{color:inherit}
 button{font:inherit}
 :focus-visible{outline:3px solid var(--cyan);outline-offset:3px;border-radius:8px}
 .light :focus-visible{outline-color:var(--ink)}
+/* Cyan di atas putih hanya 1,6:1. Header di atas bagian terang dan tautan lompat memakai cincin tinta. */
+.nav:not(.on-dark) :focus-visible,.skip:focus-visible{outline-color:var(--ink)}
 .skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:10px 16px;border-radius:10px;z-index:100}
 .skip:focus{left:8px}
 .mono{font-family:var(--f-mono);letter-spacing:.14em;text-transform:uppercase;font-size:clamp(12px,1.05vw,15px)}
@@ -143,7 +145,7 @@ form .micro{text-align:center;margin-top:-12px}
 .arrows{display:flex;gap:12px}
 .arrows button{width:clamp(48px,4.2vw,60px);aspect-ratio:1;border-radius:50%;border:1.5px solid #fff;background:transparent;color:#fff;font-size:24px;cursor:pointer;transition:background .2s,color .2s}
 .arrows button:hover{background:var(--cyan);border-color:var(--cyan);color:var(--ink)}
-.arrows button[aria-disabled=true],.arrows button[aria-disabled=true]:hover{opacity:.4;cursor:default;background:transparent;border-color:#fff;color:#fff}
+.arrows button[aria-disabled=true],.arrows button[aria-disabled=true]:hover{cursor:default;background:transparent;border-color:rgba(255,255,255,.4);color:rgba(255,255,255,.4)}
 .rail:focus-visible{outline-offset:-4px;border-radius:0}
 .rail{display:flex;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;padding:clamp(32px,4vw,56px) var(--pad) 10px;scroll-padding-inline:var(--pad);scrollbar-width:none;-webkit-overflow-scrolling:touch}
 .rail::-webkit-scrollbar{display:none}
@@ -703,13 +705,14 @@ html.lenis,html.lenis body{height:auto}
       }
     }
     btn.addEventListener('click',function(){ setOpen(!menu.classList.contains('open'),true) });
+    nav.querySelector('.brand').addEventListener('click',function(){ if(menu.classList.contains('open')) setOpen(false,false) });
     menu.addEventListener('click',function(e){ if(e.target.closest('a')) setOpen(false,false) });
     document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&menu.classList.contains('open')) setOpen(false,true) });
     (mq.addEventListener?mq.addEventListener.bind(mq,'change'):mq.addListener.bind(mq))(function(){ if(!mq.matches&&menu.classList.contains('open')) setOpen(false,false) });
   })();
 
   /* ----- loop scroll ----- */
-  var ticking=false;
+  var ticking=false, lenis=null;
   function onScroll(){ if(!ticking){ticking=true;requestAnimationFrame(update)} }
   function update(){
     ticking=false;
@@ -747,10 +750,52 @@ html.lenis,html.lenis body{height:auto}
 
   /* ----- scroll halus (Lenis): hanya mouse/trackpad di desktop; layar sentuh tetap native ----- */
   if(!reduce && window.Lenis && matchMedia('(pointer: fine)').matches){
-    var lenis=new Lenis({lerp:.085,wheelMultiplier:.9,anchors:true,stopInertiaOnNavigate:true});
+    lenis=new Lenis({lerp:.085,wheelMultiplier:.9,anchors:true,stopInertiaOnNavigate:true});
     lenis.on('scroll',onScroll);
     (function raf(t){lenis.raf(t);requestAnimationFrame(raf)})(performance.now());
   }
+
+  /* ----- fokus keyboard tidak boleh tertutup (WCAG 2.4.11) -----
+     Header tetap dan lembar bagian berikutnya bisa menutupi elemen yang secara teknis masih di dalam layar,
+     jadi peramban tidak menggulir. Sesudah Tab atau Shift+Tab, tunggu gulir diam, lalu gulir bila ada titik tertutup. */
+  var lewatTab=false, jadwalFokus=0;
+  d.addEventListener('keydown',function(e){ if(e.key==='Tab') lewatTab=true },true);
+  d.addEventListener('pointerdown',function(){ lewatTab=false; clearTimeout(jadwalFokus) },true);
+  function tampak(el){                                       /* 1 = sembilan titik terlihat dan tepi atas tidak di bawah header */
+    var r=el.getBoundingClientRect(), kena=0;
+    [.3,.5,.7].forEach(function(fx){[.08,.5,.92].forEach(function(fy){
+      var h=d.elementFromPoint(r.left+r.width*fx,r.top+r.height*fy);
+      if(h&&el.contains(h)) kena++;
+    })});
+    return kena/9*(r.top>=nav.getBoundingClientRect().bottom-1?1:.9);
+  }
+  function gulirKe(y){
+    if(lenis) lenis.scrollTo(y,{immediate:true,force:true}); else scrollTo({top:y,behavior:'instant'});
+    update();
+  }
+  function singkap(el){
+    var nilai=tampak(el), terbaik=scrollY;
+    if(nilai===1) return;
+    var vh=innerHeight, h=el.getBoundingClientRect().height, atas=nav.offsetHeight+16;
+    [(vh-h)/2, atas, vh*.5, vh*.65, vh-h-16].some(function(t){
+      t=Math.max(atas,t);
+      for(var n=0;n<3;n++) gulirKe(Math.max(0,scrollY+el.getBoundingClientRect().top-t));   /* diulang: geseran lembar ikut posisi gulir */
+      var v=tampak(el); if(v>nilai){nilai=v;terbaik=scrollY}
+      return v===1;
+    });
+    if(tampak(el)<nilai) gulirKe(terbaik);
+  }
+  d.addEventListener('focusin',function(e){
+    var el=e.target; clearTimeout(jadwalFokus);
+    if(!lewatTab||nav.contains(el)||el.closest('.menu,.skip')) return;
+    var lalu=null, diam=0, sisa=40;
+    (function tunggu(){
+      if(d.activeElement!==el) return;
+      var kini=Math.round(el.getBoundingClientRect().top);
+      diam=kini===lalu?diam+1:0; lalu=kini;
+      if(diam>=2||--sisa<=0) singkap(el); else jadwalFokus=setTimeout(tunggu,50);
+    })();
+  });
 
   /* ----- tahap belajar: bergilir otomatis, bisa dijeda dan diklik ----- */
   var steps=$$('.step'), bars=$$('.meter .bars i'), label=$('#stage-name'), rot=$('#rot'), stepBox=$('#steps');
@@ -835,7 +880,8 @@ html.lenis,html.lenis body{height:auto}
   ['focusin','input','click'].forEach(function(ev){form.addEventListener(ev,function(){if(!started)started=Date.now()},{passive:true})});
   $$('.chip').forEach(function(c){c.addEventListener('click',function(){jalur=c.textContent;$$('.chip').forEach(function(x){x.setAttribute('aria-pressed',x===c)})})});
   function setBusy(on){
-    busy=on;btn.setAttribute('aria-busy',on?'true':'false');btn.disabled=on;
+    /* aria-disabled, bukan disabled: tombol yang dimatikan melepas fokus keyboard. Kirim ganda dicegah oleh busy. */
+    busy=on;btn.setAttribute('aria-busy',on?'true':'false');btn.setAttribute('aria-disabled',on?'true':'false');
     btnT.textContent=on?'Mengirim…':'Daftar gratis';
   }
   function sent(){

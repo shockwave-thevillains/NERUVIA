@@ -6,6 +6,11 @@
   --ease:cubic-bezier(.16,1,.3,1)}
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 html{-webkit-text-size-adjust:100%}
+/* header menempel setinggi sekitar 73 px: sisakan ruang supaya elemen yang difokuskan tidak tersembunyi di bawahnya.
+   Dipasang di elemen isi, bukan scroll-padding di html: scroll-padding membuat halaman melompat saat tautan di header difokuskan. */
+main :is(a,button,input,summary){scroll-margin-top:88px}
+/* layar sangat sempit: header turun dua baris (sekitar 94 px) */
+@media(max-width:360px){main :is(a,button,input,summary){scroll-margin-top:104px}}
 body{font-family:var(--f-main);background:var(--bg);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased;min-height:100vh}
 a{color:inherit}
 :focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:8px}

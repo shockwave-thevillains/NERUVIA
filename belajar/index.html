@@ -142,13 +142,35 @@ ol.ls li:has(a:focus-visible){outline:3px solid var(--ink);outline-offset:2px}
   var grid=document.getElementById('grid'), data=null, filter='semua';
   function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
   function lessons(l){var a=[];l.modul.forEach(function(m){m.pelajaran.forEach(function(p){a.push(p)})});return a}
+  /* Daftar digambar ulang saat filter, impor, atau progres berubah di tab lain: ingat modul yang terbuka dan posisi fokus. */
+  function ingat(){
+    var s={buka:{},fokus:null},a=document.activeElement;
+    Array.prototype.forEach.call(grid.querySelectorAll('.card'),function(c){
+      var d=c.querySelector('details'),id=c.getAttribute('data-l');
+      if(d&&d.open)s.buka['$'+id]=true;
+      if(c.contains(a))s.fokus={id:id,href:a.getAttribute('href'),go:!!a.closest('.go')};
+    });
+    return s;
+  }
+  function pulihkan(f){
+    if(!f)return;
+    Array.prototype.forEach.call(grid.querySelectorAll('.card'),function(c){
+      if(c.getAttribute('data-l')!==f.id)return;
+      var t=null;
+      if(f.go)t=c.querySelector('.go a');
+      else if(f.href!==null)Array.prototype.forEach.call(c.querySelectorAll('.ls a'),function(x){if(x.getAttribute('href')===f.href)t=x});
+      t=t||c.querySelector('summary');
+      if(t)t.focus({preventScroll:true});
+    });
+  }
   function render(){
+    var lama=ingat();
     grid.textContent='';grid.removeAttribute('aria-busy');
     var shown=data.level.filter(function(l){return filter==='semua'||l.status===filter});
     if(!shown.length){grid.appendChild(el('div','empty','Belum ada level untuk filter ini.'));return}
     shown.forEach(function(l){
       var all=lessons(l), sm=window.NVProgress.summary(all), done=window.NVProgress.all();
-      var c=el('article','card'+(l.status==='segera'?' soon':''));
+      var c=el('article','card'+(l.status==='segera'?' soon':''));c.setAttribute('data-l',l.id);
       var top=el('div','top');top.appendChild(el('span','lv','Level '+String(l.nomor).padStart(2,'0')));top.appendChild(el('span','badge',l.status==='gratis'?'GRATIS':'SEGERA'));
       c.appendChild(top);c.appendChild(el('h2','',l.judul));c.appendChild(el('p','s',l.ringkasan));
       var tg=el('div','tags');l.tag.forEach(function(t){tg.appendChild(el('span','',t))});c.appendChild(tg);
@@ -163,7 +185,7 @@ ol.ls li:has(a:focus-visible){outline:3px solid var(--ink);outline-offset:2px}
         else if(all.some(function(p){return p.isi!=='belum'}))go.appendChild(el('p','','Semua pelajaran yang sudah ada isinya sudah selesai.'));
         else go.appendChild(el('p','','Belum ada pelajaran yang bisa dibuka.'));
         if(go)c.appendChild(go);
-        var d=el('details');d.appendChild(el('summary','','Lihat modul dan pelajaran'));
+        var d=el('details');d.open=!!lama.buka['$'+l.id];d.appendChild(el('summary','','Lihat modul dan pelajaran'));
         l.modul.forEach(function(m){
           var mm=el('div','mod');mm.appendChild(el('h3','',m.judul));var ol=el('ol','ls');
           m.pelajaran.forEach(function(p){
@@ -173,6 +195,7 @@ ol.ls li:has(a:focus-visible){outline:3px solid var(--ink);outline-offset:2px}
         c.appendChild(d);
       }else{c.appendChild(el('p','s','Modul sedang dirancang. Daftar waitlist untuk dikabari.'))}
       grid.appendChild(c)});
+    pulihkan(lama.fokus);
     document.getElementById('s-xp').textContent=window.NVProgress.summary(allLessons()).xp;
   }
   function allLessons(){var a=[];data.level.forEach(function(l){a=a.concat(lessons(l))});return a}
