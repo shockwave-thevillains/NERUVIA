@@ -26,6 +26,7 @@ import { join, dirname, extname, normalize, relative, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import vm from 'node:vm';
 import { bangun } from './buat-vercel-json.mjs';
+import { periksa as periksaCspSri } from './uji-csp-sri.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const CEPAT = process.argv.includes('--cepat');
@@ -230,6 +231,9 @@ judul('C. Header keamanan');
       cek(!koneksi || koneksi[1].split(' ').every((s) => s === "'self'" || /^https:\/\/[a-z0-9]+\.supabase\.co$/.test(s)), `${r}: connect-src memuat host selain self/Supabase: ${koneksi && koneksi[1]}`);
     }
   }
+  /* D1: meta CSP tiap halaman (dipakai host tanpa header) dan SRI pustaka vendor. Uji penuh: tools/uji-csp-sri.mjs */
+  const d1 = periksaCspSri(ROOT);
+  cek(d1.size === 0, 'meta CSP atau SRI: ' + [...d1].map(([k, p]) => k + ' ' + p.slice(0, 3).join('; ')).join(' | '));
   const sama = (a, b) => JSON.stringify(a) === JSON.stringify(b);
   cek(sama(headerUntuk('/')['strict-transport-security'].match(/max-age=(\d+)/).slice(1), ['31536000']), 'HSTS max-age harus 31536000');
 }

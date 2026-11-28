@@ -398,7 +398,7 @@ if (UKUR) {
   console.log('== 404.html di repo ==');
   const v = periksa(REPO);
   cek(v.size === 0, [...v].map(([k, p]) => k + ' ' + p).join('; '));
-  const meta = bangun().meta;
+  const meta = bangun().metas.find((m) => m.berkas === '404.html');
   cek(!!meta && meta.sesuai, 'meta CSP tidak sama dengan keluaran buat-vercel-json');
   console.log('== Uji mandiri pemeriksa ==');
   if (v.has('M_ADA')) console.log('  dilewati: 404.html tidak ada'); else ujiMandiri();

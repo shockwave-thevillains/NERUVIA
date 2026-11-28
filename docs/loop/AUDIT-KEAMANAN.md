@@ -189,3 +189,10 @@ Rincian, aturan kerja (ubah blok inline berarti jalankan ulang generator), dan r
 
 Draf SQL diuji di Postgres 16 lokal (tiruan peran dan `auth.uid()`): 71 pemeriksaan lulus, termasuk RLS per peran, kolom yang tidak boleh diisi klien, injeksi SQL sebagai teks, batas laju, laporan, dan catatan moderasi. Belum diuji di proyek Supabase nyata; daftar uji yang perlu dijalankan Master ada di dokumen rancangan bagian 6.
 
+
+## Tindak lanjut D1 (Min 29 Nov 2026): meta CSP dan SRI
+
+| Temuan | Status setelah D1 | Bukti |
+|---|---|---|
+| K5 Header dan CSP, bagian GitHub Pages | Tujuh halaman kini membawa meta CSP di `dev`. Pages (`main`) baru terlindungi bila Master memindahkannya. Pembingkaian, `nosniff`, Permissions-Policy, dan HSTS tetap tidak bisa diatur lewat meta. | `tools/uji-csp-sri.mjs` (host tanpa header), `docs/loop/D1-CSP-SRI.md` |
+| Rantai pasok pustaka vendor | Lenis dikunci SRI dan manifes. Kecocokan berkas repo dengan rilis resmi paket **belum diperiksa**. | `tools/vendor-sri.json` (`asal_terverifikasi: false`) |

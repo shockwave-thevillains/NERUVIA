@@ -1,0 +1,2 @@
+# Berkas vendor dikunci lewat SRI (D1): jangan ubah akhir baris saat checkout, supaya hash tetap cocok.
+assets/vendor/** -text

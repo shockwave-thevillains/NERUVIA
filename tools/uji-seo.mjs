@@ -309,7 +309,8 @@ judul('H. buat-vercel-json.mjs dan canonical');
   const d = mkdtempSync(join(tmpdir(), 'seo-vercel-')); sementara.push(d);
   mkdirSync(join(d, 'tools'));
   for (const f of ['tools/buat-vercel-json.mjs', 'tools/buat-seo.mjs']) cpSync(join(ROOT, f), join(d, f));
-  const coba = (tag) => { writeFileSync(join(d, 'index.html'), kepala(tag)); return spawnSync(process.execPath, [join(d, 'tools/buat-vercel-json.mjs')], { encoding: 'utf8' }); };
+  /* Sejak D1 tiap halaman wajib membawa meta CSP di awal <head>; isinya ditulis generator. */
+  const coba = (tag) => { writeFileSync(join(d, 'index.html'), kepala(tag).replace('<head>', '<head><meta http-equiv="Content-Security-Policy" content="">')); return spawnSync(process.execPath, [join(d, 'tools/buat-vercel-json.mjs')], { encoding: 'utf8' }); };
   const L = 'href="https://jahat.contoh/x.css"';
   for (const t of ['<link rel="canonical" href="https://neruvia-uji.contoh/">', '<link href="https://neruvia-uji.contoh/" rel=CANONICAL>']) {
     const r = coba(t); cek(r.status === 0, 'canonical mutlak diterima: ' + t + ' ' + r.stderr.slice(0, 120));

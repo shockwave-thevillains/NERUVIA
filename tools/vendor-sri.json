@@ -1,0 +1,15 @@
+{
+  "catatan": "Daftar pustaka pihak ketiga di assets/vendor/ yang dikunci lewat SRI. Diisi tangan, bukan oleh generator, supaya perubahan berkas vendor tidak lolos diam-diam. Dijaga tools/uji-csp-sri.mjs. Cara memperbarui: docs/security/header-csp.md.",
+  "pustaka": [
+    {
+      "berkas": "assets/vendor/lenis-1.3.27.min.js",
+      "nama": "lenis",
+      "versi": "1.3.27",
+      "lisensi": "MIT",
+      "berkas_lisensi": "assets/vendor/LENIS-LICENSE.txt",
+      "ukuran": 18815,
+      "sha384": "sha384-R18XzqnxvVLEF+BYfhpmDx30v7eP83fAckyfoRzK7/Uf6nGqufcmsk0eAKo7S3RU",
+      "asal_terverifikasi": false
+    }
+  ]
+}

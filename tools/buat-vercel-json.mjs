@@ -1,15 +1,20 @@
 #!/usr/bin/env node
-/* Membuat vercel.json (header keamanan + CSP ketat) dari isi halaman HTML.
+/* Membuat vercel.json (header keamanan + CSP ketat) dan meta CSP tiap halaman dari isi halaman HTML.
    Situs statis tidak bisa memakai nonce, jadi blok <script>, <style>, dan atribut style="" yang
    inline diizinkan lewat hash SHA-256 per halaman. Setiap kali blok inline diubah, hash berubah:
    jalankan ulang skrip ini.
 
    Pakai:
-     node tools/buat-vercel-json.mjs          tulis vercel.json (dan meta CSP di 404.html)
-     node tools/buat-vercel-json.mjs --cek    gagal (kode 1) bila vercel.json atau meta CSP 404.html tidak sesuai isi halaman
+     node tools/buat-vercel-json.mjs          tulis vercel.json dan meta CSP di semua halaman
+     node tools/buat-vercel-json.mjs --cek    gagal (kode 1) bila vercel.json atau salah satu meta CSP tidak sesuai isi halaman
 
-   404.html disajikan di jalur yang tidak ada, jadi aturan header per jalur tidak mengenainya. CSP-nya
-   ditaruh sebagai <meta> di berkas itu (juga berlaku di GitHub Pages) dan dijaga skrip ini.
+   GitHub Pages tidak bisa menyetel header respons, dan 404.html disajikan di jalur yang tidak ada sehingga
+   aturan header per jalur tidak mengenainya. Karena itu tiap halaman juga membawa CSP sebagai <meta> (D1).
+   Isinya sama dengan CSP header halaman itu tanpa dua arahan:
+     - frame-ancestors: diabaikan browser bila lewat meta (di Vercel bingkai tetap dicegah header);
+     - upgrade-insecure-requests: semua rujukan situs relatif sehingga tidak berguna di host HTTPS, tetapi
+       membuat pratinjau lokal lewat alamat LAN (http://192.168.x.x) kehilangan CSS dan skrip.
+   Halaman baru wajib memuat <meta http-equiv="Content-Security-Policy" content=""> tepat sesudah <meta charset>.
 */
 import { readFileSync, writeFileSync, readdirSync, existsSync } from 'node:fs';
 import { createHash } from 'node:crypto';
@@ -18,15 +23,19 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 import { atribut } from './buat-seo.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
+const HANYA_HEADER = /^(frame-ancestors|upgrade-insecure-requests)\b/;
+/* Komentar seperti cara browser menutupnya: "<!-->" dan "<!--->" sudah komentar utuh, dan "--!>" juga menutup.
+   Pola naif akan menelan skrip sesudah "<!-->" sehingga lolos dari pemeriksaan. */
+export const KOMENTAR = /<!--(?:-?>|[\s\S]*?--!?>)/g;
 const SKIP_DIRS = new Set(['.git', 'node_modules', 'tools', 'docs', 'supabase', 'assets', 'content']);
 
 const sha = (s) => "'sha256-" + createHash('sha256').update(s, 'utf8').digest('base64') + "'";
 const uniq = (a) => [...new Set(a)];
 
-function cariHtml(dir = ROOT, out = []) {
+export function cariHtml(akar = ROOT, dir = akar, out = []) {
   for (const e of readdirSync(dir, { withFileTypes: true })) {
-    if (e.isDirectory()) { if (!SKIP_DIRS.has(e.name)) cariHtml(join(dir, e.name), out); }
-    else if (e.name.endsWith('.html')) out.push(relative(ROOT, join(dir, e.name)).split(sep).join('/'));
+    if (e.isDirectory()) { if (!SKIP_DIRS.has(e.name)) cariHtml(akar, join(dir, e.name), out); }
+    else if (e.name.endsWith('.html')) out.push(relative(akar, join(dir, e.name)).split(sep).join('/'));
   }
   return out.sort();
 }
@@ -38,8 +47,8 @@ function dekodeAtribut(v, berkas) {
 }
 
 /* Baca satu halaman: hash blok inline, dan tolak hal yang CSP akan blokir atau yang menarik sumber luar. */
-function analisis(berkas) {
-  const html = readFileSync(join(ROOT, berkas), 'utf8').replace(/\r\n/g, '\n');
+function analisis(akar, berkas) {
+  const html = readFileSync(join(akar, berkas), 'utf8').replace(/\r\n/g, '\n');
   const skripSrc = [], hashSkrip = [], hashGaya = [], hashAttr = [];
   let sisa = html.replace(/<!--[\s\S]*?-->/g, '');
 
@@ -80,25 +89,26 @@ function analisis(berkas) {
   return { skripSrc, hashSkrip: uniq(hashSkrip), hashGaya: uniq(hashGaya), hashAttr: uniq(hashAttr) };
 }
 
-function originSupabase() {
-  const p = join(ROOT, 'config.js');
+function originSupabase(akar) {
+  const p = join(akar, 'config.js');
   if (!existsSync(p)) return null;
   const m = /NERUVIA_WAITLIST_ENDPOINT\s*=\s*['"](https:\/\/[a-z0-9]{10,40}\.supabase\.co)(?:\/[^'"]*)?['"]/.exec(readFileSync(p, 'utf8'));
   return m ? m[1] : null;
 }
 
-/* Meta CSP untuk halaman 404: harus ada tepat satu dan berada sebelum <style>, <script>, dan <link>
-   (meta CSP hanya berlaku untuk isi sesudahnya). */
-export const HALAMAN_META = '404.html';
-export function sisipMeta(html, csp) {
-  const tanpaKomentar = html.replace(/<!--[\s\S]*?-->/g, (k) => ' '.repeat(k.length));
+/* Meta CSP: harus ada tepat satu, di dalam <head>, dan hanya boleh didahului doctype, <html>, <head>,
+   <meta charset>, dan <meta name="viewport">. Meta CSP hanya berlaku untuk isi sesudahnya, jadi apa pun
+   yang mendahuluinya (skrip, gaya, tautan, <base>) lolos dari kebijakan. */
+const SEBELUM_META = /^\uFEFF?\s*<!doctype html>\s*<html\b[^<>]*>\s*<head>\s*(?:<meta charset="[^"<>]*">\s*)?(?:<meta name="viewport" content="[^"<>]*">\s*)?$/i;
+export function sisipMeta(html, csp, berkas = '404.html') {
+  const tanpaKomentar = html.replace(KOMENTAR, (k) => ' '.repeat(k.length));
   const pola = /<meta http-equiv="Content-Security-Policy" content="([^"]*)">/g;
   const semua = [...tanpaKomentar.matchAll(pola)];
   const jumlah = (tanpaKomentar.match(/http-equiv\s*=\s*["']?content-security-policy/gi) || []).length;
-  if (semua.length !== 1 || jumlah !== 1) throw new Error(HALAMAN_META + ': harus memuat tepat satu <meta http-equiv="Content-Security-Policy" content="..."> (ditemukan ' + jumlah + ', berbentuk baku ' + semua.length + ')');
+  if (semua.length !== 1 || jumlah !== 1) throw new Error(berkas + ': harus memuat tepat satu <meta http-equiv="Content-Security-Policy" content="..."> (ditemukan ' + jumlah + ', berbentuk baku ' + semua.length + ')');
   const m = semua[0];
-  const pertama = tanpaKomentar.search(/<(?:style|script|link|img|picture|body)\b/i);
-  if (pertama >= 0 && pertama < m.index) throw new Error(HALAMAN_META + ': meta CSP harus berada sebelum <style>, <script>, <link>, dan isi halaman');
+  /* Komentar diganti spasi, jadi komentar sebelum meta tidak mengganggu pemeriksaan urutan. */
+  if (!SEBELUM_META.test(tanpaKomentar.slice(0, m.index))) throw new Error(berkas + ': meta CSP harus berada di awal <head>, sebelum <style>, <script>, <link>, dan isi halaman (hanya doctype, <meta charset>, dan viewport yang boleh mendahului)');
   const awal = m.index + m[0].indexOf('content="') + 'content="'.length;
   return { isi: m[1], html: html.slice(0, awal) + csp + html.slice(awal + m[1].length) };
 }
@@ -109,8 +119,8 @@ function jalurHalaman(berkas) {
   return ['/' + berkas];
 }
 
-export function bangun() {
-  const supa = originSupabase();
+export function bangun(akar = ROOT) {
+  const supa = originSupabase(akar);
   const umum = [
     { key: 'X-Content-Type-Options', value: 'nosniff' },
     { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
@@ -122,9 +132,9 @@ export function bangun() {
   ];
   const headers = [{ source: '/(.*)', headers: umum }];
   const ringkasan = [];
-  let meta = null;
-  for (const berkas of cariHtml()) {
-    const a = analisis(berkas);
+  const metas = [];
+  for (const berkas of cariHtml(akar)) {
+    const a = analisis(akar, berkas);
     const pakaiConfig = a.skripSrc.some((s) => /(^|\/)config\.js$/.test(s));
     if (pakaiConfig && !supa) throw new Error(berkas + ': memuat config.js tetapi origin Supabase tidak terbaca dari config.js');
     const csp = [
@@ -142,34 +152,32 @@ export function bangun() {
       'upgrade-insecure-requests'
     ].join('; ');
     for (const source of jalurHalaman(berkas)) headers.push({ source, headers: [{ key: 'Content-Security-Policy', value: csp }] });
-    if (berkas === HALAMAN_META) {
-      /* frame-ancestors diabaikan browser bila dikirim lewat meta; bingkai dicegah header X-Frame-Options di '/(.*)'. */
-      const isiMeta = csp.split('; ').filter((d) => !d.startsWith('frame-ancestors')).join('; ');
-      const asli = readFileSync(join(ROOT, berkas), 'utf8');
-      const hasil = sisipMeta(asli, isiMeta);
-      meta = { berkas, asli, html: hasil.html, sesuai: hasil.isi === isiMeta, csp: isiMeta };
-    }
+    const isiMeta = csp.split('; ').filter((d) => !HANYA_HEADER.test(d)).join('; ');
+    const asli = readFileSync(join(akar, berkas), 'utf8');
+    const hasil = sisipMeta(asli, isiMeta, berkas);
+    metas.push({ berkas, asli, html: hasil.html, sesuai: hasil.isi === isiMeta, csp: isiMeta });
     ringkasan.push({ berkas, skrip: a.hashSkrip.length, gaya: a.hashGaya.length, attr: a.hashAttr.length, supabase: pakaiConfig });
   }
   /* Halaman berindeks folder (belajar/, admin/) memakai tautan relatif (ruang.css, ../content/...). Tanpa garis miring penutup, "/belajar" memuat berkas dari akar situs dan halaman tampil tanpa gaya. Karena itu "/folder" dialihkan ke "/folder/". */
-  const redirects = cariHtml().filter((b) => /^[^/]+\/index\.html$/.test(b)).map((b) => ({ source: '/' + b.split('/')[0], destination: '/' + b.split('/')[0] + '/', permanent: false }));
-  return { json: JSON.stringify({ redirects, headers }, null, 2) + '\n', ringkasan, meta };
+  const redirects = cariHtml(akar).filter((b) => /^[^/]+\/index\.html$/.test(b)).map((b) => ({ source: '/' + b.split('/')[0], destination: '/' + b.split('/')[0] + '/', permanent: false }));
+  return { json: JSON.stringify({ redirects, headers }, null, 2) + '\n', ringkasan, metas };
 }
 
 const langsung = process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href;
 if (langsung) {
   try {
-    const { json, ringkasan, meta } = bangun();
+    const { json, ringkasan, metas } = bangun();
     const target = join(ROOT, 'vercel.json');
     if (process.argv.includes('--cek')) {
       const ada = existsSync(target) ? readFileSync(target, 'utf8') : '';
       if (ada !== json) { console.error('GAGAL: vercel.json tidak sesuai isi halaman. Jalankan: node tools/buat-vercel-json.mjs'); process.exit(1); }
-      if (meta && !meta.sesuai) { console.error('GAGAL: meta CSP di ' + meta.berkas + ' tidak sesuai isi halaman. Jalankan: node tools/buat-vercel-json.mjs'); process.exit(1); }
-      console.log('OK: vercel.json sesuai isi ' + ringkasan.length + ' halaman.');
+      const basi = metas.filter((m) => !m.sesuai).map((m) => m.berkas);
+      if (basi.length) { console.error('GAGAL: meta CSP di ' + basi.join(', ') + ' tidak sesuai isi halaman. Jalankan: node tools/buat-vercel-json.mjs'); process.exit(1); }
+      console.log('OK: vercel.json dan meta CSP sesuai isi ' + ringkasan.length + ' halaman.');
     } else {
       writeFileSync(target, json);
       console.log('vercel.json ditulis.');
-      if (meta && meta.html !== meta.asli) { writeFileSync(join(ROOT, meta.berkas), meta.html); console.log('meta CSP di ' + meta.berkas + ' diperbarui.'); }
+      for (const m of metas) if (m.html !== m.asli) { writeFileSync(join(ROOT, m.berkas), m.html); console.log('meta CSP di ' + m.berkas + ' diperbarui.'); }
     }
     for (const r of ringkasan) console.log('  ' + r.berkas.padEnd(24) + ' skrip ' + r.skrip + ', gaya ' + r.gaya + ', atribut ' + r.attr + (r.supabase ? ', connect Supabase' : ''));
   } catch (e) { console.error('GAGAL: ' + e.message); process.exit(1); }

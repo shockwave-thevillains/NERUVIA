@@ -140,10 +140,10 @@ Alurnya berurutan dan sepenuhnya di repo: riset rujukan dan catat di `docs/loop/
 ### 5.6 Dari commit ke deploy dan header keamanan
 
 1. Kerja dilakukan di branch `dev`. `main` tayang di GitHub Pages dan sengaja tidak disentuh run otomatis.
-2. Vercel (proyek `neruvia`) membuat pratinjau dari `dev`. Repo tidak punya `package.json` atau konfigurasi build, jadi berkas disajikan apa adanya. `vercel.json` memuat dua aturan pengalihan (`/admin` dan `/belajar` ke versi berakhiran garis miring) dan satu aturan header umum `/(.*)` ditambah aturan CSP per rute (11 rute untuk 6 halaman HTML, sehingga 12 aturan header).
-3. Situs statis tidak punya server untuk membuat nonce, jadi blok `<script>`, `<style>`, dan atribut `style=""` yang inline diizinkan lewat hash SHA-256 isinya. Karena itu **setiap perubahan blok inline mengubah hash** dan `vercel.json` harus dibuat ulang dengan `node tools/buat-vercel-json.mjs`, lalu diperiksa dengan `--cek` dan `node tools/uji-header-csp.mjs`. Bila ini terlewat, halaman tampak normal di lokal tetapi diblokir CSP di Vercel.
+2. Vercel (proyek `neruvia`) membuat pratinjau dari `dev`. Repo tidak punya `package.json` atau konfigurasi build, jadi berkas disajikan apa adanya. `vercel.json` memuat dua aturan pengalihan (`/admin` dan `/belajar` ke versi berakhiran garis miring) dan satu aturan header umum `/(.*)` ditambah aturan CSP per rute (12 rute untuk 7 halaman HTML, sehingga 13 aturan header).
+3. Situs statis tidak punya server untuk membuat nonce, jadi blok `<script>`, `<style>`, dan atribut `style=""` yang inline diizinkan lewat hash SHA-256 isinya. Karena itu **setiap perubahan blok inline mengubah hash** dan `vercel.json` harus dibuat ulang dengan `node tools/buat-vercel-json.mjs`, lalu diperiksa dengan `--cek` dan `node tools/uji-header-csp.mjs`. Generator juga menulis ulang meta CSP di tiap halaman; bila ini terlewat, halaman diblokir CSP di mana pun dibuka.
 4. Host Supabase dibaca generator dari `config.js` dan dimasukkan ke `connect-src` hanya pada halaman yang memuat `config.js` (landing dan admin). Halaman lain memakai `connect-src 'self'`.
-5. GitHub Pages tidak bisa menyetel header respons, jadi `vercel.json` tidak berpengaruh di sana (rencana meta CSP ada di kegiatan D1; `404.html` sudah punya meta CSP sendiri sejak H2).
+5. GitHub Pages tidak bisa menyetel header respons, jadi `vercel.json` tidak berpengaruh di sana. Sejak D1 tiap halaman membawa meta CSP yang ditulis generator yang sama (tanpa `frame-ancestors` dan `upgrade-insecure-requests`), dan pustaka vendor dikunci dengan SRI (`docs/security/header-csp.md`). Perubahan itu baru berlaku di Pages bila dipindahkan ke `main`.
 
 ## 6. Peran Supabase
 
@@ -184,7 +184,8 @@ Kode keluar seragam di alat gerbang: 0 lulus, 1 gagal, 2 lulus tetapi uji browse
 | `tools/validasi-kursus.mjs` | Setiap perubahan `content/` | Skema katalog dan isi pelajaran, id berantai, XP sesuai jenis, berkas isi ada atau tidak sesuai status |
 | `tools/uji-keamanan.mjs` | Sebelum commit kode atau konten; `--cepat` untuk perubahan dokumen saja | Tujuh bagian: A rahasia (berkas dan riwayat git), B sink berbahaya, C header, D konten kursus, E uji unit, G kontrol negatif pemindai, F payload jahat di browser. Penjelasan: `docs/security/uji-keamanan.md` |
 | `tools/cek-materi.mjs` | Setelah menulis pelajaran | Heuristik gaya dan klaim yang belum dikonfirmasi; hanya membaca. `docs/cek-materi.md` |
-| `tools/buat-vercel-json.mjs` | Setiap blok inline berubah | Membuat atau (`--cek`) memverifikasi `vercel.json` |
+| `tools/buat-vercel-json.mjs` | Setiap blok inline berubah | Membuat atau (`--cek`) memverifikasi `vercel.json` dan meta CSP tiap halaman |
+| `tools/uji-csp-sri.mjs` | Saat `<head>`, `assets/vendor/`, atau generator CSP berubah | Meta CSP tanpa header, SRI pustaka vendor (`tools/vendor-sri.json`), dibuka dari disk dan alamat LAN |
 | `tools/buat-seo.mjs`, `tools/uji-seo.mjs` | Halaman, `noindex`, atau meta di `<head>` berubah | Membuat atau (`--cek`) memverifikasi `robots.txt`, `sitemap.xml`, dan blok meta beralamat dari `tools/seo-situs.json`. Laporan: `docs/loop/LAPORAN-H1.md` |
 | `tools/buat-og.mjs` | Kartu pratinjau tautan perlu disusun ulang | Merender kartu 1200x630 dari aset merek yang ada |
 | `tools/uji-header-csp.mjs` | Bersama generator di atas | Header dan CSP di browser, termasuk `/admin/` dengan Supabase tiruan |
