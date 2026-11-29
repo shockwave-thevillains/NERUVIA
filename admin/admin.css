@@ -2,7 +2,7 @@
 .sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
 .login{margin-top:32px;max-width:420px;display:grid;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:26px}
 .login label{font-family:var(--f-mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
-.login input{height:48px;border-radius:12px;border:1px solid var(--line);background:#fff;color:var(--ink);padding:0 14px;font:400 16px var(--f-main)}
+.login input{height:48px;border-radius:12px;border:1px solid var(--field);background:#fff;color:var(--ink);padding:0 14px;font:400 16px var(--f-main)}
 .login input:focus-visible{outline:3px solid var(--ink);outline-offset:2px;border-color:var(--ink)}
 .f{cursor:pointer;font:500 15px var(--f-main);height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink)}
 .f:hover{border-color:var(--ink)}
@@ -50,7 +50,7 @@ td.kosong{color:var(--muted);white-space:normal}
 @media (max-width:520px){.rows li{grid-template-columns:minmax(0,1fr) auto}.rows svg{grid-column:1/-1;grid-row:2}}
 .editor{margin-top:18px;display:grid;gap:10px}
 .editor label,.unggah label{font-family:var(--f-mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
-.editor input,.editor textarea,.unggah input[type=file]{width:100%;border-radius:12px;border:1px solid var(--line);background:#fff;color:var(--ink);padding:10px 14px;font:400 16px var(--f-main)}
+.editor input,.editor textarea,.unggah input[type=file]{width:100%;border-radius:12px;border:1px solid var(--field);background:#fff;color:var(--ink);padding:10px 14px;font:400 16px var(--f-main)}
 .editor input{height:46px}
 .editor textarea{resize:vertical;line-height:1.5}
 .editor input:focus-visible,.editor textarea:focus-visible,.unggah input:focus-visible{outline:3px solid var(--ink);outline-offset:2px;border-color:var(--ink)}

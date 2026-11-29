@@ -2,7 +2,7 @@
 <html lang="id">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-u6zxvlw9jFEvQZWIS1ifnUK5rPXzUllbdDzGquXYaK0='; style-src 'self' 'sha256-eNtd2kP1tmgSkJdKgdJJeTPzocLf5gX4iv1P9toPjwU='; style-src-attr 'none'; img-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-eob5oZsHtz8C5q44P0m7XvI1HXgLOTztCHDm0368fmo='; style-src 'self' 'sha256-TeAOacDwBgMK/6NTlnR4DJKinOP+c1J6bJDtiVxnNBk='; style-src-attr 'none'; img-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'self'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ruang Belajar (pratinjau) — NERUVIA</title>
 <meta name="description" content="Pratinjau Ruang Belajar NERUVIA: daftar level dan modul belajar AI dari nol.">
@@ -25,7 +25,8 @@
 @media(min-width:641px){.grid[aria-busy="true"]{min-height:760px}}
 @media(min-width:1072px){.grid[aria-busy="true"]{min-height:505px}}
 .card{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:26px;display:flex;flex-direction:column;gap:16px}
-.card.soon{opacity:.82}
+/* level belum dibuka dibedakan lewat latar putih, bukan memudarkan teks (kontras AA) */
+.card.soon{background:#fff}
 .top{display:flex;justify-content:space-between;align-items:center}
 .lv{font-family:var(--f-mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
 .badge{font-family:var(--f-pixel);font-size:12px;letter-spacing:.06em;padding:5px 9px;border-radius:6px;background:var(--cyan);color:var(--ink);border:1px solid var(--cyan)}
@@ -123,7 +124,8 @@ ol.ls li:has(a:focus-visible){outline:3px solid var(--ink);outline-offset:2px}
     <button type="button" class="f" data-f="segera" aria-pressed="false">Segera</button>
   </div>
 
-  <div class="grid" id="grid" aria-live="polite" aria-busy="true"><div class="empty">Memuat daftar level…</div></div>
+  <p class="sr" id="f-status" role="status"></p>
+  <div class="grid" id="grid" aria-busy="true"><div class="empty">Memuat daftar level…</div></div>
   <noscript><div class="empty">Halaman ini memerlukan JavaScript untuk menampilkan daftar level.</div></noscript>
 
   <section class="backup" aria-labelledby="h-bk">
@@ -222,8 +224,12 @@ ol.ls li:has(a:focus-visible){outline:3px solid var(--ink);outline-offset:2px}
       var res=window.NVProgress.importData(o,allLessons().map(function(p){return p.id}));
       if(!res.ok)return bsay(res.error,true);stats();render();bsay('Impor selesai: '+res.added+' pelajaran baru'+(res.skipped?', '+res.skipped+' baris dilewati karena id atau tanggalnya tidak valid.':'.'))};
     r.onerror=function(){bsay('Berkas gagal dibaca.',true)};r.readAsText(f)});
-  Array.prototype.forEach.call(document.querySelectorAll('.f'),function(b){b.addEventListener('click',function(){
-    filter=b.getAttribute('data-f');Array.prototype.forEach.call(document.querySelectorAll('.f'),function(x){x.setAttribute('aria-pressed',x===b)});if(data)render()})});
+  /* hanya tombol filter: .f juga dipakai tombol ekspor dan impor, yang tidak boleh mengosongkan daftar */
+  Array.prototype.forEach.call(document.querySelectorAll('.f[data-f]'),function(b){b.addEventListener('click',function(){
+    filter=b.getAttribute('data-f');Array.prototype.forEach.call(document.querySelectorAll('.f[data-f]'),function(x){x.setAttribute('aria-pressed',x===b)});
+    if(!data)return;render();
+    /* hanya jumlahnya yang diumumkan; kisi sendiri bukan wilayah live */
+    document.getElementById('f-status').textContent='Menampilkan '+grid.querySelectorAll('.card').length+' level.'})});
   fetch('../content/kursus.json').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){data=j;stats();render()})
     .catch(function(){grid.textContent='';grid.removeAttribute('aria-busy');grid.appendChild(el('div','empty','Daftar level gagal dimuat. Buka halaman ini lewat server (bukan file lokal) dan coba lagi.'))});
   window.addEventListener('storage',function(){if(data){stats();render()}});

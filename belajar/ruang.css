@@ -1,7 +1,7 @@
 @font-face{font-family:'Space Grotesk';font-weight:300 700;font-style:normal;font-display:swap;src:url(../assets/fonts/SpaceGrotesk-latin.woff2) format('woff2')}
 @font-face{font-family:'Space Mono';font-weight:400;font-style:normal;font-display:swap;src:url(../assets/fonts/SpaceMono-400-latin.woff2) format('woff2')}
 @font-face{font-family:'Silkscreen';font-weight:400;font-style:normal;font-display:swap;src:url(../assets/fonts/Silkscreen-400-latin.woff2) format('woff2')}
-:root{--ink:#080808;--bg:#fff;--card:#F2F2F0;--line:#D9D9D6;--muted:#666;--cyan:#38E1FF;--ok:#1B7F4B;--bad:#C62828;
+:root{--field:#85857F;--ink:#080808;--bg:#fff;--card:#F2F2F0;--line:#D9D9D6;--muted:#666;--cyan:#38E1FF;--ok:#1B7F4B;--bad:#C62828;
   --f-main:'Space Grotesk',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;--f-mono:'Space Mono',ui-monospace,Menlo,Consolas,monospace;--f-pixel:'Silkscreen','Courier New',monospace;
   --ease:cubic-bezier(.16,1,.3,1)}
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
@@ -27,3 +27,8 @@ main{max-width:1120px;margin:0 auto;padding:clamp(40px,6vw,72px) clamp(20px,5vw,
 h1{font-size:clamp(38px,6vw,68px);line-height:1.02;letter-spacing:-.035em;margin:14px 0 16px;max-width:16ch;text-wrap:balance}
 .lead{font-size:18px;color:var(--muted);max-width:58ch}
 .note{margin-top:20px;display:inline-block;font-size:14px;color:var(--muted);border:1px dashed var(--line);border-radius:12px;padding:10px 14px}
+/* mode warna paksa: isi bilah progres dan filter terpilih tetap tampak (selektor html menang atas gaya halaman) */
+@media (forced-colors:active){
+  html .track i{forced-color-adjust:none;background:Highlight}
+  html .f[aria-pressed=true]{forced-color-adjust:none;background:Highlight;border-color:Highlight;color:HighlightText}
+}

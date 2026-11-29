@@ -124,6 +124,10 @@ Font terpakai sesuai PRD: Space Grotesk, Space Mono, Silkscreen. Arial hanya mun
 - Anonimitas terjaga: tidak ada nama atau bio pembuat di halaman yang diaudit. Neru satu-satunya maskot. Tidak ada statistik karangan.
 - Galeri dan pelajaran terbaca baik di 390 px; teks tidak terpotong dan tombol tidak tumpang tindih.
 
+## Audit ulang (D3, 29 Nov)
+
+Audit ulang dengan cakupan lebih luas ada di `docs/loop/D3-AKSESIBILITAS.md`: perbandingan F1 sampai F10, temuan baru yang diperbaiki, dan hal yang belum diperiksa. Alatnya `tools/uji-aksesibilitas.mjs`. F1 masih menunggu Master.
+
 ## Urutan penanganan yang disarankan
 
 1. A2: perbaiki celah teratas, yaitu F2 (menu mobile) bersama bagian tampilan F4 (jeda rotasi) bila muat; atau F2 saja bila terlalu besar.

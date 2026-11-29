@@ -2,7 +2,7 @@
 <html lang="id">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-Kf5HY+j4RqCIkP7G0ExDvgCZVnMyJNiJ5fjry+4OaQE='; style-src 'self' 'sha256-g6c9sVF/uhMQxQh0HiihqJtw+Fltp4G6qIl4Rj/M4hM='; style-src-attr 'none'; img-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-Kf5HY+j4RqCIkP7G0ExDvgCZVnMyJNiJ5fjry+4OaQE='; style-src 'self' 'sha256-R5oOrHyxNhZlmXSuE5jqfFDWGcTTEYS2UCDVnAyevmQ='; style-src-attr 'none'; img-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'self'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Terima kasih — NERUVIA</title>
 <meta name="robots" content="noindex">
@@ -34,18 +34,21 @@ h1:focus{outline:none}
 .cta{display:inline-flex;align-items:center;height:56px;padding:0 28px;margin-top:40px;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none;font-weight:600;transition:background .3s,color .3s}
 .cta:hover{background:var(--cyan);color:var(--ink)}
 .cta:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
-.small{margin-top:28px;font-size:15px;color:var(--muted)}
+.small{margin-top:20px;font-size:15px;color:var(--muted)}
+.small a{display:inline-flex;align-items:center;min-height:44px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:10px 16px;border-radius:10px;z-index:20}.skip:focus{left:8px}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
+<a class="skip" href="#isi">Lewati ke isi</a>
 <header>
   <div class="bar">
     <a class="brand" href="index.html" aria-label="NERUVIA, kembali ke beranda"><svg viewBox="7 8 133 70" aria-hidden="true"><path d="M9,11 L31,11 L72.2,54.9 L85.4,75.2 L63.8,75.2 L26.5,42 L26.5,75.2 L9,75.2Z M58.3,13 L72.3,13 L94.5,41.5 L117,10.5 L136.7,10.5 L99.5,68.5Z" fill="currentColor" stroke="currentColor" stroke-width="6" stroke-linejoin="round" fill-rule="evenodd"/></svg>NERUVIA</a>
     <a class="back" href="index.html">← Beranda</a>
   </div>
 </header>
-<main>
+<main id="isi">
   <p class="mono">Waitlist · berhasil</p>
   <h1 id="top" tabindex="-1">Kamu sudah masuk waitlist.</h1>
   <p class="lead">Terima kasih sudah mau belajar AI dari nol bersama NERUVIA. Pendaftaranmu sudah kami terima.</p>

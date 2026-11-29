@@ -2,7 +2,7 @@
 <html lang="id">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'sha256-GR2+Mpxyeg6Ni/Q8jxzhqIWDjAzCOZq5XvwgS+EjML8='; style-src-attr 'unsafe-hashes' 'sha256-ksGPa9rBx3qdJd85P0QDyQNATrJagvS5YtLUpHxWuto='; img-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'sha256-AHkvxK2aLHSR73xPqvGve9KzF/K6HFtOCoKgZ7caBT0='; style-src-attr 'unsafe-hashes' 'sha256-ksGPa9rBx3qdJd85P0QDyQNATrJagvS5YtLUpHxWuto='; img-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'self'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kebijakan Privasi — NERUVIA</title>
 <meta name="description" content="Kebijakan Privasi NERUVIA: data apa yang dikumpulkan lewat waitlist, untuk apa, berapa lama disimpan, dan hak kamu menurut UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi.">
@@ -40,6 +40,8 @@ section{padding-top:44px;scroll-margin-top:80px}
 /* header menempel setinggi sekitar 81 px: tautan isi yang difokuskan berhenti di bawahnya */
 main a,footer a{scroll-margin-top:92px}
 @media(max-width:360px){main a,footer a{scroll-margin-top:146px}}
+/* tujuan tautan lompat: dua baris header di layar sempit tidak boleh menutup judul */
+@media(max-width:360px){#isi{scroll-margin-top:146px}}
 h2{font-size:clamp(22px,2.6vw,28px);line-height:1.2;letter-spacing:-.02em;margin-bottom:14px;display:flex;gap:12px;align-items:baseline}
 h2 span{font-family:var(--f-mono);font-size:13px;color:#666;letter-spacing:.1em}
 p,li{font-size:17px}
@@ -53,11 +55,13 @@ mark{background:#38E1FF;color:#080808;padding:0 4px;border-radius:4px}
 .ref{font-size:14px;color:#666;margin-top:10px}
 footer{border-top:1px solid var(--rule);margin-top:64px;padding-top:12px;align-items:center;font-size:14px;color:#666;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 footer a{display:inline-flex;align-items:center;min-height:44px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:10px 16px;border-radius:10px;z-index:20}.skip:focus{left:8px}
 @media(max-width:640px){.toc ol{columns:1}table{font-size:13px}th,td{padding:10px 8px 10px 0}th{font-size:11px;letter-spacing:.04em}}
 @media(max-width:400px){.bar{flex-wrap:wrap;gap:10px}.back{white-space:nowrap;font-size:14px;padding:8px 12px}}
 </style>
 </head>
 <body>
+<a class="skip" href="#isi">Lewati ke isi</a>
 <header>
   <div class="bar">
     <a class="brand" href="index.html" aria-label="NERUVIA, kembali ke beranda"><svg viewBox="7 8 133 70" aria-hidden="true"><path d="M9,11 L31,11 L72.2,54.9 L85.4,75.2 L63.8,75.2 L26.5,42 L26.5,75.2 L9,75.2Z M58.3,13 L72.3,13 L94.5,41.5 L117,10.5 L136.7,10.5 L99.5,68.5Z" fill="currentColor" stroke="currentColor" stroke-width="6" stroke-linejoin="round" fill-rule="evenodd"/></svg>NERUVIA</a>
@@ -65,7 +69,7 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
   </div>
 </header>
 
-<main>
+<main id="isi">
   <p class="mono">Kebijakan Privasi</p>
   <h1>Data kamu, dipakai seperlunya.</h1>
   <p class="meta">Versi 2 · Terakhir diperbarui 19 November 2026 · Berlaku sejak <mark>[tanggal form waitlist diaktifkan]</mark></p>
