@@ -3,7 +3,7 @@
 Tujuan: menyelesaikan web NERUVIA (fitur daftar dan galeri belajar) lewat run terjadwal. Satu run mengerjakan TEPAT SATU kegiatan. Lima tugas terjadwal berjalan berselang 50 menit sehingga satu jendela batas 5 jam berisi 5 kegiatan, masing-masing di sesi sendiri.
 
 ## Jadwal
-**Loop selesai (D5, 29 Nov 2026):** antrean habis dan kelima tugas dinonaktifkan. Uraian jadwal di bawah adalah catatan; aturan gerbang tetap berlaku untuk perubahan berikutnya.
+**Antrean habis (D5, 29 Nov 2026):** run berikutnya berhenti dengan satu kalimat. Kelima tugas masih aktif sampai Master menonaktifkannya (run D5 tidak diizinkan). Aturan gerbang tetap berlaku untuk perubahan berikutnya.
 
 Lima tugas terjadwal ("NERUVIA loop web 1" sampai "5") berjalan tiap hari di empat jendela: awal 05:15, 11:15, 17:15, 23:15 WIB. Slot 1 mulai di :15 awal jendela, slot 2 di +30, slot 3 di +60, slot 4 di +90, slot 5 di +120 menit. Jadwal ini diubah 22 Nov 17:08 atas permintaan Master supaya C1–C5 selesai sebelum limit sesi berakhir 21:39 WIB; pada 22 Nov ada dua slot tambahan sekali pakai (19:45 dan 20:15). Mulai 28 Nov hanya dua jendela (00:45 dan 06:45; jadwal itu mengembalikan menit lama). Cron yang berlaku sejak 28 Nov 18:17 WIB (Asia/Jakarta), tiap hari: slot 1 `45 0,6`, slot 2 `35 1,7`, slot 3 `25 2,8`, slot 4 `15 3,9`, slot 5 `5 4,10`, yaitu 00:45, 01:35, 02:25, 03:15, 04:05 dan 06:45, 07:35, 08:25, 09:15, 10:05 WIB. Run yang mulai sebelum Min 22 Nov 2026 00:30 WIB atau di luar dua jendela itu (termasuk run manual di luar jam tersebut) harus berhenti dengan satu kalimat tanpa mengerjakan apa pun; run di salah satu waktu slot di atas sah dan mengambil baris pertama berstatus "belum".
 

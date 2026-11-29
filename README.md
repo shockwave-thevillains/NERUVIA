@@ -2,7 +2,7 @@
 
 Situs statis (HTML + CSS + JS tanpa build, tanpa dependensi npm di situs). Landing berbasis desain **Variasi 1a** dari Claude Design, dengan tipografi raksasa yang bergerak mengikuti scroll. Branch `dev` juga memuat Ruang Belajar (pratinjau), halaman admin, dan alat uji; branch `main` tayang langsung di GitHub Pages dan hanya berisi landing dan kebijakan privasi (tanpa Ruang Belajar, admin, dan `config.js`). Jangan push atau merge ke `main` tanpa keputusan pemilik proyek (lihat `docs/loop/PERLU-KEPUTUSAN.md`).
 
-Arah produk dan desain ada di `docs/konteks/PRD.md`. Loop terjadwal 21–29 November 2026 sudah selesai: ringkasan akhir dan hasil per kegiatan di `docs/loop/PROGRESS.md`, aturan yang dipakai di `docs/loop/RUNBOOK.md`, rincian di `docs/loop/BACKLOG.md`.
+Arah produk dan desain ada di `docs/konteks/PRD.md`. Antrean loop terjadwal 21–29 November 2026 sudah habis: ringkasan akhir dan hasil per kegiatan di `docs/loop/PROGRESS.md`, aturan yang dipakai di `docs/loop/RUNBOOK.md`, rincian di `docs/loop/BACKLOG.md`.
 
 ## Struktur
 - `index.html` — landing (CSS dan JS di dalam file). `terima-kasih.html` dibuka setelah form waitlist berhasil; `kebijakan-privasi.html` memuat draf Kebijakan Privasi. `404.html` tampil untuk alamat yang tidak ada (Vercel dan GitHub Pages mengenalinya dari namanya); semua rujukannya berawalan `/`, CSP-nya hanya lewat meta, dan skrip kecilnya menyisipkan `/<repo>` bila dibuka dari GitHub Pages situs proyek
