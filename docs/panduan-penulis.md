@@ -77,7 +77,7 @@ Satu kalimat dengan awalan "Setelah pelajaran ini, kamu bisa" diikuti kata kerja
 
 ### Bagian isi (5–7 bagian)
 - Satu gagasan per bagian dan, di dalamnya, satu gagasan per paragraf. Paragraf lebih dari 120 kata ditandai C.
-- Total **700–1.100 kata** untuk seluruh pelajaran di luar `interaktif` (toleransi 50: 1.101–1.150 kata catatan C, di atas itu peringatan P). Yang dihitung: tujuan, bagian, contoh, latihan, soal (tanya, opsi, penjelasan), dan ringkasan. Pada 30 pelajaran yang ada, rentangnya 1.040–1.103 kata, rata-rata 1.091 (angka dari `docs/cek-materi.md`).
+- Total **700–1.100 kata** untuk seluruh pelajaran di luar `interaktif` (toleransi 50: 1.101–1.150 kata catatan C, di atas itu peringatan P). Yang dihitung: tujuan, bagian, contoh, latihan, soal (tanya, opsi, penjelasan), dan ringkasan. Pada 30 pelajaran yang ada, rentangnya 1.039–1.103 kata, rata-rata 1.090 (`node tools/cek-materi.mjs`, 29 Nov 2026).
 - **Kalimat pendek**: batas 30 kata per kalimat (C), di atas 37 kata menjadi P. Titik koma memisah butir daftar sehingga daftar periksa "(1) ...; (2) ..." aman. Pakai pola SPOK dan hindari anak kalimat bersarang.
 - Urutan yang dipakai pelajaran yang ada: gagasan inti, cara kerja atau langkah, batas atau risiko, lalu dua bagian penutup tetap.
 - **Dua bagian wajib**: satu berjudul memuat "Kesalahan yang sering terjadi", satu berjudul diawali "Kapan" (misalnya "Kapan tidak dipakai" atau "Kapan jangan mengandalkan jawabannya begitu saja"). Pengecoh soal berasal dari daftar kesalahan ini.
@@ -94,7 +94,7 @@ Satu teks yang berisi, berurutan: **Tahap 1 (coba)**, **Tahap 2 (perbaiki)**, **
 ### Cek pemahaman (3 soal)
 - Tepat tiga: satu tingkat **ingat**, satu **pemahaman**, satu **penerapan** pada skenario.
 - 4 opsi (validator menerima 3–5). `benar` adalah indeks dari 0. **Variasikan nomor jawaban benar** supaya tidak sama untuk ketiganya.
-- Pengecoh harus masuk akal dan berasal dari kesalahan yang sering terjadi, bukan jawaban konyol. **Samakan panjang opsi**: bila opsi benar selalu yang terpanjang, pembaca bisa menebak tanpa membaca (K13). Pada 90 soal yang ada, opsi benar adalah yang terpanjang di sekitar 70 soal (73 bila seri dihitung); jangan menambahnya.
+- Pengecoh harus masuk akal dan berasal dari kesalahan yang sering terjadi, bukan jawaban konyol. **Samakan panjang opsi**: bila opsi benar selalu yang terpanjang, pembaca bisa menebak tanpa membaca (K13). Pada 90 soal yang ada, opsi benar adalah yang terpanjang di sekitar 70 soal (74 bila seri dihitung); jangan menambahnya.
 - `jelas` menyebut mengapa jawaban benar itu benar **dan** mengapa opsi lain keliru; minimal 15 kata.
 
 ### Ringkasan

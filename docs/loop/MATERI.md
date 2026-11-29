@@ -13,7 +13,7 @@ Setiap pelajaran memuat urutan berikut, ditulis dalam Bahasa Indonesia yang sede
 6. Ringkasan: 3 butir.
 Istilah dan nada baku ada di `docs/loop/GLOSARIUM.md`. Alat bantu: `node tools/cek-materi.mjs` memeriksa panjang kalimat, struktur, dan klaim yang belum dikonfirmasi pada semua pelajaran (`docs/cek-materi.md`). Setiap draf ditandai `DRAF` sampai Master menyetujui. Tidak boleh memuat klaim yang belum dikonfirmasi (dukungan ChatGPT/Gemini/Claude tertentu, praktik dengan versi gratis, harga, sertifikat), dan tidak boleh menyalin teks dari situs lain.
 
-## Level 1 · Modul 1 · Kenalan dengan AI (sudah ada di `kursus.json`, sedang dirancang)
+## Level 1 · Modul 1 · Kenalan dengan AI (lima pelajaran sudah DRAF)
 | No | Pelajaran | Jenis | Dikerjakan di |
 |---|---|---|---|
 | 1 | Apa itu AI, dan kenapa sekarang ramai dipakai | Konsep | Draf selesai (interaktif) |
@@ -23,7 +23,7 @@ Istilah dan nada baku ada di `docs/loop/GLOSARIUM.md`. Alat bantu: `node tools/c
 | 5 | Mengecek jawaban AI sebelum dipakai | Latihan | Paket C |
 
 ## Modul tambahan (disetujui sementara lewat pelimpahan Master 21 Nov, boleh diubah)
-Dikerjakan di Paket E (Modul 2) dan Paket F (Modul 3).
+Dikerjakan di Paket E (Modul 2) dan Paket F (Modul 3); kesepuluh pelajarannya sudah DRAF.
 **Modul 2 · Prompt yang efektif**
 1. Memberi peran dan konteks
 2. Menentukan format hasil
@@ -38,7 +38,7 @@ Dikerjakan di Paket E (Modul 2) dan Paket F (Modul 3).
 4. Etika dasar: menyebut bantuan AI dan menghormati karya orang lain
 5. Kebiasaan kerja: tinjau, simpan versi, tanggung jawab tetap pada kamu
 
-Level 2 (AI untuk Kerja) dan Level 3 (AI Lanjutan) baru dirancang setelah Level 1 disetujui.
+Rencana awal menunda Level 2 dan Level 3 sampai Level 1 disetujui. Level 2 kemudian dikerjakan sebagai DRAF lewat Paket G, I, dan J (bagian di bawah; PERLU-KEPUTUSAN butir 5). Level 3 baru berupa usulan riset.
 
 ## Level 2 · Modul 1 · AI untuk Kerja (Paket G, usulan Claude)
 1. Merangkum dokumen panjang

@@ -1,6 +1,6 @@
 # Arsitektur dan alur data NERUVIA
 
-Kegiatan L4, 24 Nov 2026. Dokumen ini menjelaskan bagaimana bagian-bagian repo NERUVIA tersusun, ke mana data mengalir, apa yang dijaga di tiap titik, dan bagaimana alat pemeriksanya dijalankan. Ditulis dari pembacaan kode di branch `dev` (bukan dari ingatan atau dokumen lain), lalu setiap angka dan jalur di sini dicek ulang dengan skrip (lihat bagian 12). Tanpa kunci, tanpa identitas pembuat. Untuk menulis pelajaran, baca `docs/panduan-penulis.md`; untuk aturan run terjadwal, baca `docs/loop/RUNBOOK.md`.
+Kegiatan L4, 24 Nov 2026. Dokumen ini menjelaskan bagaimana bagian-bagian repo NERUVIA tersusun, ke mana data mengalir, apa yang dijaga di tiap titik, dan bagaimana alat pemeriksanya dijalankan. Ditulis dari pembacaan kode di branch `dev` (bukan dari ingatan atau dokumen lain). Diperbarui pada D4, 29 Nov 2026; angka dan jalur yang bisa dihitung diperiksa `tools/uji-dokumen.mjs` (lihat bagian 12). Tanpa kunci, tanpa identitas pembuat. Untuk menulis pelajaran, baca `docs/panduan-penulis.md`; untuk aturan run terjadwal, baca `docs/loop/RUNBOOK.md`.
 
 ## 1. Ringkasan dalam satu layar
 
@@ -47,18 +47,18 @@ Halaman `belajar/` tidak memanggil Supabase sama sekali. Satu-satunya permintaan
 
 ## 3. Struktur repo
 
-Jumlah berkas dihitung dari `git ls-files` pada 29 Nov 2026 (total 240 berkas terlacak).
+Jumlah berkas dihitung dari `git ls-files` pada 29 Nov 2026 (total 256 berkas terlacak).
 
 | Lokasi | Berkas | Isi | Tayang ke pengunjung? |
 |---|---|---|---|
-| akar | 9 | `index.html` (landing, CSS dan JS di dalam berkas), `terima-kasih.html`, `kebijakan-privasi.html`, `404.html`, `config.js`, `vercel.json`, `.vercelignore`, `robots.txt` (H1, 28 Nov), `README.md` | Empat halaman, `config.js`, dan `robots.txt`, ya; `vercel.json` dibaca Vercel |
+| akar | 10 | `index.html` (landing, CSS dan JS di dalam berkas), `terima-kasih.html`, `kebijakan-privasi.html`, `404.html`, `config.js`, `vercel.json`, `.vercelignore`, `robots.txt` (H1, 28 Nov), `.gitattributes` (D1), `README.md` | Empat halaman, `config.js`, dan `robots.txt`, ya; `vercel.json` dibaca Vercel |
 | `belajar/` | 5 | Ruang Belajar: `index.html` (galeri), `pelajaran.html` (penampil), `progress.js`, `ruang.css`, `komentar-draf.js` | Ya, kecuali `komentar-draf.js` (tidak dimuat halaman mana pun) |
 | `admin/` | 4 | `index.html`, `admin.js`, `materi.js`, `admin.css` | Ya di build dev; noindex; hanya admin yang bisa melihat data |
 | `content/` | 31 | `kursus.json` (katalog) dan 30 berkas `content/pelajaran/<id>.json` | Ya, dibaca lewat `fetch` |
 | `assets/` | 99 | Maskot Neru (AVIF, WebP, tiga tingkat frame animasi), logo, font lokal, Lenis | Sebagian; tujuh aset berat tanpa rujukan dikecualikan lewat `.vercelignore` |
-| `supabase/` | 8 | SQL: `waitlist.sql`, `supabase/admin/001-admin.sql` sampai `supabase/admin/004-tutup-pendaftaran.sql`, dan `supabase/draf/` (komentar, perketat waitlist, uji lokal) | Tidak dimuat halaman; ikut diterbitkan bila hosting menyajikan seluruh repo (PERLU-KEPUTUSAN butir 13) |
-| `tools/` | 49 | Validator, uji, pembuat `vercel.json` dan berkas SEO, pengukur kinerja, alat impor, dan `tools/video/` | Tidak dimuat halaman |
-| `docs/` | 35 | PRD, loop (runbook, progres, audit), keamanan, riset, draf, snapshot, video arsip | Tidak dimuat halaman |
+| `supabase/` | 8 | SQL: `waitlist.sql`, `supabase/admin/001-admin.sql` sampai `supabase/admin/004-tutup-pendaftaran.sql`, dan `supabase/draf/` (`komentar.sql`, `waitlist-s2-perketat.sql`, dan uji lokal `uji-komentar-lokal.sql`) | Tidak dimuat halaman; ikut diterbitkan bila hosting menyajikan seluruh repo (PERLU-KEPUTUSAN butir 13) |
+| `tools/` | 57 | Validator, uji, pembuat `vercel.json` dan berkas SEO, pengukur kinerja, alat impor, dan `tools/video/` | Tidak dimuat halaman |
+| `docs/` | 42 | PRD, loop (runbook, progres, audit), keamanan, riset, draf, snapshot, video arsip | Tidak dimuat halaman |
 
 Aturan penempatan: kode situs tidak boleh memuat apa pun dari `docs/`, `tools/`, atau `supabase/`. `tools/buat-vercel-json.mjs` melewati folder itu saat mencari halaman HTML.
 
@@ -164,9 +164,9 @@ Hal yang sengaja **tidak** dilakukan Supabase di tahap ini: menyimpan progres be
 
 ## 7. Hosting dan branch
 
-| Branch | Fungsi | Keadaan pada 24 Nov 2026 |
+| Branch | Fungsi | Keadaan pada 29 Nov 2026 |
 |---|---|---|
-| `main` | Tayang di GitHub Pages | 75 berkas; hanya landing lama (tanpa `belajar/`, `admin/`, `content/`, `vercel.json`); tertinggal 220 commit dari `dev`. Jangan di-merge sebelum PERLU-KEPUTUSAN butir 1, 2, 6, dan 7 selesai |
+| `main` | Tayang di GitHub Pages | 75 berkas; hanya landing lama (tanpa `belajar/`, `admin/`, `content/`, `vercel.json`); tertinggal lebih dari 250 commit dari `dev` (angka persis: `git rev-list --count origin/main..origin/dev`). Jangan di-merge sebelum PERLU-KEPUTUSAN butir 1, 2, 6, dan 7 selesai; baca juga catatan H3, H4, D1, dan D2 di berkas itu tentang apa yang ikut atau perlu dipindah |
 | `dev` | Kerja harian dan sumber pratinjau Vercel | Seluruh isi yang dibahas dokumen ini |
 | `pixel-art`, `video-pixel`, `ai-scratch` | Cabang sampingan (aset dan video, percobaan) | Bukan bagian situs; tidak disentuh loop |
 
@@ -181,6 +181,9 @@ Kode keluar seragam di alat gerbang: 0 lulus, 1 gagal, 2 lulus tetapi uji browse
 | Alat | Kapan dijalankan | Memeriksa |
 |---|---|---|
 | `tools/uji-semua.mjs` | Pintasan: `node tools/uji-semua.mjs` (inti, sekitar 3 detik), `--lengkap` (sekitar 15 detik), `--penuh` (uji keamanan dengan browser) | Menjalankan alat lain berurutan dan merangkum; tidak menulis berkas. Penjelasan: `docs/uji-semua.md` |
+| `tools/uji-uji-semua.mjs` | Saat `uji-semua.mjs` berubah | Uji mandiri alat gerbang tunggal |
+| `tools/uji-dokumen.mjs` | Saat dokumen, alat, halaman, SQL, katalog, atau aturan header berubah | Jalur dan perintah di dokumen, tautan, cakupan alat dan halaman, angka yang bisa dihitung, hash di PROGRESS, alamat email. `docs/loop/D4-DOKUMEN.md` |
+| `tools/uji-cek-materi.mjs` | Saat `cek-materi.mjs` berubah | Uji mandiri pemeriksa materi pada salinan sementara |
 | `tools/validasi-kursus.mjs` | Setiap perubahan `content/` | Skema katalog dan isi pelajaran, id berantai, XP sesuai jenis, berkas isi ada atau tidak sesuai status |
 | `tools/uji-keamanan.mjs` | Sebelum commit kode atau konten; `--cepat` untuk perubahan dokumen saja | Tujuh bagian: A rahasia (berkas dan riwayat git), B sink berbahaya, C header, D konten kursus, E uji unit, G kontrol negatif pemindai, F payload jahat di browser. Penjelasan: `docs/security/uji-keamanan.md` |
 | `tools/cek-materi.mjs` | Setelah menulis pelajaran | Heuristik gaya dan klaim yang belum dikonfirmasi; hanya membaca. `docs/cek-materi.md` |
@@ -194,9 +197,11 @@ Kode keluar seragam di alat gerbang: 0 lulus, 1 gagal, 2 lulus tetapi uji browse
 | `tools/uji-gerak.mjs` | Saat animasi atau transisi berubah | Perilaku "kurangi gerak" di tujuh halaman |
 | `tools/uji-404.mjs` | Saat `404.html` atau jangkar `#waitlist-d` berubah | Halaman 404: rujukan, meta CSP, alamat tidak dipantulkan, peniruan Vercel dan GitHub Pages |
 | `tools/uji-tautan-belajar.mjs` | Saat `#modul-d`, tautan ke Ruang Belajar, atau transisi antarbagian berubah | Tautan landing ke Ruang Belajar: tujuan, atribut, gaya, area ketuk, keyboard, tanpa JavaScript, subfolder |
-| `tools/uji-tautan.mjs` | Saat halaman, tautan, `id` tujuan, aset yang dirujuk, menu, pengalihan, atau skrip gulir jangkar berubah | Semua tautan internal statis dan diklik di browser, pendaratan jangkar landing, subfolder, daftar tautan eksternal |
+| `tools/uji-tautan.mjs`, `tools/uji-tautan-browser.mjs` | Saat halaman, tautan, `id` tujuan, aset yang dirujuk, menu, pengalihan, atau skrip gulir jangkar berubah | Semua tautan internal statis dan diklik di browser, pendaratan jangkar landing, subfolder, daftar tautan eksternal |
 | `tools/uji-viewport.mjs` | Saat tata letak, gaya, atau teks halaman mana pun berubah | Tujuh halaman pada lima lebar: teks keluar, terpotong, menimpa, tertutup, hilang; gulir samping; area ketuk; huruf kecil; tidak memeriksa CSP |
 | `tools/uji-keyboard.mjs` | Saat elemen interaktif, gaya fokus, header, menu, form, soal, atau galeri berubah | Urutan Tab, cincin fokus, fokus tertutup, perilaku keyboard, masukan jahat |
+| `tools/uji-aksesibilitas.mjs` | Saat tata letak, teks, warna, kontrol form, atribut ARIA, tingkat judul, tautan lompat, atau gaya warna paksa berubah | Aksesibilitas halaman publik dan kerangka admin (kode A01–A26, S01–S10), termasuk perilaku galeri. `docs/loop/D3-AKSESIBILITAS.md` |
+| `tools/uji-komentar-draf.mjs` | Saat kerangka komentar atau SQL drafnya berubah | Validasi, kesamaan aturan JavaScript dan SQL, render tanpa XSS. Uji SQL lokal terpisah: `supabase/draf/uji-komentar-lokal.sql` |
 | `tools/uji-latihan-interaktif.mjs`, `tools/uji-lanjut-belajar.mjs`, `tools/uji-impor-progres.mjs` | Saat bagian terkait berubah | Latihan interaktif, tombol Lanjut, impor progres (data rusak dan payload jahat) |
 | `tools/impor-draf.mjs` dan `tools/uji-impor-draf.mjs` | Memasukkan draf dari admin | Alat impor dan ujinya |
 | `tools/ukur-muat.mjs`, `tools/uji-muat-neru.mjs`, `tools/ukur-cls-font.mjs` | Pengukuran kinerja | LCP, CLS, perilaku muat frame Neru. Angka di `docs/loop/PERFORMA.md` |
@@ -242,6 +247,8 @@ Batas yang dijaga kode: semua data dari JSON, form, impor, dan penyimpanan lokal
 - **Kebijakan privasi** masih memuat placeholder identitas pengendali data; form tidak boleh menerima data nyata dari publik sebelum itu selesai (PERLU-KEPUTUSAN butir 2).
 - **Klaim landing yang belum dikonfirmasi** (Level 1 gratis, dukungan chatbot tertentu, praktik dengan versi gratis, sertifikat, harga) menghalangi merge ke `main`.
 - **Satu project Supabase untuk dev.** Produksi belum ada; pindah project berarti mengganti `config.js`, membuat ulang `vercel.json`, dan menerapkan `004` sebelum menerima lalu lintas.
+- **Alamat resmi situs belum diputuskan** (PERLU-KEPUTUSAN butir 17), jadi sitemap, tautan kanonik, dan gambar pratinjau tautan belum terbit.
+- **Belum diperiksa pada URL nyata:** header dan CSP di Vercel, halaman 404 di hosting, dan perilaku di Safari serta Firefox (lihat butir 10, H2, H4, dan D1 di PERLU-KEPUTUSAN).
 - **Tidak ada pemantauan galat atau analitik** di situs. Tidak ada cara mengetahui pelajaran mana yang macet kecuali ditanyakan langsung.
 
 ### Ketidakcocokan dokumen yang ditemukan saat menulis ini
@@ -252,6 +259,8 @@ Batas yang dijaga kode: semua data dari JSON, form, impor, dan penyimpanan lokal
 | `docs/waitlist-backend.md` baris "Status: draf. Proyek Supabase belum dibuat dan SQL belum diterapkan" bertentangan dengan bagian "Status sambungan (21 Nov 2026)" di berkas yang sama | Baris status diperbarui pada commit yang sama |
 | Komentar kepala `supabase/waitlist.sql` masih menulis "STATUS: DRAF. Belum diterapkan ke proyek mana pun" padahal tabelnya sudah diterapkan ke `neruvia-dev` | Tidak diubah (run terjadwal tidak boleh menyentuh `supabase/`); dicatat untuk dibersihkan oleh Claude interaktif atau Master |
 
+Temuan D4 (29 Nov 2026) saat mencocokkan ulang dokumen dengan repo, beserta tindakannya, ada di `docs/loop/D4-DOKUMEN.md`. Komentar kepala `supabase/waitlist.sql` pada tabel di atas masih belum diubah.
+
 ## 12. Cara dokumen ini diperiksa
 
-Setiap jalur berkas dalam tanda kutip balik, setiap perintah `node tools/...`, setiap opsi yang disebut, setiap jumlah berkas, dan setiap nama kunci penyimpanan, tabel, view, trigger, dan kunci header diperiksa dengan skrip sekali pakai terhadap isi repo pada commit yang sama dengan dokumen ini. Hasil dan jumlah pemeriksaan dicatat di kolom hasil `docs/loop/PROGRESS.md` untuk kegiatan L4. Bila struktur repo berubah (berkas atau folder baru, alat baru, objek Supabase baru, alur baru), perbarui bagian 3, 6, atau 8 di sini dan catat di commit yang sama.
+`node tools/uji-dokumen.mjs` memeriksa jalur berkas dalam tanda kutip balik, perintah `node tools/...` beserta opsinya, tautan, cakupan alat, halaman, dan SQL, jumlah berkas di bagian 3, jumlah level, pelajaran, dan id di bagian 5.2, jumlah aturan header di bagian 5.6, serta hash commit di antrean `docs/loop/PROGRESS.md`. Alat itu tidak menilai apakah sebuah kalimat masih benar (misalnya "sudah diterapkan" atau nama kunci penyimpanan); pada L4 hal seperti itu diperiksa dengan skrip sekali pakai, dan sesudahnya menjadi tugas peninjau. Bila struktur repo berubah (berkas atau folder baru, alat baru, objek Supabase baru, alur baru), perbarui bagian 3, 6, atau 8 di sini dan catat di commit yang sama.

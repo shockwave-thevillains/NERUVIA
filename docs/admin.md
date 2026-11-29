@@ -5,7 +5,7 @@ Tujuan: satu tempat untuk memantau pendaftar (dan kelak penjualan) serta memasuk
 ## Tahap
 | Tahap | Isi | Status |
 |---|---|---|
-| 1 | Skema admin, halaman `admin/` (masuk, keluar, total pendaftar), CSP | Halaman selesai. SQL diterapkan ke `neruvia-dev` 22 Nov 2026 (migrasi `admin_tahap1`); uji RLS lulus. Tinggal membuat akun admin (langkah 2-3 di bawah) dan login sungguhan |
+| 1 | Skema admin, halaman `admin/` (masuk, keluar, total pendaftar), CSP | Halaman selesai. SQL diterapkan ke `neruvia-dev` 22 Nov 2026 (migrasi `admin_tahap1`); uji RLS lulus. Tinggal membuat akun admin sungguhan (langkah di bagian "Menyiapkan akun admin sungguhan") dan login sungguhan |
 | 2 | Dashboard waitlist: total, hari ini, 7 hari terakhir, grafik 14 hari (WIB), pendaftar per level, 10 pendaftar terbaru dengan email disamarkan, ekspor CSV aman rumus | Selesai. View `waitlist_per_hari` dan `waitlist_per_jalur` (security invoker) diterapkan ke `neruvia-dev` 22 Nov 2026 (`supabase/admin/002-dashboard.sql`) |
 | 3 | Editor draf pelajaran (divalidasi seperti `validasi-kursus.mjs`, disimpan sebagai draf, unduh JSON) dan unggah video ke Supabase Storage | Selesai. Tabel `pelajaran_draf` dan bucket privat `video-materi` diterapkan ke `neruvia-dev` 22 Nov 2026 (`supabase/admin/003-draf-video.sql`) |
 
@@ -25,13 +25,16 @@ Tidak ada pihak luar yang boleh membuat akun. Penutup: trigger `tolak_pendaftara
 - Sakelar "Allow new users to sign up" di dashboard (Authentication, Sign In / Providers) sebaiknya ikut dimatikan. Konektor tidak bisa mengubahnya, jadi Master yang menekannya.
 - Proyek produksi (bila dibuat nanti) belum memakai trigger ini. Terapkan 004 sebelum proyek itu menerima lalu lintas.
 
-## Menyiapkan akun admin pertama (Master)
+## Menyiapkan akun admin sungguhan (Master)
+Pendaftaran akun sedang ditutup oleh trigger `tolak_pendaftaran`, jadi "Add user" di dashboard akan ditolak selama trigger terpasang. Urutannya:
 1. Sudah selesai: `supabase/admin/001-admin.sql` diterapkan ke `neruvia-dev` (22 Nov 2026).
-2. Dashboard Supabase, Authentication, Users, Add user: isi email dan kata sandi kuat (panjang, unik), centang auto confirm.
-3. Jalankan di SQL Editor (ganti emailnya):
+2. Di SQL Editor, buka sementara: `drop trigger tolak_pendaftaran on auth.users;`
+3. Dashboard Supabase, Authentication, Users, Add user: isi email dan kata sandi kuat (panjang, unik), centang auto confirm.
+4. Segera tutup lagi: `create trigger tolak_pendaftaran before insert on auth.users for each row execute function private.tolak_pendaftaran();`
+5. Daftarkan sebagai admin di SQL Editor (ganti emailnya):
    `insert into public.admins (user_id, catatan) select id, 'pemilik' from auth.users where email = 'email-kamu@contoh.com';`
-4. Buka `/admin/` di build dev dan masuk.
-5. Pendaftaran akun baru sudah ditutup (22 Nov 2026) lewat trigger `tolak_pendaftaran` di `auth.users` (`supabase/admin/004-tutup-pendaftaran.sql`): setiap INSERT ke `auth.users` ditolak, termasuk pembuatan user dari dashboard. Untuk membuat akun admin baru, hapus trigger itu sebentar (perintahnya ada di berkas SQL), buat user, lalu pasang lagi. Sakelar bawaan Supabase (Authentication, Sign In / Providers, "Allow new users to sign up") setara dan sebaiknya ikut dimatikan oleh Master. Disarankan juga mengaktifkan MFA TOTP untuk akun admin; tahap berikutnya akan menuntut AAL2 bila MFA aktif.
+6. Buka `/admin/` di build dev dan masuk.
+7. Disarankan: aktifkan MFA TOTP untuk akun admin (tahap berikutnya akan menuntut AAL2 bila MFA aktif), matikan sakelar bawaan Supabase (Authentication, Sign In / Providers, "Allow new users to sign up"), serta ganti sandi atau hapus akun dummy admin (PERLU-KEPUTUSAN butir 11).
 
 ## Memasukkan draf pelajaran ke situs
 1. Di `/admin/`, buka draf, klik "Unduh JSON".

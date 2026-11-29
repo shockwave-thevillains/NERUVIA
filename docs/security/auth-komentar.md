@@ -40,7 +40,7 @@ Dokumentasi Supabase (dibaca 22 Nov 2026) menyebut pengirim email bawaan dibatas
 
 ### Pengaturan Auth yang harus dipastikan Master di dashboard (tidak terjangkau alat otomatis)
 
-1. Selama login belum dipakai: matikan pendaftaran akun baru (K2). Tabel `auth.users` per 22 Nov berisi 0 akun.
+1. Selama login belum dipakai: pendaftaran akun baru harus tertutup (K2). Sejak 22 Nov 2026 database menolaknya lewat trigger `tolak_pendaftaran` (`supabase/admin/004-tutup-pendaftaran.sql`, rincian di `docs/admin.md`); sakelar signup di dashboard sebaiknya ikut dimatikan. Saat rancangan ini ditulis tabel `auth.users` berisi 0 akun; sesudahnya dibuat satu akun uji admin (PERLU-KEPUTUSAN butir 11). Membuka pendaftaran hanya keputusan Master.
 2. Saat diaktifkan: wajibkan konfirmasi email sebelum sesi dibuat. Tanpa itu, siapa pun bisa memakai email orang lain.
 3. Batas laju Auth (Authentication, Rate Limits): defaultnya menurut dokumentasi 30 permintaan per 5 menit per IP untuk pendaftaran dan masuk, dan 150 per 5 menit per IP untuk penyegaran token. Turunkan sesuai kebutuhan; batas dapat diubah di dashboard.
 4. CAPTCHA di Auth (Bot and Abuse Protection): Supabase mendukung hCaptcha dan Cloudflare Turnstile; token dikirim klien sebagai `captchaToken`. Turnstile butuh akun Cloudflare milik Master (PERLU-KEPUTUSAN butir 8b).

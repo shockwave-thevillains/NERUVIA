@@ -34,14 +34,18 @@ Kurikulum: pakai AI dulu, baru pakai AI dengan aman. Level 1 Modul 1 "Kenalan de
 - Dilarang: statistik atau klaim sosial tanpa data (peserta, rating, jumlah kursus), wajah manusia, logo merek lain, teks yang disalin dari situs referensi.
 
 ## 5. Fitur MVP dan status
-| Fitur | Status 21 Nov |
+Status diperbarui 29 Nov 2026 dari isi branch `dev` (bukan dari situs yang tayang di `main`).
+
+| Fitur | Status 29 Nov |
 |---|---|
 | Landing dengan form waitlist | Ada di branch dev, tersambung ke Supabase neruvia-dev (pratinjau terlindungi login Vercel) |
 | Halaman terima kasih | Ada |
 | Ruang Belajar (pratinjau): galeri level, halaman pelajaran, soal cek pemahaman, XP, streak, badge, ekspor/impor progres; pelajaran berisi diberi penanda DRAF; tombol Mulai/Lanjutkan belajar di kartu level dan tautan Lanjut setelah menandai selesai (tidak berpindah sendiri) | Ada, noindex; ditautkan dari bagian Intip modul 1 di landing (H3, 29 Nov, hanya `dev`) |
 | Pelajaran tertulis Level 1 | Modul 1: draf 5 dari 5. Modul 2: draf 5 dari 5. Modul 3: draf 5 dari 5 |
-| Pelajaran tertulis Level 2 | Modul 1: draf 5 dari 5 (pelajaran 1 sampai 5). Modul 2: draf 5 dari 5 (pelajaran 1 sampai 5). Modul 3: draf 1 dari 5 (pelajaran 1) |
-| Login, komentar, pembayaran | Belum. Dirancang aman lebih dulu sebagai draf |
+| Pelajaran tertulis Level 2 | Modul 1: draf 5 dari 5 (pelajaran 1 sampai 5). Modul 2: draf 5 dari 5 (pelajaran 1 sampai 5). Modul 3: draf 5 dari 5 (pelajaran 1 sampai 5) |
+| Halaman admin (`admin/`): masuk, ringkasan waitlist, editor draf pelajaran, unggah video | Ada di build dev, noindex; akun sungguhan menunggu pemilik proyek (`docs/admin.md`) |
+| Halaman 404, meta pratinjau tautan, `robots.txt` | Ada di `dev`. Alamat resmi belum diputuskan, jadi sitemap dan tautan kanonik belum terbit |
+| Login pelajar, komentar, pembayaran | Belum. Login dan komentar baru berupa rancangan dan draf nonaktif; pendaftaran akun ditutup selama beta |
 | Sertifikat, mode baca tenang, mode hemat data | Setelah MVP, belum diputuskan |
 
 ## 6. Keamanan dan privasi
@@ -52,7 +56,7 @@ Kurikulum: pakai AI dulu, baru pakai AI dengan aman. Level 1 Modul 1 "Kenalan de
 - Kebijakan privasi: identitas pengendali data belum terisi dan bentrok dengan keinginan anonim. Form tidak boleh menerima data nyata dari publik sebelum itu diputuskan dengan nasihat advokat.
 
 ## 7. Teknologi
-- Fase 1 (sekarang): HTML statis satu berkas, JavaScript murni, Supabase untuk waitlist, hosting GitHub Pages (main) dan Vercel preview (dev).
+- Fase 1 (sekarang): halaman HTML statis tanpa build, JavaScript murni, Supabase untuk waitlist, hosting GitHub Pages (main) dan Vercel preview (dev).
 - Fase platform penuh: Next.js di Vercel, Supabase (ap-southeast-1, RLS), Mux untuk video bila ada, pembayaran Midtrans atau Xendit, email Resend. Dikunci setelah gerbang G1.
 
 ## 8. Pertanyaan terbuka

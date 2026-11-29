@@ -8,19 +8,17 @@ Status (diperbarui 24 Nov 2026): proyek `neruvia-dev` sudah ada dan SQL sudah di
 3. Buat proyek Supabase. Pilih wilayah, lalu catat dampaknya pada pernyataan transfer data di kebijakan privasi.
 
 ## Langkah penyambungan
-1. Jalankan `supabase/waitlist.sql` di SQL Editor proyek itu.
-2. Di `index.html`, sebelum skrip utama, tambahkan:
-   ```html
-   <script>
+1. Jalankan `supabase/waitlist.sql` di SQL Editor proyek itu, lalu bagian A sampai C `supabase/draf/waitlist-s2-perketat.sql` (aturan yang sama ketatnya dengan klien).
+2. Isi `config.js` (dimuat `index.html` dan `admin/`), bukan blok skrip baru di halaman:
+   ```js
    window.NERUVIA_WAITLIST_ENDPOINT = 'https://<ref>.supabase.co/rest/v1/waitlist';
    window.NERUVIA_WAITLIST_HEADERS = {
-     apikey: '<anon key>',
-     Authorization: 'Bearer <anon key>',
+     apikey: '<kunci publishable>',
+     Authorization: 'Bearer <kunci publishable>',
      Prefer: 'return=minimal'
    };
-   </script>
    ```
-   Anon key memang publik. Keamanan data bertumpu pada RLS di SQL: anon hanya boleh insert, tidak boleh membaca.
+   Kunci publishable memang publik. Keamanan data bertumpu pada RLS di SQL: anon hanya boleh insert, tidak boleh membaca. Kunci rahasia tidak boleh masuk repo. Sesudahnya jalankan `node tools/buat-vercel-json.mjs` (host Supabase di CSP dibaca dari `config.js`) dan `node tools/uji-keamanan.mjs`.
 3. Uji dari browser: kirim satu email uji, lalu cek barisnya di dashboard. Kirim email yang sama lagi dan pastikan form tetap menampilkan sukses (server membalas 409, form memperlakukannya sebagai sukses supaya orang luar tidak bisa menebak email mana yang sudah terdaftar).
 4. Aktifkan pembatasan di sisi Supabase (rate limit proyek) dan pertimbangkan CAPTCHA (Cloudflare Turnstile) bila spam muncul. Honeypot dan penjaga waktu di sisi klien hanya menahan bot sederhana.
 
@@ -42,7 +40,7 @@ Catat permintaan dan waktunya sebelum menghapus.
 - Belum teruji: kirim form dari browser sampai baris masuk ke tabel. Sandbox Claude tidak boleh mengakses host Supabase, jadi uji ini harus dari browser Master pada URL preview.
 
 ## Aturan input (S2, 22 Nov 2026)
-Klien (`index.html`) dan server (draf `supabase/draf/waitlist-s2-perketat.sql`) memakai aturan yang sama. Server tidak boleh lebih longgar daripada klien, jadi tiap perubahan aturan diubah di kedua tempat.
+Klien (`index.html`) dan server (`supabase/draf/waitlist-s2-perketat.sql`) memakai aturan yang sama. Server tidak boleh lebih longgar daripada klien, jadi tiap perubahan aturan diubah di kedua tempat.
 - Normalisasi di klien sebelum validasi dan kirim: Unicode NFKC, buang karakter kontrol, lebar nol, dan pengecoh arah teks (bidi), tab dan baris baru jadi spasi, spasi beruntun jadi satu, ujung dipangkas. Server tidak memperbaiki; nilai yang masih memuat karakter itu ditolak.
 - Nama (boleh kosong, dikirim `null` bila kosong): maksimal 60 karakter (titik kode, bukan unit UTF-16), hanya huruf, tanda diakritik, angka, spasi, titik, apostrof, dan tanda hubung, dan diawali huruf atau angka. Awalan `=`, `+`, `-`, `@` ditolak sehingga ekspor ke spreadsheet tidak menjadi rumus. Baris lama atau data dari sumber lain tetap perlu dijaga: saat mengekspor ke spreadsheet, awali sel yang berawalan `=`, `+`, `-`, atau `@` dengan tanda petik.
 - Email: ASCII saja, bagian lokal maksimal 64 karakter dan diawali huruf atau angka, tanpa titik ganda, domain berlabel huruf/angka/strip, TLD 2–24 huruf, total maksimal 254. Email internasional (IDN) belum didukung.
@@ -53,5 +51,4 @@ Klien (`index.html`) dan server (draf `supabase/draf/waitlist-s2-perketat.sql`) 
 Uji yang dijalankan run S2 (Postgres 16 lokal, peran anon): 13 nama dan 10 email buruk ditolak dengan galat 23514, teks persetujuan asing ditolak, `id` dan `created_at` ditolak (42501), nama dan email sah diterima, termasuk "José Ñandú" dan alamat dengan tanda plus. Uji banding klien vs server atas 32 nama dan 27 email: tidak ada nilai yang ditolak klien tetapi diterima server, dan tidak ada nilai yang diterima klien tetapi ditolak server (selain email yang sudah ada di tabel uji).
 
 ## Status penerapan draf S2
-`supabase/draf/waitlist-s2-perketat.sql` BELUM diterapkan ke `neruvia-dev`; Master yang menerapkannya (lihat PERLU-KEPUTUSAN butir 9). Bagian D (fungsi `join_waitlist`, perbaikan K1) hanya berguna bila klien dialihkan ke `/rest/v1/rpc/join_waitlist`; itu mengubah endpoint form dan tidak dikerjakan run otomatis.
-
+Bagian A sampai C `supabase/draf/waitlist-s2-perketat.sql` beserta validasi penuhnya **sudah diterapkan** ke `neruvia-dev` pada 22 Nov 2026 (catatan di PERLU-KEPUTUSAN butir 9; run terjadwal tidak memeriksa ulang di Supabase). Bagian D (fungsi `join_waitlist`, perbaikan K1) **belum** diterapkan; ia hanya berguna bila klien dialihkan ke `/rest/v1/rpc/join_waitlist`, dan itu mengubah endpoint form sehingga menunggu keputusan Master.
