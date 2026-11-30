@@ -231,7 +231,7 @@ if (chromium) {
         if (pecahan === 0.6 || pecahan === 0.65) {
           cek(u.baris === 1, `${L}: teks tautan ${u.baris} baris`);
           cek(u.kontras >= 4.5, `${L}: kontras ${u.kontras.toFixed(2)} (${u.warna} di ${u.latar})`);
-          cek(u.garis === 'underline' && u.warnaGaris === 'rgb(56, 225, 255)', `${L}: garis bawah cyan tidak tampil (${u.garis} ${u.warnaGaris})`);
+          cek(u.garis === 'underline' && u.warnaGaris === 'rgb(21, 80, 232)', `${L}: garis bawah biru tidak tampil (${u.garis} ${u.warnaGaris})`);
         }
       }
       if (gerak === 'no-preference') {
@@ -278,7 +278,7 @@ if (chromium) {
       if (fokus) {
         await page.waitForTimeout(1800);
         const o = await page.evaluate(() => { const a = document.activeElement, s = getComputedStyle(a), r = a.getBoundingClientRect(); const e = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2); return { gaya: s.outlineStyle, tebal: parseFloat(s.outlineWidth), warna: s.outlineColor, tampak: r.top >= 0 && r.bottom <= innerHeight && (e === a || a.contains(e)) }; });
-        cek(o.gaya !== 'none' && o.tebal >= 2 && o.warna === 'rgb(8, 8, 8)', `${lebar} keyboard: cincin fokus ${JSON.stringify(o)}`);
+        cek(o.gaya !== 'none' && o.tebal >= 2 && o.warna === 'rgb(11, 20, 51)', `${lebar} keyboard: cincin fokus ${JSON.stringify(o)}`);
         cek(o.tampak, `${lebar} keyboard: tautan berfokus tidak terlihat di layar`);
         await page.keyboard.press('Tab');
         const lanjut = await page.evaluate(() => !!document.activeElement.closest('#faq-d, #modul-d'));

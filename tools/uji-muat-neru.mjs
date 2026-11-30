@@ -1,9 +1,10 @@
 #!/usr/bin/env node
-/* Uji perilaku muat frame Neru di hero (kegiatan B1).
+/* Uji Neru pixel art di hero (menggantikan uji 21 frame raster lama).
    Pakai: node tools/uji-muat-neru.mjs   (keluar 0 bila lulus, 1 bila ada yang gagal, 2 bila Playwright tidak ada)
-   Memastikan: frame animasi tidak diminta sebelum event load, berprioritas rendah, memakai folder sesuai kerapatan layar,
-   animasi menyala setelah semua frame siap, dan jalur negatif aman: reduced-motion, hemat data, jaringan 2G, JS mati,
-   frame 404, frame dibatalkan, tab tersembunyi, nilai connection yang janggal, gerak mouse sebelum frame siap. */
+   Memastikan: gambar diam (tanpa JS atau gerak dikurangi) tetap tampil dan cukup untuk LCP; sprite sheet dimuat sekali dan
+   kecil; canvas menyala dengan skala piksel bulat (kelipatan 120) di setiap kerapatan layar; kepala menoleh mengikuti kursor
+   (piksel canvas berbeda untuk kursor kiri, tengah, kanan); canvas punya nama aksesibel; jalur negatif aman: reduced-motion,
+   JS mati, sprite 404, sprite rusak. */
 import { createServer } from 'node:http';
 import { readFileSync, existsSync, statSync } from 'node:fs';
 import { createRequire } from 'node:module';
@@ -17,15 +18,24 @@ const cek = (ok, ket) => { if (ok) lulus++; else { gagal++; console.log('  GAGAL
 
 /* ---- bagian statis (tanpa browser) ---- */
 const html = readFileSync(join(ROOT, 'index.html'), 'utf8');
-const imgHero = (html.match(/<img[^>]*src="assets\/neru\.webp"[^>]*>/) || [''])[0];
-const preload = (html.match(/<link[^>]*rel="preload"[^>]*imagesrcset="assets\/neru-512\.avif[^>]*>/) || [''])[0];
+const imgHero = (html.match(/<img[^>]*src="assets\/neru-pixel-0\.png"[^>]*>/) || [''])[0];
+const preloads = html.match(/<link[^>]*rel="preload"[^>]*as="image"[^>]*>/g) || [];
 const imgWave = (html.match(/<img[^>]*src="assets\/neru-wave\.webp"[^>]*>/) || [''])[0];
+cek(imgHero !== '', 'gambar diam hero harus assets/neru-pixel-0.png');
 cek(/fetchpriority="high"/.test(imgHero), 'gambar hero harus fetchpriority=high');
 cek(!/loading="lazy"/.test(imgHero), 'gambar hero (LCP) tidak boleh loading=lazy');
-cek(/fetchpriority="high"/.test(preload), 'preload gambar hero harus fetchpriority=high');
-cek(/type="image\/avif"/.test(preload) && /imagesizes="/.test(preload), 'preload hero memakai AVIF dengan imagesizes (satu preload saja, supaya tidak ada unduhan ganda)');
-cek((html.match(/<link[^>]*rel="preload"[^>]*as="image"/g) || []).length === 1, 'hanya satu preload gambar di beranda');
+cek(/width="120"/.test(imgHero) && /height="124"/.test(imgHero), 'gambar hero harus berukuran 120x124 supaya tata letak tidak bergeser');
+cek(/alt="[^"]{12,}"/.test(imgHero), 'gambar hero harus punya alt yang menjelaskan adegan');
+cek(preloads.length === 1 && /neru-pixel-0\.png/.test(preloads[0]) && /fetchpriority="high"/.test(preloads[0]), 'tepat satu preload gambar, menunjuk neru-pixel-0.png dan fetchpriority=high');
 cek(/loading="lazy"/.test(imgWave) && /decoding="async"/.test(imgWave), 'gambar wave harus loading=lazy dan decoding=async');
+const sheetPath = join(ROOT, 'assets', 'neru-pixel.png');
+cek(existsSync(sheetPath), 'assets/neru-pixel.png harus ada (jalankan python3 tools/buat-neru-pixel.py)');
+if (existsSync(sheetPath)) {
+  const b = readFileSync(sheetPath);
+  cek(b.readUInt32BE(16) === 120 * 18 && b.readUInt32BE(20) === 124, `sprite sheet harus 2160x124 (ada ${b.readUInt32BE(16)}x${b.readUInt32BE(20)})`);
+  cek(b.length <= 40 * 1024, `sprite sheet harus <= 40 KB (ada ${(b.length / 1024).toFixed(1)} KB)`);
+}
+cek(!/maskot-animasi\//.test(html), 'beranda tidak lagi memuat frame raster lama');
 
 let chromium;
 try { ({ chromium } = createRequire(import.meta.url)('playwright')); } catch { console.log('Playwright tidak tersedia: uji browser dilewati'); console.log(`${lulus} lulus, ${gagal} gagal (statis saja)`); process.exit(gagal ? 1 : 2); }
@@ -43,108 +53,100 @@ const server = await new Promise((res) => {
 });
 const base = 'http://127.0.0.1:' + server.address().port;
 const browser = await chromium.launch();
-const PROF = { d1440: { viewport: { width: 1440, height: 900 }, deviceScaleFactor: 1 }, d1440x2: { viewport: { width: 1440, height: 900 }, deviceScaleFactor: 2 }, d1440x125: { viewport: { width: 1440, height: 900 }, deviceScaleFactor: 1.25 }, t768: { viewport: { width: 768, height: 1024 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true }, m360x1: { viewport: { width: 360, height: 740 }, deviceScaleFactor: 1, isMobile: true, hasTouch: true }, m430: { viewport: { width: 430, height: 932 }, deviceScaleFactor: 3, isMobile: true, hasTouch: true }, m390: { viewport: { width: 390, height: 844 }, deviceScaleFactor: 3, isMobile: true, hasTouch: true } };
+const PROF = {
+  d1440: { viewport: { width: 1440, height: 900 }, deviceScaleFactor: 1 },
+  d1440x2: { viewport: { width: 1440, height: 900 }, deviceScaleFactor: 2 },
+  d1440x125: { viewport: { width: 1440, height: 900 }, deviceScaleFactor: 1.25 },
+  t768: { viewport: { width: 768, height: 1024 }, deviceScaleFactor: 2 },
+  m390: { viewport: { width: 390, height: 844 }, deviceScaleFactor: 3 },
+  m360: { viewport: { width: 360, height: 740 }, deviceScaleFactor: 1 },
+};
 
-/* buka halaman dengan opsi; kembalikan ringkasan */
 async function buka(profil, o = {}) {
   const ctx = await browser.newContext({ ...PROF[profil], reducedMotion: o.reduce ? 'reduce' : 'no-preference', javaScriptEnabled: o.js !== false });
   const page = await ctx.newPage();
-  const cdp = await ctx.newCDPSession(page);
-  await cdp.send('Network.enable');
-  const prio = [];
-  cdp.on('Network.requestWillBeSent', (e) => { if (/maskot-animasi\/frames/.test(e.request.url)) prio.push(e.request.initialPriority); });
-  const galat = [], frames = [];
+  const galat = [], sheetReq = [];
   page.on('pageerror', (e) => galat.push(String(e)));
-  page.on('request', (r) => { if (/maskot-animasi\/frames/.test(r.url())) frames.push(r.url()); });
-  if (o.init) await page.addInitScript(o.init);
-  if (o.route) await page.route('**/maskot-animasi/frames*/**', o.route);
-  await page.goto(base + '/', { waitUntil: o.tunggu || 'load' });
-  if (o.sebelum) await o.sebelum(page);
-  if (o.live) await page.waitForFunction(() => document.getElementById('neru').classList.contains('live'), null, { timeout: 30000 }).catch(() => {});
-  else await page.waitForTimeout(o.diam ?? 3500);
-  const k = o.js === false ? { live: false, imgTampil: true } : await page.evaluate(() => {
-    const n = document.getElementById('neru'), im = n.querySelector('img'), cv = n.querySelector('canvas');
-    const mulaiLoad = performance.getEntriesByType('navigation')[0].loadEventStart;
-    const fr = performance.getEntriesByType('resource').filter((e) => /maskot-animasi\/frames/.test(e.name));
-    let piksel = 0;
-    try { const d = cv.getContext('2d').getImageData(0, 0, cv.width, cv.height).data; for (let i = 3; i < d.length; i += 4 * 97) if (d[i]) piksel++; } catch (e) { piksel = -1; }
-    return {
-      live: n.classList.contains('live'), imgTampil: getComputedStyle(im).display !== 'none', cvTampil: getComputedStyle(cv).display !== 'none',
-      cvW: cv.width, piksel, frameSebelumLoad: fr.filter((e) => e.startTime < mulaiLoad).length,
-    };
-  });
-  const hasil = { ...k, galat, frames, prio, adaFrame: frames.length };
-  await ctx.close();
-  return hasil;
-}
-
-/* 1. jalur normal: desktop dan HP */
-/* tiga tingkat frame menurut piksel fisik kotak Neru: <=700 frames (547), 701-900 frames-m (820), >900 frames-2x (1094) */
-for (const [p, dirOk, lebar] of [['d1440', '/frames/', 547], ['m390', '/frames-m/', 820], ['d1440x2', '/frames-2x/', 1094], ['d1440x125', '/frames-m/', 820], ['t768', '/frames-m/', 820], ['m360x1', '/frames/', 547], ['m430', '/frames-m/', 820]]) {
-  const r = await buka(p, { live: true });
-  cek(r.frameSebelumLoad === 0, `${p}: tidak ada frame diminta sebelum load (ada ${r.frameSebelumLoad})`);
-  cek(r.frames.length === 21, `${p}: 21 frame diminta (ada ${r.frames.length})`);
-  cek(r.frames.every((u) => u.includes(dirOk)), `${p}: folder frame sesuai kerapatan layar (${dirOk})`);
-  cek(r.prio.length === 21 && r.prio.every((x) => x === 'Low' || x === 'VeryLow'), `${p}: semua frame berprioritas rendah (${[...new Set(r.prio)].join(',')})`);
-  cek(r.live && r.cvTampil && !r.imgTampil, `${p}: animasi menyala, canvas tampil, gambar diam disembunyikan`);
-  cek(r.cvW === lebar, `${p}: lebar canvas ${lebar} (ada ${r.cvW})`);
-  cek(r.piksel > 50, `${p}: canvas berisi gambar (piksel tidak transparan ${r.piksel})`);
-  cek(r.galat.length === 0, `${p}: tanpa galat skrip (${r.galat.join('; ')})`);
-}
-
-/* 2. jalur negatif: tidak ada frame dan Neru tetap gambar diam */
-const diam = (nama, r) => {
-  cek(r.adaFrame === 0, `${nama}: tidak ada permintaan frame (ada ${r.adaFrame})`);
-  cek(!r.live && r.imgTampil, `${nama}: tidak live, gambar diam tetap tampil`);
-  cek(r.galat.length === 0, `${nama}: tanpa galat skrip (${r.galat.join('; ')})`);
-};
-diam('reduced-motion', await buka('d1440', { reduce: true }));
-diam('JS dimatikan', await buka('d1440', { js: false, diam: 800 }));
-const konek = (v) => `Object.defineProperty(navigator,'connection',{configurable:true,get:()=>(${v})})`;
-diam('saveData', await buka('d1440', { init: konek('{saveData:true,effectiveType:"4g"}') }));
-diam('effectiveType 2g', await buka('d1440', { init: konek('{saveData:false,effectiveType:"2g"}') }));
-diam('effectiveType slow-2g', await buka('d1440', { init: konek('{saveData:false,effectiveType:"slow-2g"}') }));
-
-/* 3. kontrol positif: 3g dan 4g tetap memuat; nilai janggal tidak merusak */
-for (const [nama, v] of [['3g', '{saveData:false,effectiveType:"3g"}'], ['4g', '{saveData:false,effectiveType:"4g"}'], ['connection tanpa field', '{}'], ['connection null', 'null'],
-  ['effectiveType janggal', '{effectiveType:"<img src=x onerror=alert(1)>"}'], ['effectiveType angka', '{effectiveType:5}'], ['effectiveType 1 MB', '{effectiveType:"a".repeat(1e6)}']]) {
-  const r = await buka('d1440', { init: konek(v), live: true });
-  cek(r.live && r.adaFrame === 21 && r.galat.length === 0, `connection ${nama}: tetap memuat 21 frame dan menyala tanpa galat (frame ${r.adaFrame}, galat ${r.galat.length})`);
-}
-
-/* 4. frame gagal: satu 404, semua dibatalkan; tidak boleh menyala setengah jadi dan tidak boleh galat */
-{
-  const r = await buka('d1440', { route: (rt) => (/f07\.webp/.test(rt.request().url()) ? rt.fulfill({ status: 404, body: 'x' }) : rt.continue()) });
-  cek(!r.live && r.imgTampil && r.galat.length === 0, `satu frame 404: tidak live, gambar diam tampil, tanpa galat (live ${r.live}, galat ${r.galat.length})`);
-  const r2 = await buka('d1440', { route: (rt) => rt.abort() });
-  cek(!r2.live && r2.imgTampil && r2.galat.length === 0, `semua frame dibatalkan: tidak live, gambar diam tampil, tanpa galat`);
-  const r3 = await buka('d1440', { route: (rt) => rt.fulfill({ status: 200, contentType: 'image/webp', body: 'bukan gambar' }) });
-  cek(!r3.live && r3.imgTampil && r3.galat.length === 0, `frame rusak (isi bukan gambar): tidak live, tanpa galat`);
-}
-
-/* 5. gerak mouse sebelum frame siap tidak boleh melempar galat (frame ditahan 2 dtk) */
-{
-  const r = await buka('d1440', {
-    route: async (rt) => { await new Promise((s) => setTimeout(s, 2000)); rt.continue().catch(() => {}); },
-    sebelum: async (page) => { for (let i = 0; i < 25; i++) { await page.mouse.move(100 + i * 40, 200 + i * 10); await page.waitForTimeout(30); } },
-    live: true,
-  });
-  cek(r.live && r.galat.length === 0, `mouse digerakkan sebelum frame siap: tanpa galat, lalu menyala (galat ${r.galat.join('; ')})`);
-}
-
-/* 6. tab tersembunyi: tidak memuat sampai terlihat */
-{
-  const init = `(() => { let h = true; Object.defineProperty(document, 'hidden', { configurable: true, get: () => h }); window.__tampil = () => { h = false; document.dispatchEvent(new Event('visibilitychange')); }; })()`;
-  const ctx = await browser.newContext(PROF.d1440);
-  const page = await ctx.newPage(); let n = 0;
-  page.on('request', (r) => { if (/maskot-animasi\/frames/.test(r.url())) n++; });
-  await page.addInitScript(init);
+  page.on('request', (r) => { if (/neru-pixel\.png/.test(r.url())) sheetReq.push(r.url()); });
+  if (o.route) await page.route('**/neru-pixel.png', o.route);
   await page.goto(base + '/', { waitUntil: 'load' });
-  await page.waitForTimeout(3500);
-  cek(n === 0, `tab tersembunyi: tidak ada frame diminta (ada ${n})`);
-  await page.evaluate(() => window.__tampil());
-  await page.waitForFunction(() => document.getElementById('neru').classList.contains('live'), null, { timeout: 30000 }).catch(() => {});
-  cek(n === 21 && await page.evaluate(() => document.getElementById('neru').classList.contains('live')), `tab jadi terlihat: 21 frame dimuat dan menyala (frame ${n})`);
+  if (o.live) await page.waitForFunction(() => document.getElementById('neru').classList.contains('live'), null, { timeout: 15000 }).catch(() => {});
+  else await page.waitForTimeout(1500);
+  return { ctx, page, galat, sheetReq };
+}
+const ringkas = (page) => page.evaluate(() => {
+  const n = document.getElementById('neru'), im = n.querySelector('img'), cv = n.querySelector('canvas');
+  return {
+    live: n.classList.contains('live'), imgTampil: getComputedStyle(im).display !== 'none', cvTampil: getComputedStyle(cv).display !== 'none',
+    cvW: cv.width, cvH: cv.height, cssW: cv.getBoundingClientRect().width, role: cv.getAttribute('role'), nama: cv.getAttribute('aria-label') || '',
+    ariaHidden: cv.getAttribute('aria-hidden'), dpr: window.devicePixelRatio,
+  };
+});
+const sidik = (page) => page.evaluate(() => {
+  const cv = document.querySelector('#neru canvas'); const d = cv.getContext('2d').getImageData(0, 0, cv.width, cv.height).data;
+  let h = 5381, opak = 0; for (let i = 0; i < d.length; i += 4 * 7) { h = ((h * 33) ^ d[i] ^ (d[i + 1] << 3) ^ (d[i + 2] << 6)) >>> 0; if (d[i + 3] === 255) opak++; }
+  return { h, opak };
+});
+
+/* ---- jalur normal di tiap kerapatan layar ---- */
+for (const pf of Object.keys(PROF)) {
+  const { ctx, page, galat, sheetReq } = await buka(pf, { live: true });
+  const k = await ringkas(page);
+  cek(k.live && k.cvTampil && !k.imgTampil, `${pf}: canvas menyala dan gambar diam disembunyikan`);
+  cek(k.cvW % 120 === 0 && k.cvW >= 120 && k.cvH === k.cvW / 120 * 124, `${pf}: skala piksel bulat (lebar canvas ${k.cvW}, kelipatan 120)`);
+  cek(Math.abs(k.cssW * k.dpr - k.cvW) < 1.5, `${pf}: ukuran CSS canvas sama dengan piksel perangkat (${(k.cssW * k.dpr).toFixed(1)} vs ${k.cvW})`);
+  cek(k.role === 'img' && k.nama.length > 12 && k.ariaHidden === null, `${pf}: canvas punya role=img dan nama aksesibel`);
+  cek(sheetReq.length === 1, `${pf}: sprite sheet diminta tepat satu kali (ada ${sheetReq.length})`);
+  cek(galat.length === 0, `${pf}: tanpa galat halaman (${galat.join('; ')})`);
+  const s0 = await sidik(page);
+  cek(s0.opak > 0, `${pf}: canvas berisi gambar (piksel buram ${s0.opak})`);
+  await ctx.close();
+}
+
+/* ---- kepala menoleh mengikuti kursor ---- */
+{
+  const { ctx, page } = await buka('d1440', { live: true });
+  const gerak = async (x) => { await page.mouse.move(x, 300, { steps: 4 }); await page.waitForTimeout(1400); return sidik(page); };
+  const kiri = await gerak(30), kanan = await gerak(1410), tengah = await gerak(720);
+  cek(kiri.h !== kanan.h, 'kursor kiri dan kanan menghasilkan pose berbeda');
+  cek(kiri.h !== tengah.h && kanan.h !== tengah.h, 'pose tengah berbeda dari pose kiri dan kanan');
+  const kiri2 = await gerak(30);
+  cek(kiri2.h === kiri.h, 'kursor kiri yang sama selalu menghasilkan pose yang sama');
+  await ctx.close();
+}
+
+/* ---- tanpa kursor: kepala menoleh sendiri (idle) ---- */
+{
+  const { ctx, page } = await buka('d1440', { live: true });
+  const a = await sidik(page); await page.waitForTimeout(2200); const b = await sidik(page);
+  cek(a.h !== b.h, 'tanpa kursor kepala tetap bergerak sendiri');
+  await ctx.close();
+}
+
+/* ---- jalur negatif ---- */
+{
+  const { ctx, page, galat, sheetReq } = await buka('d1440', { reduce: true });
+  const k = await ringkas(page);
+  cek(!k.live && k.imgTampil && !k.cvTampil, 'reduced-motion: gambar diam tampil, canvas tidak menyala');
+  cek(sheetReq.length === 0 && galat.length === 0, 'reduced-motion: sprite sheet tidak diminta dan tanpa galat');
+  await ctx.close();
+}
+{
+  const { ctx, page } = await buka('d1440', { js: false });
+  const k = await page.evaluate(() => { const n = document.getElementById('neru'); return { img: getComputedStyle(n.querySelector('img')).display !== 'none', cv: getComputedStyle(n.querySelector('canvas')).display !== 'none', ok: n.querySelector('img').naturalWidth }; });
+  cek(k.img && !k.cv && k.ok === 120, 'JS mati: gambar diam 120 px tampil, canvas tersembunyi');
+  await ctx.close();
+}
+{
+  const { ctx, page, galat } = await buka('d1440', { route: (r) => r.fulfill({ status: 404, body: 'tidak ada' }) });
+  const k = await ringkas(page);
+  cek(!k.live && k.imgTampil && !k.cvTampil && galat.length === 0, 'sprite 404: gambar diam tetap tampil tanpa galat');
+  await ctx.close();
+}
+{
+  const { ctx, page, galat } = await buka('d1440', { route: (r) => r.fulfill({ status: 200, contentType: 'image/png', body: Buffer.from('bukan png') }) });
+  const k = await ringkas(page);
+  cek(!k.live && k.imgTampil && galat.length === 0, 'sprite rusak: gambar diam tetap tampil tanpa galat');
   await ctx.close();
 }
 
