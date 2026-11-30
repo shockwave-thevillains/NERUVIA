@@ -47,7 +47,7 @@ Halaman `belajar/` tidak memanggil Supabase sama sekali. Satu-satunya permintaan
 
 ## 3. Struktur repo
 
-Jumlah berkas dihitung dari `git ls-files` pada 29 Nov 2026 (total 256 berkas terlacak).
+Jumlah berkas dihitung dari `git ls-files` pada 29 Nov 2026 (total 254 berkas terlacak).
 
 | Lokasi | Berkas | Isi | Tayang ke pengunjung? |
 |---|---|---|---|
@@ -55,10 +55,10 @@ Jumlah berkas dihitung dari `git ls-files` pada 29 Nov 2026 (total 256 berkas te
 | `belajar/` | 5 | Ruang Belajar: `index.html` (galeri), `pelajaran.html` (penampil), `progress.js`, `ruang.css`, `komentar-draf.js` | Ya, kecuali `komentar-draf.js` (tidak dimuat halaman mana pun) |
 | `admin/` | 4 | `index.html`, `admin.js`, `materi.js`, `admin.css` | Ya di build dev; noindex; hanya admin yang bisa melihat data |
 | `content/` | 31 | `kursus.json` (katalog) dan 30 berkas `content/pelajaran/<id>.json` | Ya, dibaca lewat `fetch` |
-| `assets/` | 99 | Maskot Neru (AVIF, WebP, tiga tingkat frame animasi), logo, font lokal, Lenis | Sebagian; tujuh aset berat tanpa rujukan dikecualikan lewat `.vercelignore` |
+| `assets/` | 95 | Maskot Neru (sprite pixel art hero, WebP/AVIF untuk wave, frame animasi lama yang tidak dimuat lagi), logo, font lokal, Lenis | Sebagian; tujuh aset berat tanpa rujukan dikecualikan lewat `.vercelignore` |
 | `supabase/` | 8 | SQL: `waitlist.sql`, `supabase/admin/001-admin.sql` sampai `supabase/admin/004-tutup-pendaftaran.sql`, dan `supabase/draf/` (`komentar.sql`, `waitlist-s2-perketat.sql`, dan uji lokal `uji-komentar-lokal.sql`) | Tidak dimuat halaman; ikut diterbitkan bila hosting menyajikan seluruh repo (PERLU-KEPUTUSAN butir 13) |
-| `tools/` | 57 | Validator, uji, pembuat `vercel.json` dan berkas SEO, pengukur kinerja, alat impor, dan `tools/video/` | Tidak dimuat halaman |
-| `docs/` | 42 | PRD, loop (runbook, progres, audit), keamanan, riset, draf, snapshot, video arsip | Tidak dimuat halaman |
+| `tools/` | 58 | Validator, uji, pembuat `vercel.json` dan berkas SEO, pengukur kinerja, alat impor, dan `tools/video/` | Tidak dimuat halaman |
+| `docs/` | 43 | PRD, loop (runbook, progres, audit), keamanan, riset, draf, snapshot, video arsip | Tidak dimuat halaman |
 
 Aturan penempatan: kode situs tidak boleh memuat apa pun dari `docs/`, `tools/`, atau `supabase/`. `tools/buat-vercel-json.mjs` melewati folder itu saat mencari halaman HTML.
 
@@ -190,6 +190,7 @@ Kode keluar seragam di alat gerbang: 0 lulus, 1 gagal, 2 lulus tetapi uji browse
 | `tools/buat-vercel-json.mjs` | Setiap blok inline berubah | Membuat atau (`--cek`) memverifikasi `vercel.json` dan meta CSP tiap halaman |
 | `tools/uji-csp-sri.mjs` | Saat `<head>`, `assets/vendor/`, atau generator CSP berubah | Meta CSP tanpa header, SRI pustaka vendor (`tools/vendor-sri.json`), dibuka dari disk dan alamat LAN |
 | `tools/buat-seo.mjs`, `tools/uji-seo.mjs` | Halaman, `noindex`, atau meta di `<head>` berubah | Membuat atau (`--cek`) memverifikasi `robots.txt`, `sitemap.xml`, dan blok meta beralamat dari `tools/seo-situs.json`. Laporan: `docs/loop/LAPORAN-H1.md` |
+| `tools/buat-neru-pixel.py` | Adegan pixel art hero perlu diubah | Menggambar ulang sprite sheet 18 frame dan frame diam dari kode (Pillow) |
 | `tools/buat-og.mjs` | Kartu pratinjau tautan perlu disusun ulang | Merender kartu 1200x630 dari aset merek yang ada |
 | `tools/uji-header-csp.mjs` | Bersama generator di atas | Header dan CSP di browser, termasuk `/admin/` dengan Supabase tiruan |
 | `tools/uji-aset.mjs`, `tools/inventaris-aset.mjs` | Saat aset atau `<img>`, preload, `@font-face` berubah | Rujukan putus, ukuran, format, anggaran per halaman |

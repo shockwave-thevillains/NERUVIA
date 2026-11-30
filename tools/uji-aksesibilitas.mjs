@@ -80,9 +80,9 @@ if (!UKUR && !HALAMAN) {
     ['status filter hilang', g('galeri', 'id="f-status" role="status"', 'id="f-status"'), 'S06'],
     ['teks jawaban benar hilang', g('pelajaran', "'Jawaban benar'", "''"), 'S07'],
     ['teks pilihan salah hilang', g('pelajaran', "'Pilihanmu, belum tepat'", "''"), 'S07'],
-    ['warna batas beranda pucat', g('beranda', '--field:#85857F', '--field:#D9D9D6'), 'S08'],
-    ['warna batas ruang hilang', g('ruang', '--field:#85857F;', ''), 'S08'],
-    ['warna pastel kembali', g('ruang', '--cyan:#38E1FF;', '--cyan:#38E1FF;--mint:#5BE49B;'), 'S10'],
+    ['warna batas beranda pucat', g('beranda', '--field:#6F82B5', '--field:#D5DFF5'), 'S08'],
+    ['warna batas ruang hilang', g('ruang', '--field:#6F82B5;', ''), 'S08'],
+    ['warna pastel kembali', g('ruang', '--cyan:#1550E8;', '--cyan:#1550E8;--mint:#5BE49B;'), 'S10'],
     ['warna pastel lewat nilai', g('galeri', '.card.soon{background:#fff}', '.card.soon{background:#FFC857}'), 'S10'],
     ['login admin kembali pucat', g('admin', 'border:1px solid var(--field)', 'border:1px solid var(--line)'), 'S09'],
   ];
