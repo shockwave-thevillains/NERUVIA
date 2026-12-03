@@ -71,3 +71,14 @@ Usulan tiga modul (Merancang alur kerja otomatis; Membuat asisten AI sendiri tan
 Usulan tiga modul (Akun yang sulit dibobol; Mengenali penipuan dan pesan palsu; Perangkat, data, dan privasi) beserta lima pelajaran tiap modul ada di `docs/riset/kurikulum-cybersecurity.md`, bagian 4. Hanya sisi pertahanan; aturan tulis di bagian 5 dokumen itu. Belum disetujui Master dan belum masuk `kursus.json`. Lima pertanyaan keputusan ada di bagian 7 dokumen itu.
 
 Rancangan penempatan jalur ini di `kursus.json` (level `l4`, bidang `rumpun`, batas navigasi per rumpun, 15 id pelajaran) ada di `docs/riset/struktur-jalur.md` (K3, 24 Nov 2026). Belum dipasang.
+
+## Level 3 · Modul 1 · Merancang alur kerja otomatis (cabang `materi-l3`, mulai 4 Des 2026)
+Judul dan urutan mengikuti `docs/riset/kurikulum-level3.md` bagian 4. Modul ini sudah masuk `kursus.json`; Level 3 tetap `segera`. Kalimat "belum dikerjakan" pada bagian usulan di atas tidak berlaku lagi untuk Modul 1.
+
+| No | Pelajaran | Jenis | Status |
+|---|---|---|---|
+| 1 | Memilih tugas berulang yang layak diotomasi | Praktik | DRAF (4 Des 2026) |
+| 2 | Memecah tugas menjadi rantai langkah | Praktik | belum |
+| 3 | Alur tetap atau agen? | Konsep | belum |
+| 4 | Menulis kartu rancangan otomasi | Praktik | belum |
+| 5 | Menguji dengan contoh lama sebelum dipakai | Latihan | belum |

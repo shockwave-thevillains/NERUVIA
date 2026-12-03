@@ -293,7 +293,49 @@
         "Asisten AI",
         "Workflow"
       ],
-      "modul": []
+      "modul": [
+        {
+          "id": "l3-m1",
+          "judul": "Merancang alur kerja otomatis",
+          "pelajaran": [
+            {
+              "id": "l3-m1-p1",
+              "judul": "Memilih tugas berulang yang layak diotomasi",
+              "jenis": "Praktik",
+              "xp": 20,
+              "isi": "draf"
+            },
+            {
+              "id": "l3-m1-p2",
+              "judul": "Memecah tugas menjadi rantai langkah",
+              "jenis": "Praktik",
+              "xp": 20,
+              "isi": "belum"
+            },
+            {
+              "id": "l3-m1-p3",
+              "judul": "Alur tetap atau agen?",
+              "jenis": "Konsep",
+              "xp": 10,
+              "isi": "belum"
+            },
+            {
+              "id": "l3-m1-p4",
+              "judul": "Menulis kartu rancangan otomasi",
+              "jenis": "Praktik",
+              "xp": 20,
+              "isi": "belum"
+            },
+            {
+              "id": "l3-m1-p5",
+              "judul": "Menguji dengan contoh lama sebelum dipakai",
+              "jenis": "Latihan",
+              "xp": 30,
+              "isi": "belum"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

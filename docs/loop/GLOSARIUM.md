@@ -101,6 +101,16 @@ Empat kata kerja dipakai untuk hal yang berbeda. Pakailah sesuai pembagian ini d
 | Cek pemahaman | tiga soal, "Opsi ... keliru karena ..." di penjelasan |
 | Ringkasan | tiga butir |
 
+### 3.5 Otomasi (Level 3)
+
+| Istilah | Arti di NERUVIA | Hindari atau pakai untuk lain | Pertama |
+|---|---|---|---|
+| otomasi, diotomasi | sebagian langkah tugas berjalan dengan lebih sedikit campur tangan orang | "otomatisasi", "otomatisasikan" (kecuali dalam kutipan prompt santai) | l3-m1-p1 |
+| alur kerja | rangkaian langkah dari pemicu sampai hasil | "workflow" | l3-m1-p1 |
+| pemicu | kejadian yang membuat sebuah tugas dimulai | "trigger" | l3-m1-p1 |
+| hemat bersih | waktu yang dihemat setelah dikurangi waktu memeriksa dan merawat | menyebut hemat kotor sebagai hasil akhir | l3-m1-p1 |
+| serahkan, dampingi, pegang sendiri | tiga label pembagian kerja untuk satu tugas atau bagian tugas | nama golongan dari sumber rujukan | l3-m1-p1 |
+
 ## 4. Pasangan yang paling sering tertukar
 
 1. **prompt, perintah, instruksi, permintaan.** Satu prompt memuat instruksi; instruksi memuat perintah. "Permintaan" tetap sah untuk isi email atau permintaan maaf ("tiga kalimat permintaan maaf"). Sebelum L5, pelajaran Level 2 memakai "permintaan" dan "perintah" untuk prompt utuh di 16 tempat, sementara Level 1 memakai "prompt". Sekarang prompt utuh selalu "prompt".

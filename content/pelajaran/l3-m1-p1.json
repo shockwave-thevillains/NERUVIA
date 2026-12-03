@@ -1,0 +1,105 @@
+{
+  "id": "l3-m1-p1",
+  "status": "draf",
+  "tujuan": "Setelah pelajaran ini, kamu bisa mendata tugas berulang, menimbang akibat bila hasilnya salah, menghitung waktu yang benar-benar dihemat, dan memilih satu calon otomasi yang layak dicoba.",
+  "bagian": [
+    {
+      "judul": "Mulai dari catatan tugas, bukan dari alat",
+      "paragraf": [
+        "Otomasi berarti sebagian langkah sebuah tugas berjalan dengan lebih sedikit campur tanganmu. Rangkaian langkahnya disebut alur kerja. Pelajaran Claude Academy tentang alur kerja memulai dari beban kerja yang sebenarnya, bukan dari alatnya.",
+        "Selama seminggu, catat tugas yang terasa berulang. Tulis lima hal: nama tugas, pemicunya (apa yang membuatmu mulai), berapa kali dalam sebulan, berapa menit sekali kerja, dan apa akibatnya bila salah. Angka perkiraan boleh, asalkan ditandai."
+      ]
+    },
+    {
+      "judul": "Cari pola yang bisa ditulis",
+      "paragraf": [
+        "Calon yang baik punya pemicu jelas, bahan yang bentuknya mirip, langkah yang hampir selalu sama, dan hasil yang bisa diperiksa. Tes cepatnya: bisakah orang baru mengikuti langkah tertulismu? Jika isinya penuh “tergantung”, polanya belum siap.",
+        "Panduan Power Platform dari Microsoft menyarankan mendahulukan pekerjaan yang sangat prosedural dan rawan salah manusia. Pekerjaan yang jarang terjadi tidak diprioritaskan.",
+        "Sebelum mengotomasi, tanyakan: apakah tugas ini bisa dihapus, misalnya laporan yang tidak pernah dibaca? Apakah templat atau rumus spreadsheet sudah cukup? Tidak semuanya butuh AI."
+      ]
+    },
+    {
+      "judul": "Timbang akibat bila hasilnya salah",
+      "paragraf": [
+        "Nilai akibat sebelum melihat waktunya. Tanyakan tiga hal: siapa yang terkena, apakah kesalahan bisa dibatalkan, dan apakah ia ketahuan sebelum sampai ke orang lain. Lalu beri nilai ringan, sedang, atau berat.",
+        "Kerangka risiko AI dari NIST, lembaga standar Amerika Serikat, menganjurkan agar kerugian akibat kesalahan AI dicatat, termasuk yang bukan uang. Contohnya pelanggan kecewa atau data orang tersebar."
+      ]
+    },
+    {
+      "judul": "Hitung waktu hemat bersih",
+      "paragraf": [
+        "Kamu masih harus memeriksa hasil dan merawat alurnya. Hemat bersih per bulan sama dengan menit sekarang dikurangi menit memeriksa, dikali jumlah kerja sebulan, lalu dikurangi menit merawat.",
+        "Lalu bagi menit menyiapkan dengan hemat bersih untuk mendapat jumlah bulan sampai terbayar. Contoh: menyiapkan 180 menit dan hemat bersih 90 menit sebulan berarti terbayar dalam dua bulan.",
+        "Jika hemat bersih nol atau minus, jangan diteruskan. Jika tugas itu akan hilang sebelum usahamu terbayar, jangan juga. Panduan Microsoft yang sama menekankan umur tugas yang cukup panjang."
+      ]
+    },
+    {
+      "judul": "Beri label: serahkan, dampingi, atau pegang sendiri",
+      "paragraf": [
+        "Serahkan: aturannya jelas, akibatnya ringan, dan hasilnya mudah diperiksa. Pada awalnya, semua hasil tetap kamu lihat. Dampingi: AI menyiapkan draf, kamu memutuskan sebelum ada yang terkirim atau berubah. Pegang sendiri: akibatnya berat, perlu empati, atau menyangkut keputusan tentang orang.",
+        "Tanyakan apakah AI sebaiknya mengerjakannya, bukan hanya apakah bisa. Satu tugas juga boleh dibelah. Mengumpulkan pesanan bisa diserahkan, sedangkan menyetujui permintaan khusus tetap kamu pegang. Panduan Microsoft pun membolehkan alur campuran.",
+        "Pilih satu calon saja: berlabel serahkan atau dampingi, polanya paling jelas, dan hemat bersihnya terasa. Mulai kecil agar kesalahan mudah dilacak."
+      ]
+    },
+    {
+      "judul": "Kesalahan yang sering terjadi",
+      "paragraf": [
+        "Pertama, memilih alat dulu lalu mencari tugas untuknya. Kedua, memilih tugas paling menyebalkan tanpa menghitung seberapa sering muncul. Ketiga, lupa mengurangi waktu memeriksa dan merawat. Keempat, menilai hanya dari waktu, bukan dari akibat. Kelima, mengotomasi proses yang masih kacau sehingga kekacauannya ikut berulang. Keenam, memulai lima otomasi sekaligus."
+      ]
+    },
+    {
+      "judul": "Kapan jangan diotomasi",
+      "paragraf": [
+        "Jangan serahkan penanganan keluhan emosional, keputusan tentang pekerjaan atau pinjaman seseorang, dan tindakan yang sulit dibatalkan. Tunda juga bila langkahnya masih sering berubah, tugasnya hanya sesekali, atau tidak ada orang yang bisa memeriksa hasilnya.",
+        "Perhatikan datanya. Bila bahan memuat data pribadi yang tidak bisa disamarkan, jangan tempel ke chatbot. Pelajaran Level 1 tentang data menjelaskan batasnya. Urusan hukum, kesehatan, atau keuangan besar perlu orang berwenang."
+      ]
+    }
+  ],
+  "contoh": {
+    "judul": "Contoh berpasangan (cerita fiktif)",
+    "teks": "Wati, tokoh fiktif, mengelola Katering Dapur Randu (fiktif). Versi kurang baik: ia mengetik “Otomatiskan semua pekerjaan kateringku.” Chatbot menyarankan banyak hal, termasuk membalas keluhan otomatis, tanpa tahu frekuensi tiap tugas. Versi baik: Wati menulis tiga tugas. Rekap pesanan: 24 kali sebulan, 20 menit, akibat salah sedang. Menanggapi keluhan: 2 kali, 30 menit, akibat berat. Menyalin daftar menu ke pengumuman: 4 kali, 5 menit, akibat ringan. Lalu ia mengetik: “Beri label serahkan (AI mengerjakan), dampingi (aku memutuskan), atau pegang sendiri. Sebut alasannya; jangan menebak.” Untuk rekap, ia memperkirakan memeriksa 5 menit, merawat 30 menit sebulan, dan menyiapkan 180 menit. Hemat bersihnya (20 − 5) × 24 − 30 = 330 menit sebulan, jadi terbayar dalam sedikit lebih dari setengah bulan. Rekap ia labeli dampingi, keluhan ia pegang sendiri, dan daftar menu cukup memakai templat. Bedanya: versi baik memberi angka dan akibat, sehingga pilihannya bisa diuji."
+  },
+  "latihan": {
+    "petunjuk": "Kerjakan di chatbot AI mana pun dengan usaha atau kegiatan karanganmu sendiri, tanpa data pribadi. Tahap 1 (coba): tulis enam nama tugas berulang, tempel, lalu ketik “mana yang bisa diotomasi?” Simpan jawabannya. Tahap 2 (perbaiki): tambahkan pemicu, jumlah kerja sebulan, menit sekali kerja, dan akibat bila salah. Tulis arti ketiga label, lalu minta label beserta alasannya. Minta AI menyebut keterangan yang kurang. Hitung sendiri hemat bersih dua tugas. Tahap 3 (bandingkan): lihat saran mana yang berubah, pilih satu calon, lalu simpan catatannya untuk pelajaran berikutnya. Daftar periksa: (1) tanpa data pribadi; (2) lima keterangan tiap tugas terisi; (3) akibat dinilai sebelum waktu; (4) waktu memeriksa dan merawat ikut dihitung; (5) opsi hapus atau templat sudah ditimbang; (6) hanya satu calon dipilih."
+  },
+  "cek": [
+    {
+      "tanya": "Menurut pelajaran ini, apa yang paling awal dilakukan saat ingin mengotomasi pekerjaan?",
+      "opsi": [
+        "Memilih alat yang paling banyak fiturnya, lalu mencari tugas yang cocok",
+        "Menyerahkan semua tugas ke AI, lalu memperbaiki yang ternyata gagal",
+        "Mencatat tugas berulang beserta pemicu, frekuensi, menit, dan akibatnya",
+        "Memilih tugas yang paling tidak disukai tanpa perlu mencatat angkanya"
+      ],
+      "benar": 2,
+      "jelas": "Catatan memberi dasar memilih. Opsi lain keliru: kebutuhan belum diketahui, akibat salah diabaikan, atau frekuensi dan risiko tidak terlihat."
+    },
+    {
+      "tanya": "Mengapa menit untuk memeriksa hasil ikut dikurangkan saat menghitung hemat waktu?",
+      "opsi": [
+        "Karena memeriksa tetap memakan waktumu setelah tugas itu diotomasi",
+        "Karena memeriksa hanya dilakukan sekali, yaitu saat alur disiapkan",
+        "Karena hasil otomasi selalu salah sehingga harus dikerjakan ulang",
+        "Karena waktu memeriksa dianggap sama dengan waktu merawat alur"
+      ],
+      "benar": 0,
+      "jelas": "Pemeriksaan adalah pekerjaan yang tersisa. Opsi lain keliru: ia bukan sekali saja, hasil tidak selalu salah, dan perawatan dihitung terpisah."
+    },
+    {
+      "tanya": "Rekap iuran fiktif dikerjakan 20 kali sebulan, 15 menit sekali. Setelah dibantu AI, memeriksa 5 menit sekali. Merawat 40 menit sebulan, menyiapkan 240 menit. Mana hitungan yang tepat?",
+      "opsi": [
+        "Hemat 300 menit sebulan, terbayar dalam kira-kira 0,8 bulan",
+        "Hemat 200 menit sebulan, terbayar dalam kira-kira 1,2 bulan",
+        "Hemat 260 menit sebulan, terbayar dalam kira-kira 0,9 bulan",
+        "Hemat 160 menit sebulan, terbayar dalam kira-kira 1,5 bulan"
+      ],
+      "benar": 3,
+      "jelas": "Hitungannya (15 − 5) × 20 − 40 = 160, lalu 240 dibagi 160 = 1,5. Angka 300 melupakan pemeriksaan dan perawatan, 200 melupakan perawatan, dan 260 melupakan pemeriksaan."
+    }
+  ],
+  "ringkasan": [
+    "Catat dulu tugas berulang beserta pemicu, frekuensi, menit, dan akibat salahnya, lalu cari pola yang bisa ditulis.",
+    "Nilai akibat sebelum waktu, dan hitung hemat bersih setelah dikurangi waktu memeriksa serta merawat.",
+    "Beri label serahkan, dampingi, atau pegang sendiri, lalu mulai dari satu calon kecil."
+  ]
+}
