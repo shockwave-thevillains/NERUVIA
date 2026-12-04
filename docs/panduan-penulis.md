@@ -223,7 +223,7 @@ Bidang `interaktif` menambah latihan pilih A atau B tanpa chatbot sungguhan. Ia 
 - Tiap pasangan: `skenario` (maks 400, **wajib mengandung "fiktif"**), `a` dan `b` (maks 900, tidak boleh sama), `benar` (`"a"` atau `"b"`), `alasan` (maks 700), dan `unsur` (daftar maks 8 teks, tiap teks maks 60 huruf, boleh kosong).
 - Jawaban benar tidak boleh selalu di sisi yang sama: minimal satu `a` dan satu `b`. Acak agar polanya tidak bisa ditebak.
 - `alasan` menyebut mengapa pilihan benar lebih sesuai dan mengapa yang lain kurang; `unsur` menamai unsur pembedanya. Teks `interaktif` tidak dihitung ke batas 700–1.100 kata.
-- Setelah menambahnya, jalankan `node tools/uji-latihan-interaktif.mjs`. Saat ini hanya `l1-m1-p3` yang memilikinya.
+- Setelah menambahnya, jalankan `node tools/uji-latihan-interaktif.mjs`. Yang memilikinya: `l1-m1-p3` dan `l2-m3-p5`.
 
 Templat pasangan:
 
