@@ -67,7 +67,7 @@ Kolom "Pertama" memuat pelajaran tempat istilah itu pertama muncul dan dijelaska
 | fiktif | label wajib untuk tokoh, tempat, organisasi, acara, karya, dan produk rekaan penulis pelajaran: "tokoh fiktif", "(tempat fiktif)", "foto fiktif"; satu label pada penyebutan pertama | "karangan", "rekaan" sebagai label; label berulang di tiap kalimat | l1-m1-p1 |
 | bias | kecenderungan jawaban memihak karena data latih yang tidak seimbang | "prasangka" | l1-m3-p3 |
 | sikap mengiyakan (sycophancy) | kecenderungan AI menyesuaikan jawaban dengan pendapat pengguna; istilah Inggris hanya sebagai padanan dalam kurung atau saat menyebut sumber | "menyenangkan pengguna" tanpa istilah ini | l1-m3-p3 |
-| batas pengetahuan | tanggal pelatihan berhenti dan topik yang tidak merata dalam data | "cutoff" | l1-m3-p3 |
+| batas pengetahuan | tanggal pelatihan berhenti dan topik yang tidak merata dalam data | "cutoff" | l1-m1-p2 |
 | automation bias | terlalu percaya pada keluaran mesin sehingga peninjauan hanya stempel; sengaja dalam Bahasa Inggris, dijelaskan di tempat | terjemahan bebas | l1-m3-p5 |
 | pengenal | bagian data yang menunjuk satu orang (nama, nomor, alamat) | "identifier" | l1-m3-p1 |
 | klaim | pernyataan yang bisa diperiksa benar atau salah | "pernyataan" untuk arti yang sama dalam satu paragraf; "pernyataan bantuan AI" tetap dipakai untuk catatan pengakuan | l1-m1-p5 |

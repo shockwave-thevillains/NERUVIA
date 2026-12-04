@@ -111,3 +111,6 @@ Catatan untuk audit: l3-m3-p1 memuat saran tentang data pelanggan sebagai inform
 
 ## Glosarium Level 3 (cabang `materi-l3`)
 4 Des 2026: sepuluh istilah dari usulan kurikulum ditambahkan ke `docs/loop/GLOSARIUM.md` bagian 3.6 (rantai langkah, alur tetap, agen, titik berhenti, kartu rancangan, contoh lama, titik tinjau manusia, tinjau sampel, jalur ke orang, catatan versi). Penulis pelajaran Level 3 berikutnya memakai bentuk di tabel itu, dan memperbarui kolom "Pertama" bila pelajarannya sudah ditulis.
+
+## Perdalaman Level 1 dan 2 (cabang `materi-l3`)
+4 Des 2026 (slot 5, E1): `l1-m1-p2` diperdalam. Alasan dipilih: kata paling sedikit di Level 1, 6 bagian, tiga catatan `cek-materi` (opsi benar terpanjang, posisi jawaban sama, frasa kembar dengan `l1-m1-p1`). Id, urutan, dan status tidak berubah. Klaim cepat basi untuk diperiksa pada audit: (a) fitur memori bisa sudah aktif secara bawaan; (b) angka uji Tow Center Maret 2025 (lebih dari 60 persen) hanya untuk uji itu.

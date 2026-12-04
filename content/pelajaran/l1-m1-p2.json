@@ -4,98 +4,102 @@
   "tujuan": "Setelah pelajaran ini, kamu bisa menjelaskan dengan kata-katamu sendiri bagaimana chatbot menyusun jawaban, lalu memakai penjelasan itu untuk memutuskan bagian jawaban mana yang perlu kamu cek.",
   "bagian": [
     {
-      "judul": "Chatbot menebak, bukan mencari",
+      "judul": "Chatbot menebak kelanjutan teks",
       "paragraf": [
-        "Kamu pasti pernah melihat ponsel menyarankan kata berikutnya saat mengetik. Kamu menulis “Selamat”, lalu ponsel menawarkan “pagi”. Chatbot bekerja dengan gagasan yang mirip, hanya skalanya jauh lebih besar.",
-        "Chatbot tidak membuka lemari berisi jawaban siap pakai. Ia menyusun jawaban baru dengan menebak kelanjutan teks yang paling masuk akal, berdasarkan pola yang ia pelajari dari teks latihnya.",
-        "Karena itu jawabannya terdengar lancar. Tetapi lancar tidak sama dengan benar."
+        "Kamu pasti pernah melihat ponsel menyarankan kata berikutnya. Kamu menulis “Selamat”, lalu ponsel menawarkan “pagi”. Chatbot memakai gagasan yang mirip, hanya skalanya jauh lebih besar.",
+        "Ia tidak membuka lemari berisi jawaban siap pakai. Ia menyusun jawaban baru dengan menebak kelanjutan teks yang paling masuk akal, berdasarkan pola dari teks latihnya. Karena itu jawabannya terdengar lancar, tetapi lancar tidak sama dengan benar."
       ]
     },
     {
       "judul": "Kalimatmu dipotong menjadi token",
       "paragraf": [
-        "Sebelum menebak, chatbot memecah teks menjadi potongan kecil bernama token. Satu token bisa berupa satu kata, sebagian kata, atau satu tanda baca. Kata yang sering dipakai biasanya cukup satu token. Kata yang jarang muncul dipecah menjadi beberapa token.",
-        "Kamu tidak perlu menghitung token. Cukup ingat bahwa chatbot bekerja dengan potongan teks, bukan membaca kalimat seperti manusia."
+        "Sebelum menebak, chatbot memecah teks menjadi potongan kecil bernama token. Satu token bisa berupa satu kata, sebagian kata, atau satu tanda baca. Kata yang sering dipakai biasanya cukup satu token. Kata yang jarang muncul dipecah menjadi beberapa.",
+        "Kamu tidak perlu menghitungnya. Cukup ingat bahwa chatbot bekerja dengan potongan teks."
       ]
     },
     {
-      "judul": "Jawaban disusun satu potongan demi satu potongan",
+      "judul": "Jawaban disusun potongan demi potongan",
       "paragraf": [
-        "Pada setiap langkah, model menghitung peluang untuk banyak kemungkinan token berikutnya, lalu memilih satu. Potongan yang terpilih ditambahkan ke jawaban, dan proses itu diulang sampai jawaban selesai.",
-        "Pemilihannya memakai peluang, bukan satu pilihan yang pasti. Itu sebabnya pertanyaan yang sama bisa menghasilkan susunan kalimat yang berbeda setiap kali kamu bertanya.",
-        "Kalimat yang berbeda tidak masalah. Fakta yang berbeda adalah tanda bahaya. Bila dua jawaban memberi angka atau nama yang tidak sama, kamu wajib mengeceknya."
+        "Pada setiap langkah, model menghitung peluang berbagai token berikutnya, lalu memilih satu. Potongan itu ditambahkan ke jawaban, dan prosesnya diulang sampai selesai.",
+        "Karena pemilihannya memakai peluang, pertanyaan yang sama bisa menghasilkan kalimat yang berbeda. Itu wajar. Yang perlu dicurigai adalah fakta yang berbeda. Bila dua jawaban memberi angka atau nama yang tidak sama, cek keduanya."
       ]
     },
     {
-      "judul": "Chatbot hanya melihat isi jendela percakapan",
+      "judul": "Chatbot hanya melihat jendela percakapan",
       "paragraf": [
-        "Semua yang bisa dipertimbangkan chatbot saat menjawab ada dalam satu ruang kerja bernama jendela konteks. Isinya pesanmu, jawaban sebelumnya, dan dokumen yang kamu tempel. Ukurannya terbatas.",
-        "Bila percakapan terlalu panjang, bagian lama bisa tersingkir tanpa pemberitahuan. Percakapan baru pada umumnya mulai dari kosong, kecuali aplikasimu punya fitur memori yang kamu aktifkan.",
-        "Jadi, taruh hal terpenting di awal pesan. Bila percakapan sudah panjang dan mutu jawaban turun, mulai percakapan baru dengan ringkasan singkat."
+        "Semua yang bisa dipertimbangkan chatbot saat menjawab ada dalam satu ruang kerja bernama jendela percakapan. Isinya antara lain pesanmu, jawaban sebelumnya, dan dokumen yang kamu tempel. Ukurannya terbatas.",
+        "Bila percakapan terlalu panjang, bagian lama bisa dibuang atau diringkas tanpa kamu sadari. Percakapan baru pada dasarnya mulai dari kosong, kecuali aplikasimu punya fitur memori. Fitur itu bisa saja sudah aktif sejak awal, jadi periksa pengaturannya.",
+        "Taruh hal terpenting di awal pesan. Bila mutu jawaban turun di percakapan panjang, mulai percakapan baru dengan ringkasan singkat."
+      ]
+    },
+    {
+      "judul": "Saat chatbot bisa mencari di web",
+      "paragraf": [
+        "Teks latih berhenti di satu tanggal, yang disebut batas pengetahuan. Sebagian aplikasi bisa mencari di web dulu. Hasil pencarian menjadi bahan, lalu chatbot menyusun jawaban dari bahan itu. Ia belum tentu mencari pada setiap pertanyaan.",
+        "Tautan bukan cap benar. Tow Center, pusat riset jurnalisme digital di Universitas Columbia, menerbitkan uji pada Maret 2025. Delapan alat pencari berbasis AI diminta mengenali asal kutipan berita. Lebih dari 60 persen jawabannya keliru. Angka itu hanya berlaku untuk uji tersebut, dan alatnya bisa sudah berubah.",
+        "Cerita fiktif: Pak Darto, pemilik warung, menanyakan jam layanan kantor kecamatan. Jawaban chatbot menyertakan tautan. Ia membukanya dan ternyata itu pengumuman jam layanan Ramadan tahun lalu. Ia lalu bertanya lewat kontak resmi kantor."
       ]
     },
     {
       "judul": "Kesalahan yang sering terjadi",
       "paragraf": [
-        "Kesalahan pertama: menganggap chatbot sama dengan mesin pencari. Mesin pencari menemukan halaman yang sudah ada. Chatbot menyusun teks baru, sehingga bisa mengarang nama, angka, tanggal, kutipan, atau tautan yang terdengar nyata. Bagian yang paling spesifik adalah bagian yang paling perlu dicek.",
-        "Kesalahan kedua: menganggap nada yakin berarti benar. Chatbot bisa terdengar sama yakinnya saat benar maupun saat salah.",
-        "Kesalahan ketiga: mengira chatbot mengingat koreksimu selamanya. Koreksi hanya berlaku di dalam percakapan itu."
+        "Pertama, memperlakukan chatbot seperti mesin pencari. Saat bisa mencari pun, jawabannya tetap susunan baru. Nama, angka, tanggal, kutipan, dan tautan di dalamnya bisa keliru atau dikarang.",
+        "Kedua, menganggap nada yakin berarti benar. Ketiga, berhenti mengecek begitu melihat tautan. Keempat, mengira chatbot belajar dari setiap koreksimu. Koreksi berpengaruh selama ada di jendela percakapan atau tersimpan oleh fitur memori."
       ]
     },
     {
-      "judul": "Kapan jangan mengandalkan jawabannya begitu saja",
+      "judul": "Kapan jawabannya jangan langsung dipercaya",
       "paragraf": [
-        "Jangan memakai jawaban chatbot apa adanya untuk angka, tanggal, nama, kutipan, atau tautan yang akan kamu pakai sebagai fakta. Jangan pula memakainya sendirian untuk keputusan berisiko tinggi, seperti urusan kesehatan, uang, atau hukum.",
-        "Waspada juga pada kejadian yang sangat baru dan topik yang sangat khusus. Pola yang dipelajari chatbot tipis di sana, jadi tebakannya lebih mudah meleset.",
-        "Untuk semua itu, pakai chatbot sebagai pembuat draf atau penjelas, lalu cek ke sumber aslinya. Chatbot paling aman dipakai untuk pekerjaan berpola umum, seperti merangkum, merapikan, dan menjelaskan konsep yang umum."
+        "Cek dulu setiap hal spesifik yang akan kamu pakai sebagai fakta. Jangan pula mengandalkan chatbot sendirian untuk keputusan berisiko tinggi, seperti urusan kesehatan, uang, atau hukum.",
+        "Waspada pada kejadian sangat baru, topik sangat khusus, dan urusan lokal. Pola yang dipelajari chatbot tipis di sana. Ia lebih aman untuk pekerjaan berpola umum, seperti merapikan kalimat atau menjelaskan konsep dasar, dan hasilnya tetap kamu baca."
       ]
     }
   ],
   "contoh": {
     "judul": "Contoh berpasangan (cerita fiktif)",
-    "teks": "Versi kurang baik: Rani bertanya, “Siapa penulis laporan kecamatan itu dan tahun berapa terbit?” Chatbot menjawab dengan lancar, lengkap dengan nama dan tahun yang terdengar meyakinkan. Rani langsung menyalinnya ke tugas, padahal laporan itu fiktif dan tidak pernah ada. Versi baik: Rani menempelkan teks laporan yang ia punya, lalu bertanya, “Berdasarkan teks ini saja, apa tiga poin utamanya? Bila suatu hal tidak ada di teks, katakan tidak ada.” Setelah itu ia mencocokkan ketiga poin dengan teks aslinya. Bedanya: pada versi kurang baik chatbot diminta menebak fakta spesifik dari pola latihnya. Pada versi baik jawabannya dibatasi pada teks yang ada di jendela percakapan, dan hasilnya dicek."
+    "teks": "Rani, tokoh fiktif, mengerjakan tugas tentang laporan kecamatan, yang juga fiktif. Versi kurang baik: tanpa memberi bahan, ia bertanya, “Siapa penulis laporan itu dan tahun berapa terbit?” Chatbot menjawab lancar dengan nama dan tahun, lalu Rani menyalinnya. Ternyata keduanya karangan. Versi baik: Rani menempelkan teks laporan yang ia punya, lalu menulis, “Berdasarkan teks ini saja, apa tiga poin utamanya? Bila suatu hal tidak ada di teks, katakan tidak ada.” Setelah itu ia mencocokkan ketiga poin dengan teks aslinya. Bedanya: versi pertama memancing tebakan fakta spesifik. Versi kedua memberi bahan, membatasi jawaban pada bahan itu, dan tetap dicek."
   },
   "latihan": {
-    "petunjuk": "Kerjakan di chatbot AI mana pun. Tahap 1 (coba): buka dua percakapan baru, lalu ajukan pertanyaan yang sama persis di keduanya, “Sebutkan tiga contoh pemakaian AI di sekolah, lengkap dengan satu angka statistik untuk tiap contoh.” Tahap 2 (perbaiki): di percakapan baru, tempelkan satu paragraf pendek buatanmu sendiri tentang AI di sekolah (tanpa data pribadi). Lalu minta tiga poin utama hanya dari paragraf itu dan minta chatbot menyebut bila ada hal yang tidak ada di teks. Tahap 3 (bandingkan): letakkan semua jawaban berdampingan. Bagian mana yang berbeda antara dua percakapan pertama? Mana yang bisa kamu cocokkan dengan teksmu sendiri? Daftar periksa: (1) bagian yang berbeda antara dua jawaban pertama sudah ditunjuk; (2) angka yang harus dicek ke sumber sudah ditandai; (3) alasan jawaban tahap 2 lebih mudah dicek sudah dijelaskan; (4) satu kebiasaan baru sudah ditulis; (5) tanpa data pribadi."
+    "petunjuk": "Kerjakan di chatbot AI mana pun. Tahap 1 (coba): buka dua percakapan baru, lalu ajukan pertanyaan yang sama di keduanya, “Sebutkan tiga contoh pemakaian AI di sekolah di Indonesia, lengkap dengan satu angka untuk tiap contoh.” Tahap 2 (perbaiki): di percakapan baru, tempelkan satu paragraf buatanmu tentang AI di sekolah, tanpa data pribadi. Minta tiga poin utama hanya dari paragraf itu, dan minta ia mengatakan bila sesuatu tidak ada di teks. Tahap 3 (bandingkan): jajarkan semua jawaban. Bila aplikasimu bisa mencari di web, minta sumber untuk satu angka, buka tautannya, lalu cari angka itu. Daftar periksa: (1) perbedaan antara dua jawaban pertama sudah ditunjuk; (2) angka yang perlu dicek sudah ditandai; (3) kamu bisa menjelaskan mengapa jawaban tahap 2 lebih mudah dicek; (4) tautan, bila ada, sudah dibuka; (5) tanpa data pribadi."
   },
   "cek": [
     {
       "tanya": "Manakah gambaran yang paling tepat tentang cara inti chatbot menyusun jawaban?",
       "opsi": [
-        "Mengambil jawaban jadi dari lemari data lalu menyalinnya",
-        "Menebak potongan teks berikutnya satu demi satu berdasarkan pola dari teks latihnya",
-        "Selalu mencari di internet lalu merangkum hasilnya",
-        "Memahami pertanyaan seperti manusia lalu menimbang mana yang benar"
+        "Mengambil jawaban jadi dari gudang data, lalu menyalinnya apa adanya",
+        "Memahami pertanyaan seperti manusia, lalu menimbang sendiri mana yang benar",
+        "Menebak potongan teks berikutnya satu demi satu dari pola teks latihnya",
+        "Selalu mencari di internet dulu, lalu menyalin isi halaman yang teratas"
       ],
-      "benar": 1,
-      "jelas": "Inti kerja chatbot adalah menebak potongan teks berikutnya. Ia tidak menyalin jawaban jadi dan tidak otomatis menimbang kebenaran. Sebagian aplikasi menambah fitur pencarian, tetapi kata “selalu” membuat opsi ketiga keliru."
+      "benar": 2,
+      "jelas": "Intinya menebak potongan teks berikutnya. Chatbot tidak menyalin jawaban jadi dan tidak otomatis menimbang kebenaran. Pencarian web hanya fitur tambahan di sebagian aplikasi."
     },
     {
-      "tanya": "Kamu mengajukan pertanyaan yang sama dua kali. Kalimat jawabannya berbeda, tetapi faktanya sama. Apa artinya?",
+      "tanya": "Chatbot yang bisa mencari di web memberi jawaban beserta tautan. Mengapa tautannya tetap perlu dibuka?",
       "opsi": [
-        "Chatbot rusak dan tidak bisa dipercaya",
-        "Wajar, karena potongan teks dipilih berdasarkan peluang sehingga susunan kalimat bisa berubah",
-        "Salah satu jawaban pasti bohong",
-        "Chatbot lupa pertanyaan yang pertama"
+        "Jawabannya disusun chatbot dan bisa tidak sesuai dengan isi halaman",
+        "Semua tautan dari chatbot adalah palsu, jadi tidak ada yang bisa dipakai",
+        "Pencarian web membuat chatbot tidak lagi menyusun kalimatnya sendiri",
+        "Tautan hanya perlu diperiksa bila nada jawabannya terdengar ragu-ragu"
       ],
-      "benar": 1,
-      "jelas": "Pemilihan token memakai peluang, jadi susunan kalimat bisa berbeda. Yang perlu dicurigai adalah fakta yang berbeda, bukan kalimat yang berbeda."
+      "benar": 0,
+      "jelas": "Hasil pencarian hanya bahan; jawabannya tetap disusun chatbot. Tidak semua tautan palsu, chatbot tetap menyusun kalimat sendiri, dan nada yakin atau ragu bukan ukuran kebenaran."
     },
     {
       "tanya": "Percakapanmu sudah sangat panjang. Chatbot mulai mengabaikan aturan format yang kamu tulis di awal. Langkah apa yang paling tepat?",
       "opsi": [
-        "Terus melanjutkan, karena chatbot pasti masih mengingat semuanya",
-        "Mulai percakapan baru, tulis aturan format dan ringkasan konteks di awal pesan",
-        "Menyimpulkan bahwa chatbot tidak mampu mengikuti aturan sama sekali",
-        "Mengulang aturan yang sama di tengah pesan panjang berkali-kali"
+        "Melanjutkan saja, karena semua pesan awal tetap dibaca utuh sampai kapan pun",
+        "Menyimpulkan bahwa chatbot tidak sanggup mengikuti aturan format apa pun",
+        "Menempelkan beberapa dokumen panjang lagi supaya chatbot menjadi lebih paham",
+        "Membuka percakapan baru dengan aturan format dan ringkasan di awal"
       ],
-      "benar": 1,
-      "jelas": "Jendela percakapan terbatas, dan bagian lama bisa tersingkir tanpa pemberitahuan. Percakapan baru dengan aturan di awal lebih andal. Opsi pertama keliru karena chatbot tidak menjamin mengingat semuanya. Opsi ketiga menyalahkan kemampuan padahal masalahnya ruang kerja yang penuh. Opsi keempat menambah isi pada jendela yang sudah penuh, sehingga masalahnya tidak hilang."
+      "benar": 3,
+      "jelas": "Jendela percakapan terbatas, dan bagian lama bisa dibuang atau diringkas. Melanjutkan saja berisiko sama, menyerah salah mendiagnosis masalah, dan dokumen tambahan malah makin memenuhi jendela."
     }
   ],
   "ringkasan": [
-    "Chatbot menyusun jawaban dengan menebak potongan teks berikutnya, sepotong demi sepotong, berdasarkan pola dari teks latihnya.",
-    "Karena pemilihannya memakai peluang, kalimat bisa berbeda, dan bagian yang spesifik seperti nama, angka, tanggal, kutipan, dan tautan paling perlu dicek.",
-    "Chatbot hanya mempertimbangkan isi jendela percakapan, jadi taruh hal terpenting di awal dan mulai percakapan baru bila sudah terlalu panjang."
+    "Chatbot menyusun jawaban dengan menebak potongan teks berikutnya, berdasarkan pola dari teks latihnya.",
+    "Kalimat bisa berbeda, dan hal spesifik tetap perlu dicek, termasuk saat chatbot mencari di web dan memberi tautan.",
+    "Chatbot hanya mempertimbangkan isi jendela percakapan, jadi taruh hal terpenting di awal dan mulai baru bila terlalu panjang."
   ]
 }
