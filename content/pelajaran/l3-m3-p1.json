@@ -61,6 +61,70 @@
   "latihan": {
     "petunjuk": "Kerjakan di chatbot AI mana pun tanpa menyambungkan akun apa pun; pakai usaha karanganmu sendiri. Tahap 1 (coba): tulis satu tugas, misalnya mengingatkan jadwal piket, lalu tanyakan “izin apa yang dibutuhkan?” Simpan jawabannya. Tahap 2 (perbaiki): buat tabel sumber data dan enam kata kerja dari pelajaran ini. Centang yang dibutuhkan tiap langkah. Lalu minta AI menantang tiap centang: “Apa yang gagal bila izin ini dibuang?” Tahap 3 (bandingkan): bandingkan dengan jawaban pertama, pangkas izinnya, dan tulis kartu izin. Daftar periksa: (1) tanpa data pribadi; (2) data dan kata kerja disebut terpisah; (3) hak hapus, kirim, dan bagikan punya alasan atau dibuang; (4) uji direncanakan pada salinan; (5) penanggung jawab, tanggal tinjau, dan cara mencabut terisi."
   },
+  "interaktif": {
+    "judul": "Latihan kasus: izin akses di tempat kerja",
+    "petunjuk": "Dua kasus kerja, lalu tiga cek tambahan. Di tiap situasi, Prompt A dan B berisi pesan atau rencana yang akan dijalankan. Pilih yang lebih sesuai. Untuk dua kasus pertama, kerjakan lanjutannya dengan data karangan, tanpa menyambungkan akun apa pun. Semua tokoh dan tempat di latihan ini fiktif.",
+    "pasangan": [
+      {
+        "skenario": "Kasus bukti transfer. Wulan, staf keuangan Koperasi Karyawan Lintang Jaya (fiktif), ditawari alat pencocok bukti transfer. Layar izinnya meminta hak membaca, mengirim, dan menghapus email serta membuka semua berkas. Pembuat alat tidak ia kenal. Pesan mana kepada pengelola yang lebih sesuai?",
+        "a": "Saya belum menyetujui apa pun. Alat ini meminta baca, kirim, hapus email, dan semua berkas, sedangkan pembuatnya belum bisa saya pastikan. Mohon dicek dulu. Sementara ini saya tetap mencocokkan secara manual.",
+        "b": "Alatnya sudah saya setujui supaya bisa dicoba hari ini. Kalau nanti terlihat mencurigakan, saya tinggal ganti kata sandi email sehingga akses alat itu ikut terputus. Hasilnya saya kabari hari Jumat.",
+        "benar": "a",
+        "alasan": "Izin yang diminta jauh melebihi tugas mencocokkan, dan pembuatnya belum jelas, jadi sambungan ditunda. Prompt B menyetujui lebih dulu lalu mengandalkan ganti kata sandi. Dokumentasi Microsoft menyebut cara itu tidak mempan terhadap aplikasi jahat yang sudah disetujui di akun kerja layanannya; aksesnya harus dicabut. Lanjutan: tulis kartu izin versi yang jauh lebih sempit, lalu minta chatbot mencari izin yang masih berlebihan.",
+        "unsur": [
+          "tahan dulu",
+          "izin sesuai tugas",
+          "lapor ke pengelola"
+        ]
+      },
+      {
+        "skenario": "Kasus serah tugas. Di Bimbel Cahaya Nalar (fiktif), rekap absensi harian berjalan lewat sambungan di akun Dimas. Dimas pindah cabang dan tugasnya diteruskan Rini. Pengelola ingin rekap tetap ada. Rencana mana yang lebih sesuai?",
+        "a": "Dimas memberikan kata sandinya kepada Rini, lalu Rini menggantinya. Sambungan alat dibiarkan seperti semula supaya rekap tidak berhenti sehari pun. Kartu izin cukup diperbarui pada tinjauan tahun depan.",
+        "b": "Cabut sambungan di akun Dimas. Minta pengelola menunjuk akun tugas yang hanya membuka folder absensi, sambungkan ulang dengan hak baca, uji pada salinan, lalu perbarui kartu izin atas nama Rini.",
+        "benar": "b",
+        "alasan": "Pindah tugas adalah saat meninjau akses: yang lama dicabut, yang baru diberi sebatas kebutuhan. Katalog kendali keamanan NIST (PS-5) juga meminta peninjauan itu. Prompt A membagi kata sandi dan membiarkan sambungan lama. Ganti kata sandi belum tentu memutusnya: dokumentasi Google untuk pengembang menyebut pemutusan karena ganti kata sandi pada token berizin Gmail, bukan pada semua izin. Lanjutan: tulis daftar serah tugas berisi yang dicabut, dibuat, diuji, dan pemilik barunya.",
+        "unsur": [
+          "cabut akses lama",
+          "akun tugas",
+          "kartu izin diperbarui"
+        ]
+      },
+      {
+        "skenario": "Cek tambahan. Ratih, wali kelas di SMP Tunas Wening (fiktif), ingin AI merangkum nilai tugas. Akun sekolahnya juga bisa membuka folder bersama berisi catatan konseling siswa. Rencana mana yang lebih sesuai?",
+        "a": "Sambungkan seluruh penyimpanan akun sekolah. Tulis di instruksi: buka folder nilai saja, abaikan folder konseling, dan jangan menyebut isinya kepada siapa pun.",
+        "b": "Minta izin sekolah, salin kolom nilai yang perlu ke berkas terpisah dengan nama siswa diganti kode, lalu berikan hanya berkas itu.",
+        "benar": "b",
+        "alasan": "Akses atas namamu bisa menjangkau apa yang bisa dibuka akunmu, termasuk folder bersama. Salinan terpisah membatasi bahan yang benar-benar dijangkau. Prompt A hanya menulis larangan, sedangkan haknya tetap luas dan arahan bisa diabaikan atau disalahpahami.",
+        "unsur": [
+          "jangkauan akun",
+          "salinan terpisah",
+          "tanpa nama"
+        ]
+      },
+      {
+        "skenario": "Cek tambahan. Hendra, pemilik bengkel Roda Mandiri (fiktif), ingin AI memberi tahu suku cadang yang stoknya menipis. Alat bisa diberi hak lihat atau hak ubah. Rencana mana yang lebih sesuai?",
+        "a": "Beri hak lihat pada lembar stok saja. AI menulis daftar barang yang menipis di jawabannya, lalu Hendra sendiri yang mencatat pemesanan.",
+        "b": "Beri hak ubah pada seluruh folder bengkel agar siap bila kelak dipakai mencatat pemesanan, dengan instruksi tegas: dilarang menghapus atau mengubah angka apa pun.",
+        "benar": "a",
+        "alasan": "Tugasnya hanya memberi tahu, jadi hak lihat pada satu lembar sudah cukup. Prompt B memberi hak untuk kebutuhan yang belum ada dan menjangkau berkas lain. Larangan di instruksi bukan pengganti hak yang memang tidak diberikan. Bila tugasnya bertambah, tinjau izinnya lagi saat itu.",
+        "unsur": [
+          "hak sekecil mungkin",
+          "instruksi bukan izin"
+        ]
+      },
+      {
+        "skenario": "Cek tambahan. Fitri, pengelola penatu Bening (fiktif), akan mencoba alat berhak lihat saja untuk menghitung hari paling ramai dari daftar pesanan pelanggan. Penjelasan mana kepada pemilik yang lebih sesuai?",
+        "a": "Alat ini cuma minta hak lihat, jadi data pelanggan tidak mungkin keluar dari berkas kita. Daftar lengkap beserta nomor ponsel dan alamat aman disambungkan apa adanya.",
+        "b": "Hak lihat tetap berarti isinya terbaca dan bisa tersalin. Hitungan ini cukup dengan tanggal dan jumlah pesanan, jadi saya buatkan salinan tanpa nama, ponsel, dan alamat.",
+        "benar": "b",
+        "alasan": "Menghitung hari ramai tidak memerlukan identitas pelanggan. Hak lihat mencegah pengubahan, tetapi tidak mencegah isinya dibaca, dan salinan bisa saja disimpan pihak alat. Prompt A mengira hak lihat menahan data tetap di tempat. Mencabut akses kemudian pun tidak otomatis menghapus salinan.",
+        "unsur": [
+          "hanya kolom perlu",
+          "salinan dibersihkan"
+        ]
+      }
+    ]
+  },
   "cek": [
     {
       "tanya": "Apa arti prinsip izin sekecil mungkin?",

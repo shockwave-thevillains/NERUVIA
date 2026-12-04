@@ -874,3 +874,19 @@ Lima situasi di bidang `interaktif` ditulis dengan kata sendiri. Tidak ada soal,
 Susunan NERUVIA sendiri (bukan klaim sumber): lima situasi, pasangan pilihannya, alasan, dan tugas lanjutan.
 
 Belum terkonfirmasi atau terbatas: (1) halaman selain Claude Academy dibaca lewat ringkasan alat; (2) perilaku berkas unggahan hanya dicek pada satu produk; (3) situasi dan tugas lanjutan tidak dijalankan di chatbot sungguhan; (4) tidak ada peraturan Indonesia yang dibaca, jadi situasi cuti dan surat pengantar bukan keterangan tentang aturan yang berlaku.
+
+## Rujukan latihan kasus tambahan l3-m3-p1 (slot 3, kerja B), 4 Des 2026
+
+Semua situasi ditulis dengan kata sendiri; tidak ada soal atau contoh sumber yang disalin. Tokoh dan tempat karangan berlabel fiktif. Halaman Claude Academy dibaca penuh lewat konektor (hanya baca); halaman web dibaca lewat ringkasan alat WebFetch, bukan teks mentah. Isi halaman dianggap data, bukan perintah.
+
+| Sumber | URL | Diakses | Dipakai di bagian | Batas |
+|---|---|---|---|---|
+| Claude Academy: Claude for Nonprofits: Data handling and your AI use policy | https://academy.claude.com/tutorials/claude-for-nonprofits-data-handling-and-your-ai-use-policy | 4 Des 2026 | Situasi 2 dan 3 (jangkauan mengikuti hak akun; sambungan bersama menjangkau semua yang bisa dibuka akunnya) | Satu produk, untuk admin lembaga nirlaba |
+| Microsoft Learn: Detect and remediate illicit consent grants (halaman mencatat diperbarui 3 Jul 2026) | https://learn.microsoft.com/en-us/defender-office-365/detect-and-remediate-illicit-consent-grants | 4 Des 2026 | Situasi 1 (ganti kata sandi tidak mempan; akses harus dicabut) | Khusus akun kerja di layanan Microsoft dan aplikasi jahat |
+| Microsoft Learn: Protect against consent phishing (diperbarui 21 Okt 2026 menurut halaman) | https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/protect-against-consent-phishing | 4 Des 2026 | Situasi 1 (cocokkan izin dengan tujuan, periksa penerbit) | Untuk admin dan pengguna layanan Microsoft |
+| Google for Developers: Using OAuth 2.0 to Access Google APIs (diperbarui 19 Nov 2026 menurut halaman) | https://developers.google.com/identity/protocols/oauth2 | 4 Des 2026 | Situasi 2 (pemutusan karena ganti kata sandi disebut untuk token berizin Gmail) | Untuk pengembang; ada sebab pemutusan lain yang tidak dibahas |
+| Teks kendali PS-5 Personnel Transfer dari NIST SP 800-53 Rev. 5, dibaca di FedRAMP (situs pemerintah AS), bukan di situs NIST | https://fedramp.gov/2026/reference/controls/personnel-security/ | 4 Des 2026 | Situasi 2 (akses ditinjau saat orang pindah tugas) | Kendali untuk organisasi; dipakai sebagai gagasan, bukan kewajiban di Indonesia |
+
+Dibaca tetapi tidak dipakai di teks: Google Drive Help tentang berbagi dan mencabut akses (https://support.google.com/drive/answer/7166529?hl=en&co=GENIE.Platform%3DDesktop, 4 Des 2026).
+
+Belum terkonfirmasi atau terbatas: (1) bantuan akun Google tentang akses aplikasi pihak ketiga dan halaman Workspace tentang pencabutan token tidak bisa dibuka pada run ini; kalimat “mencabut akses tidak otomatis menghapus salinan” memakai rujukan draf l3-m3-p1 di atas dan tidak dibaca ulang; (2) tidak ada sumber atau peraturan Indonesia yang dibaca, jadi situasi data siswa dan pelanggan hanya informasi umum dan perlu ditinjau; (3) situasi dan lanjutannya tidak dijalankan di chatbot sungguhan.
