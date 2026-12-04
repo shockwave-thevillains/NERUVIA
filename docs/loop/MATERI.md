@@ -91,12 +91,14 @@ Judul dan urutan mengikuti `docs/riset/kurikulum-level3.md` bagian 4. Modul ini 
 | No | Pelajaran | Jenis | Status |
 |---|---|---|---|
 | 1 | Apa itu asisten kustom | Konsep | DRAF (4 Des 2026) |
-| 2 | Menulis instruksi tetap | Praktik | belum |
+| 2 | Menulis instruksi tetap | Praktik | DRAF (4 Des 2026) |
 | 3 | Menyiapkan bahan acuan | Praktik | belum |
 | 4 | Menguji dan memperbaiki asisten | Latihan | belum |
 | 5 | Memelihara asisten | Praktik | belum |
 
 Catatan untuk audit: l3-m2-p1 bagian 3 menyebut pengalihan asisten kustom lama di OpenAI (11 Des 2026) dan Google (17 Nov dan 17 Des 2026) per 4 Des 2026. Periksa ulang setelah tanggal-tanggal itu.
+
+Catatan untuk audit l3-m2-p2: saran Anthropic bahwa bahasa terlalu keras bisa membuat aturan diterapkan berlebihan hanya tentang model Claude yang lebih baru (cepat basi). Klaim Google tentang instruksi yang tidak sepenuhnya mencegah pembobolan dan kebocoran, serta contoh uji di Academy, dibaca per 4 Des 2026. Contoh Rudi melanjutkan cerita fiktif l3-m2-p1.
 
 ## Level 3 · Modul 3 · Otomasi yang aman dan bisa dipertanggungjawabkan (cabang `materi-l3`, mulai 4 Des 2026)
 Judul dan urutan mengikuti `docs/riset/kurikulum-level3.md` bagian 4. Modul ini sudah masuk `kursus.json`; Level 3 tetap `segera`. Jenis dan XP tiap pelajaran adalah tafsiran run, belum disetujui Master.

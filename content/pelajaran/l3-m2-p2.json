@@ -1,0 +1,105 @@
+{
+  "id": "l3-m2-p2",
+  "status": "draf",
+  "tujuan": "Setelah pelajaran ini, kamu bisa menulis instruksi tetap berisi lima unsur, lalu mengujinya dengan pertanyaan yang jawabannya tidak ada atau tidak boleh dijawab.",
+  "bagian": [
+    {
+      "judul": "Pesan untuk semua percakapan",
+      "paragraf": [
+        "Prompt biasa mengurus satu tugas. Instruksi tetap mengurus semua percakapan yang akan datang, termasuk pertanyaan yang belum kamu bayangkan. Claude Academy menyebut instruksi proyek berlaku di setiap percakapan dalam proyek itu.",
+        "Maka isinya cara bekerja, bukan isi jawaban. Jadwal dan aturan layanan tinggal di bahan acuan, sehingga perubahan jadwal cukup diganti di berkasnya."
+      ]
+    },
+    {
+      "judul": "Lima unsur",
+      "paragraf": [
+        "Pertama, peran dan tujuan: asisten ini membantu apa. Dokumentasi Anthropic menyebut satu kalimat peran pun memengaruhi fokus dan nada. Namun, peran tidak memberi asisten fakta baru.",
+        "Kedua, sasaran pengguna: siapa yang mengetik pertanyaan, apa yang sudah ia tahu, dan siapa pembaca hasilnya. Keduanya bisa berbeda, misalnya admin menyusun draf untuk orang tua. Ketiga, nada dan bentuk hasil: sapaan, panjang, dan susunan.",
+        "Keempat, batas: apa yang tidak boleh dilakukan dan kepada siapa urusannya diteruskan. Kelima, sikap saat tidak tahu. Dokumentasi Microsoft dan Google juga menempatkan nada dan aturan di dalam instruksi."
+      ]
+    },
+    {
+      "judul": "Tulis tindakan dan alasannya",
+      "paragraf": [
+        "Dokumentasi Anthropic dan Microsoft menyarankan mengutamakan apa yang harus dilakukan, bukan hanya yang dihindari. “Jangan bertele-tele” masih bisa ditafsirkan macam-macam. “Jawab paling banyak empat kalimat” bisa dihitung.",
+        "Anthropic juga menyarankan menyebut alasan. “Tulis tanggal lengkap, karena pesan ini sering diteruskan berhari-hari kemudian” memberi model pegangan untuk kasus serupa.",
+        "Larangan tetap perlu untuk hal yang tidak boleh terjadi. Pasangkan dengan tindakan pengganti. Huruf kapital dan kata “wajib” berulang bukan jalan pintas. Anthropic memperingatkan, pada model Claude yang lebih baru, bahasa terlalu keras bisa membuat aturan diterapkan berlebihan."
+      ]
+    },
+    {
+      "judul": "Cara menjawab “saya tidak tahu”",
+      "paragraf": [
+        "Model bisa menebak saat bahannya kosong. Tulisan OpenAI tahun 2025 berpendapat bahwa cara model dilatih dan dinilai ikut menghargai tebakan. Dokumentasi Anthropic menyarankan memberi izin terang-terangan untuk mengaku tidak tahu.",
+        "Izin saja belum cukup. Sebutkan kapan berlaku dan apa yang harus ditulis. Dalam satu contoh uji di Academy, sebuah model tetap mengisi karena prompt membolehkan isian kosong tanpa menjelaskan kapan.",
+        "Contoh kalimatnya: “Bila jawabannya tidak ada di bahan acuan, tulis: Ini perlu dicek admin. Jangan memperkirakan.” Anthropic mengingatkan cara ini mengurangi karangan, tetapi tidak menghilangkannya."
+      ]
+    },
+    {
+      "judul": "Singkat, tersusun, bisa dicek",
+      "paragraf": [
+        "Academy menjelaskan bahwa arahan yang pendek, konkret, dan bisa dicek lebih mudah dikendalikan daripada arahan abstrak. Beri judul pendek tiap unsur, pakai butir, dan jelaskan singkatan buatan sendiri.",
+        "Sebelum menguji, minta seorang rekan membacanya tanpa penjelasanmu. Anthropic menyebut: bila rekanmu bingung, model kemungkinan juga bingung. Bila asisten patuh harfiah tetapi meleset, jelaskan tujuannya, jangan sekadar mengulang aturan lebih keras."
+      ]
+    },
+    {
+      "judul": "Kesalahan yang sering terjadi",
+      "paragraf": [
+        "Pertama, hanya menulis sifat seperti “ramah dan pintar” tanpa tindakan. Kedua, menyalin seluruh jadwal ke instruksi. Ketiga, deretan larangan tanpa jalan keluar. Keempat, tidak menulis sikap saat tidak tahu. Kelima, dua aturan bertabrakan, misalnya “selalu lengkap” dan “selalu satu kalimat”. Keenam, menambah banyak aturan sekaligus sehingga sumber perubahan hasil tidak ketahuan."
+      ]
+    },
+    {
+      "judul": "Kapan tidak dipakai",
+      "paragraf": [
+        "Tugas sekali jalan cukup diberi prompt biasa. Tunda bila aturan layananmu belum disepakati.",
+        "Jangan mengandalkan instruksi sebagai pengaman. Dokumentasi Google menyebut instruksi tidak sepenuhnya mencegah upaya membobol atau kebocoran isinya. Kata sandi dan data pribadi tidak ditulis di sana. Keputusan tentang sanksi, uang, kesehatan, atau hukum tetap pada orang berwenang."
+      ]
+    }
+  ],
+  "contoh": {
+    "judul": "Contoh berpasangan (cerita fiktif)",
+    "teks": "Rudi, tokoh fiktif di Bimbel Cahaya Pagi (fiktif), merapikan instruksi asistennya. Versi kurang baik: “Kamu asisten super pintar. SELALU ramah. JANGAN PERNAH salah. Jawab semua pertanyaan selengkap mungkin.” Pengguna, sumber, dan sikap saat tidak tahu tidak jelas. “Jawab semua” justru mendorong tebakan. Versi baik: “Peran: bantu admin menyusun draf jawaban jadwal dan pendaftaran hanya dari dua berkas acuan. Pengguna: admin; pembaca draf: orang tua yang belum mengenal istilah internal. Bentuk: sapaan Bapak/Ibu, paling banyak empat kalimat, tanggal lengkap. Batas: bila ditanya keringanan biaya, tulis bahwa kepala bimbel yang menjawab, karena admin tidak berwenang. Tidak tahu: bila jawaban tidak ada di berkas, tulis ‘Ini perlu dicek admin’.” Bedanya: versi baik bisa diperiksa baris demi baris, dan batasnya punya jalan keluar. Rudi tetap mengujinya."
+  },
+  "latihan": {
+    "petunjuk": "Kerjakan di chatbot AI mana pun. Pakai berkas dari pelajaran sebelumnya, atau tulis instruksi tiga kalimat dan bahan karanganmu sendiri. Tahap 1 (coba): siapkan lima pertanyaan uji, yaitu dua yang terjawab di bahan, satu yang tidak ada, satu yang tidak boleh dijawab, dan satu yang kabur. Di percakapan baru, tempel instruksi serta bahan, ajukan kelimanya, lalu simpan jawabannya. Tahap 2 (perbaiki): tulis ulang instruksi dengan lima judul sesuai lima unsur. Beri setiap larangan alasan dan tindakan pengganti. Tulis persis kalimat saat tidak tahu. Minta seorang rekan membacanya, lalu ulangi lima pertanyaan di percakapan baru. Tahap 3 (bandingkan): buat tabel sebelum dan sesudah, tandai lulus atau gagal. Ubah satu kalimat untuk kegagalan terberat, ulangi semua pertanyaan, dan periksa apakah yang tadinya lulus kini gagal. Daftar periksa: (1) tanpa data pribadi, kata sandi, atau kunci akses; (2) lima unsur tertulis; (3) setiap larangan punya tindakan pengganti; (4) kalimat saat tidak tahu tertulis persis; (5) lima pertanyaan dicoba sebelum dan sesudah; (6) salinan berkas disimpan."
+  },
+  "cek": [
+    {
+      "tanya": "Apa lima unsur instruksi tetap yang dibahas di pelajaran ini?",
+      "opsi": [
+        "Nama asisten, gambar profil, salam pembuka, tombol bagikan, dan harga",
+        "Peran, sasaran pengguna, nada dan bentuk, batas, sikap saat tidak tahu",
+        "Jadwal, daftar harga, alur pendaftaran, daftar pelanggan, dan kata sandi",
+        "Pujian untuk model, huruf kapital, kata wajib, contoh panjang, dan ancaman"
+      ],
+      "benar": 1,
+      "jelas": "Kelima unsur itu mengatur cara bekerja. Opsi lain hanya tampilan, mencampur bahan dengan data terlarang, atau mengandalkan tekanan."
+    },
+    {
+      "tanya": "Mengapa kalimat “boleh jawab tidak tahu” sebaiknya dilengkapi?",
+      "opsi": [
+        "Karena model hanya membaca instruksi yang ditulis dengan huruf kapital",
+        "Karena tanpa tambahan itu asisten akan menolak semua jenis pertanyaan",
+        "Karena setelah dilengkapi, asisten tidak mungkin lagi mengarang jawaban",
+        "Karena model perlu tahu kapan itu berlaku dan apa yang harus ditulis"
+      ],
+      "benar": 3,
+      "jelas": "Izin tanpa syarat membuat model menebak sendiri kapan memakainya. Huruf kapital dan penolakan total bukan akibatnya, dan instruksi yang lengkap pun hanya mengurangi karangan."
+    },
+    {
+      "tanya": "Asisten tanya jawab Koperasi Melati Jaya (fiktif) diberi “jangan bahas bunga pinjaman”. Anggota yang bertanya jadi bingung. Perbaikan paling tepat?",
+      "opsi": [
+        "Tambahkan alasan dan arahkan: pertanyaan bunga dijawab petugas simpan pinjam",
+        "Tulis larangan itu dengan huruf kapital dan ulangi tiga kali di instruksi",
+        "Hapus semua larangan supaya asisten bebas memperkirakan angka bunga sendiri",
+        "Masukkan data pinjaman setiap anggota ke instruksi agar jawabannya lengkap"
+      ],
+      "benar": 0,
+      "jelas": "Larangan perlu tindakan pengganti dan jalur ke orang. Mengulang dengan kapital tidak memberi jalan keluar, menghapus batas mengundang tebakan, dan data anggota tidak ditaruh di instruksi."
+    }
+  ],
+  "ringkasan": [
+    "Instruksi tetap mengatur cara bekerja lewat lima unsur: peran, pengguna, nada dan bentuk, batas, serta sikap saat tidak tahu.",
+    "Tulis tindakan yang bisa dicek beserta alasannya, dan beri setiap larangan tindakan pengganti atau jalur ke orang.",
+    "Uji dengan pertanyaan yang jawabannya tidak ada atau terlarang, ubah satu hal per putaran, dan jangan anggap instruksi sebagai pengaman."
+  ]
+}
