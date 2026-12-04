@@ -59,6 +59,69 @@
   "latihan": {
     "petunjuk": "Kerjakan di chatbot AI mana pun dengan data karanganmu sendiri, tanpa data pribadi. Pilih satu tugas berulang, misalnya rekap peminjaman alat di karang taruna fiktif. Tahap 1 (coba): buat enam catatan pendek, lalu minta semuanya diolah dalam satu prompt. Simpan hasilnya. Tahap 2 (perbaiki): tulis tiga sampai lima langkah beserta lima keterangannya, lalu jalankan satu per satu. Jangan lanjut sebelum cek lolos. Kosongkan satu keterangan bahan dan lihat apakah AI menebak. Tahap 3 (bandingkan): hitung kesalahan yang lolos dan menit yang terpakai pada kedua cara. Daftar periksa: (1) tanpa data pribadi; (2) hasil akhir dan pemakainya tertulis; (3) lima keterangan terisi; (4) hitungan diserahkan ke rumus bila bisa; (5) tindakan saat cek gagal ditulis; (6) catatan rantai disimpan."
   },
+  "interaktif": {
+    "judul": "Latihan kasus: merangkai kerja di kantor",
+    "petunjuk": "Dua kasus kerja, lalu tiga cek tambahan. Untuk tiap situasi, pilih prompt yang lebih sesuai dengan rantai langkah. Setelah menjawab, kerjakan lanjutannya di chatbot AI mana pun dengan data karangan. Semua tokoh dan tempat di latihan ini fiktif.",
+    "pasangan": [
+      {
+        "skenario": "Kasus rekap klaim. Sinta, admin kontraktor fiktif, merekap penggantian biaya tim lapangan dari pesan berisi kode karyawan, tanggal, keperluan, dan nominal. Prompt mana untuk langkah pertama?",
+        "a": "Salin tiap pesan ke tabel: kode, tanggal, keperluan, nominal, ada nota (ya/tidak). Satu baris tiap klaim. Keterangan yang tidak ada tulis “belum ada”. Jangan menjumlahkan atau menilai.",
+        "b": "Periksa semua klaim ini, setujui yang menurutmu wajar, hitung total tiap orang, lalu tulis pesan siap kirim ke bagian keuangan.",
+        "benar": "a",
+        "alasan": "Prompt A punya satu tindakan, bentuk hasil yang jelas, dan hasil yang bisa dicocokkan dengan pesan asli. Prompt B mencampur penyalinan, keputusan, dan hitungan. Lanjutan: karang enam klaim, kosongkan satu nominal, lalu tulis langkah berikutnya sampai ringkasan untuk keuangan. Beri tiap langkah pelaksana dan cek. Keputusan setuju atau tolak tetap pada orang yang berwenang.",
+        "unsur": [
+          "satu tindakan",
+          "bentuk hasil",
+          "tanpa tebakan"
+        ]
+      },
+      {
+        "skenario": "Kasus aduan warga. Yoga, petugas kantor desa fiktif, mengolah aduan lewat pesan; nama pelapor sudah diganti kode. Prompt mana untuk langkah penggolongan?",
+        "a": "Baca semua aduan ini, buat kategori yang menurutmu cocok, tentukan yang paling penting, lalu tulis balasan berisi janji kapan selesai.",
+        "b": "Golongkan tiap aduan ke satu dari: jalan, sampah, air, atau perlu dibaca petugas. Pilih yang terakhir bila ragu atau tidak cocok. Hasil: tabel kode, golongan, dan potongan aduan yang jadi alasannya.",
+        "benar": "b",
+        "alasan": "Prompt B membatasi pilihan, menyediakan jalan keluar bila ragu, dan mudah dicek: tiap kode harus muncul dan golongannya harus ada di daftar. Prompt A bisa melahirkan janji yang tidak pernah diputuskan siapa pun. Lanjutan: karang delapan aduan, termasuk satu yang membingungkan, jalankan prompt B, lalu rancang langkah prioritas dan draf balasan beserta ceknya.",
+        "unsur": [
+          "pilihan terbatas",
+          "jalan keluar bila ragu",
+          "bisa dicek"
+        ]
+      },
+      {
+        "skenario": "Cek tambahan. Rina, staf toko fiktif, perlu total penjualan per cabang untuk minggu pertama saja dari ratusan baris catatan. Prompt mana yang lebih sesuai?",
+        "a": "Ini catatan penjualan. Hitung total tiap cabang untuk minggu pertama, pastikan teliti, lalu langsung tulis laporannya.",
+        "b": "Jelaskan rumus spreadsheet untuk menjumlahkan menurut cabang dan rentang tanggal. Judul kolomku: tanggal, cabang, nilai. Sertakan cara mengecek hasilnya.",
+        "benar": "b",
+        "alasan": "Hitungan dengan syarat yang jelas lebih cocok untuk rumus: hasilnya bisa diulang dan diperiksa. Dalam prompt A, meminta AI teliti bukanlah cek. Setelah memasang rumus, cocokkan satu cabang dengan hitungan tangan.",
+        "unsur": [
+          "rumus untuk hitungan",
+          "cek hasil"
+        ]
+      },
+      {
+        "skenario": "Cek tambahan. Di rantai fiktif milik Fajar, tabel mencatat nominal klaim K-04 sebesar 58.000, padahal pesan aslinya 85.000. Prompt mana yang tepat?",
+        "a": "Baris K-04 salah salin: pesan 85.000, tabel 58.000. Perbaiki baris itu saja, lalu tampilkan ulang tabel.",
+        "b": "Total di ringkasan akhir kurang 27.000. Ganti saja angka total di ringkasan supaya cocok, tanpa perlu menampilkan atau mengubah tabelnya lagi.",
+        "benar": "a",
+        "alasan": "Perbaikan dimulai di langkah tempat salah pertama muncul. Setelah tabel benar, jalankan ulang hitungan dan ringkasan. Prompt B hanya menambal ujung, sehingga tabel tetap salah saat dipakai lagi.",
+        "unsur": [
+          "perbaiki di sumber",
+          "jalankan ulang"
+        ]
+      },
+      {
+        "skenario": "Cek tambahan. Ayu, pemilik salon fiktif, perlu pengumuman libur satu paragraf dari tiga keterangan. Ia akan membacanya sebelum mengirim. Prompt mana yang lebih sesuai?",
+        "a": "Kerjakan dalam lima langkah terpisah: daftar keterangan, kerangka, draf, penilaian nada, lalu versi akhir. Berhenti di tiap langkah dan tunggu persetujuanku sebelum lanjut.",
+        "b": "Tulis pengumuman libur satu paragraf hanya dari tiga keterangan ini. Jangan menambah promo atau tanggal lain.",
+        "benar": "b",
+        "alasan": "Tugas pendek yang hasilnya langsung bisa diperiksa cukup satu prompt. Lima langkah pada prompt A menambah waktu tunggu tanpa hasil antara yang perlu dicek. Pecah bila satu prompt berkali-kali gagal.",
+        "unsur": [
+          "pilih yang sederhana",
+          "batas isi"
+        ]
+      }
+    ]
+  },
   "cek": [
     {
       "tanya": "Lima keterangan apa yang menurut pelajaran ini ditulis untuk tiap langkah?",

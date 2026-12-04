@@ -85,6 +85,8 @@ Judul dan urutan mengikuti `docs/riset/kurikulum-level3.md` bagian 4. Modul ini 
 
 Catatan untuk audit: l3-m1-p2 menyebut “model Claude terbaru” menurut Claude Platform Docs (klaim cepat basi) dan studi AI Chains dengan 20 peserta (alat penelitian, 2021–2022). Contoh Wati melanjutkan cerita fiktif l3-m1-p1.
 
+4 Des 2026 (slot 1, kerja B): l3-m1-p2 mendapat latihan kasus tambahan di bidang `interaktif` (dua kasus kerja: rekap klaim biaya dan aduan warga; tiga cek tambahan: rumus untuk hitungan, perbaikan di sumber, kapan satu prompt cukup). Dipilih karena latihannya paling pendek di Modul 1 (118 kata, p1 121 kata) dan keduanya belum punya latihan interaktif. Tiga soal `cek` lama tidak diubah karena validator mengunci tepat tiga soal. Id, status, dan isi lain tidak berubah. Klaim untuk diperiksa pada audit: tidak ada klaim produk baru; semua tokoh dan angka karangan.
+
 ## Level 3 · Modul 2 · Membuat asisten AI sendiri (tanpa kode) (cabang `materi-l3`, mulai 4 Des 2026)
 Judul dan urutan mengikuti `docs/riset/kurikulum-level3.md` bagian 4. Modul ini sudah masuk `kursus.json`; Level 3 tetap `segera`. Jenis dan XP tiap pelajaran adalah tafsiran run, belum disetujui Master.
 
