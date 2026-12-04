@@ -1,0 +1,105 @@
+{
+  "id": "l3-m2-p1",
+  "status": "draf",
+  "tujuan": "Setelah pelajaran ini, kamu bisa membedakan prompt sekali pakai dari asisten kustom, menyebut tiga bagiannya, dan memutuskan apakah sebuah tugas layak dibuatkan asisten.",
+  "bagian": [
+    {
+      "judul": "Dari prompt sekali pakai ke asisten tetap",
+      "paragraf": [
+        "Prompt sekali pakai bekerja di percakapan tempat ia ditulis. Di percakapan baru, penjelasan tentang usahamu, nada, dan aturan biasanya harus diketik lagi, kecuali chatbot punya fitur memori.",
+        "Asisten kustom adalah chatbot dengan pengaturan tersimpan yang dipakai berkali-kali, tanpa menulis kode. Umumnya kamu tidak melatih model baru. Kamu menyusun keterangan yang dirujuk setiap kali asisten itu dipakai."
+      ]
+    },
+    {
+      "judul": "Tiga bagiannya",
+      "paragraf": [
+        "Instruksi tetap menjelaskan tugas, pengguna, nada, bentuk hasil, dan sikap saat jawabannya tidak diketahui. Pelajaran Claude Academy tentang proyek menjelaskan bahwa instruksi proyek berlaku di setiap percakapannya.",
+        "Bahan acuan adalah dokumen tempat jawaban bersandar, misalnya jadwal atau alur pendaftaran. Batas tugas menyebut apa yang ditangani, apa yang ditolak, dan kapan urusan diserahkan ke orang.",
+        "Dokumentasi Microsoft untuk pembuat agen menyarankan memisahkan keduanya: instruksi mengatur cara bekerja, sumber pengetahuan menyediakan isi. Jadi, aturan perilaku tidak diselipkan ke dokumen acuan."
+      ]
+    },
+    {
+      "judul": "Nama dan menunya bisa berubah",
+      "paragraf": [
+        "Penyedia memakai nama berbeda, misalnya proyek, agen, atau skill, dengan cakupan yang tidak persis sama. Academy membedakan dua di antaranya: proyek menyimpan pengetahuan, sedangkan skill menyimpan cara mengerjakan tugas.",
+        "Per 4 Desember 2026, halaman bantuan OpenAI dan Google mengumumkan pengalihan bentuk asisten kustom lama mereka, dengan jadwal November atau Desember 2026 untuk sebagian akun. Tidak semuanya ikut pindah, misalnya tindakan khusus atau jenis berkas tertentu.",
+        "Karena itu, simpan instruksi dan bahan acuan di berkas milikmu sendiri. Tanpa fitur khusus pun, kamu bisa menempel isinya di awal percakapan baru."
+      ]
+    },
+    {
+      "judul": "Arahan bukan jaminan",
+      "paragraf": [
+        "Dokumentasi Microsoft tadi mengingatkan bahwa instruksi tidak menjamin perilaku. Menambahkan sumber juga tidak otomatis menghentikan model memakai pengetahuan umumnya. Jadi asisten bisa menjawab di luar bahan, atau mengarang, dengan nada meyakinkan.",
+        "Instruksi juga bukan brankas. OWASP, komunitas keamanan aplikasi, menyarankan agar kata sandi dan kunci akses tidak ditaruh di instruksi tersembunyi. Anggap isinya bisa terbaca atau tertebak orang lain, dan jangan jadikan instruksi satu-satunya pengaman."
+      ]
+    },
+    {
+      "judul": "Kapan layak dibuatkan asisten",
+      "paragraf": [
+        "Academy menyarankan proyek untuk pekerjaan yang berkelanjutan, memakai bahan yang sama berulang, dan memerlukan cara menjawab yang konsisten.",
+        "Ajukan empat pertanyaan. Apakah penjelasan yang sama sering kamu ketik ulang? Apakah jawabannya bersandar pada dokumen yang jelas? Apakah bentuk dan nadanya harus seragam? Adakah orang yang memeriksa hasil dan memperbarui bahannya? Bila jawabannya sebagian besar “tidak”, prompt biasa atau templat lebih sederhana.",
+        "Di awal, beri label “dampingi” dari Modul 1: asisten menyiapkan draf, kamu memutuskan."
+      ]
+    },
+    {
+      "judul": "Kesalahan yang sering terjadi",
+      "paragraf": [
+        "Pertama, mengira asisten sudah dilatih ulang sehingga paham seluruh usahamu. Kedua, membuat satu asisten untuk semua urusan. Ketiga, mencampur aturan dengan bahan acuan. Keempat, menganggap bahan acuan membuat jawaban selalu tepat. Kelima, memasukkan kata sandi atau data pelanggan. Keenam, hanya menyimpan instruksi di dalam satu layanan."
+      ]
+    },
+    {
+      "judul": "Kapan tidak dipakai",
+      "paragraf": [
+        "Tidak perlu asisten untuk tugas yang hanya sekali. Tunda bila aturannya masih sering berubah atau tidak ada yang merawat bahannya. Bila pertanyaannya sedikit dan jawabannya tetap, daftar tanya jawab biasa cukup.",
+        "Jangan biarkan asisten memutuskan penerimaan kerja, pinjaman, atau sanksi. Untuk urusan hukum, kesehatan, atau uang dalam jumlah besar, tanyakan orang yang berwenang. Data pribadi juga tidak dimasukkan tanpa izin."
+      ]
+    }
+  ],
+  "contoh": {
+    "judul": "Contoh berpasangan (cerita fiktif)",
+    "teks": "Rudi, tokoh fiktif, mengurus Bimbel Cahaya Pagi (fiktif) yang sering ditanya soal jadwal dan pendaftaran. Versi kurang baik: ia menulis “Kamu asisten hebat, jawab semua pertanyaan orang tua”, lalu mengunggah seluruh isi foldernya, termasuk daftar siswa dan jadwal lama. Dokumen yang berlaku tidak jelas, batasnya tidak ada, dan data siswa ikut terunggah tanpa perlu. Versi baik: instruksinya berbunyi “Bantu admin menyusun draf jawaban tentang jadwal dan pendaftaran. Bersandarlah pada dua berkas acuan. Bila jawabannya tidak ada, tulis: perlu dicek admin. Jangan menjanjikan keringanan atau menilai siswa.” Bahan acuannya hanya Jadwal Januari 2027 dan Alur Pendaftaran, tanpa data pribadi. Rudi lalu bertanya apakah ada kelas hari Minggu, yang tidak disebut di berkas, untuk melihat apakah asisten mengaku tidak tahu. Bedanya: versi baik punya tugas sempit, bahan yang jelas, jalur ke orang, dan satu cara untuk mengujinya."
+  },
+  "latihan": {
+    "petunjuk": "Kerjakan di chatbot AI mana pun dengan kegiatan karanganmu sendiri. Tahap 1 (coba): pilih satu tugas tanya jawab yang berulang. Di percakapan baru, ajukan tiga pertanyaan tanpa penjelasan apa pun, lalu simpan jawabannya. Tahap 2 (perbaiki): di berkas milikmu, tulis instruksi tetap tiga sampai lima kalimat, bahan acuan karangan sekitar 150 kata, dan dua batas tugas. Tempel semuanya di percakapan baru. Ajukan tiga pertanyaan yang sama, ditambah satu pertanyaan yang jawabannya tidak ada di bahan. Tahap 3 (bandingkan): tandai jawaban yang bersandar pada bahan, yang melenceng, dan yang mengarang. Buka percakapan baru tanpa menempel berkas, lalu lihat apa yang hilang. Putuskan: asisten, templat, atau tidak perlu. Simpan berkas itu untuk pelajaran berikutnya. Daftar periksa: (1) tanpa data pribadi; (2) tanpa kata sandi atau kunci akses; (3) tiga bagian tertulis; (4) aturan terpisah dari bahan acuan; (5) satu pertanyaan di luar bahan sudah dicoba; (6) salinan berkas disimpan."
+  },
+  "cek": [
+    {
+      "tanya": "Apa tiga bagian asisten kustom yang dibahas di pelajaran ini?",
+      "opsi": [
+        "Model yang dilatih sendiri, data latih, dan kode program",
+        "Nama yang menarik, gambar profil, dan kalimat salam pembuka",
+        "Instruksi tetap, bahan acuan, dan batas tugas",
+        "Prompt yang sangat panjang, kata sandi, dan tombol berbagi"
+      ],
+      "benar": 2,
+      "jelas": "Tiga bagian itu menentukan cara bekerja, sandaran jawaban, dan wilayahnya. Opsi lain keliru: tak perlu kode atau melatih model, tampilan bukan inti, dan kata sandi dilarang."
+    },
+    {
+      "tanya": "Mengapa jawaban asisten yang sudah diberi bahan acuan tetap perlu diperiksa?",
+      "opsi": [
+        "Bahan dan instruksi mengarahkan, tetapi tidak menjamin hasilnya",
+        "Bahan acuan otomatis terhapus setiap kali ada percakapan baru dibuka",
+        "Asisten hanya membaca instruksi dan selalu mengabaikan semua berkas acuan",
+        "Pemeriksaan hanya diperlukan bila instruksinya ditulis lebih dari satu halaman"
+      ],
+      "benar": 0,
+      "jelas": "Asisten masih bisa memakai pengetahuan umum atau mengarang. Opsi lain keliru karena bahan acuan memang disimpan untuk dipakai ulang, berkas bisa dirujuk, dan panjang instruksi bukan penentu."
+    },
+    {
+      "tanya": "Sanggar Tari Lestari (fiktif) sering menerima pertanyaan jadwal, dan jadwalnya diperbarui tiap bulan. Rancangan asisten mana yang paling tepat?",
+      "opsi": [
+        "Satu asisten untuk semua urusan sanggar, termasuk memutuskan siswa yang dikeluarkan",
+        "Asisten dengan kata sandi sistem pendaftaran di instruksinya agar bisa mengecek sendiri",
+        "Asisten berisi semua jadwal sejak awal berdiri, tanpa petugas yang memperbaruinya",
+        "Asisten pembuat draf jawaban jadwal dari dokumen terbaru; hal lain ke admin"
+      ],
+      "benar": 3,
+      "jelas": "Tugasnya sempit, sandarannya mutakhir, dan ada jalur ke orang. Opsi lain keliru karena terlalu luas dan berakibat berat, menaruh rahasia di instruksi, atau membiarkan bahan usang."
+    }
+  ],
+  "ringkasan": [
+    "Prompt sekali pakai berlaku di percakapannya; asisten kustom menyimpan instruksi tetap, bahan acuan, dan batas tugas untuk dipakai ulang.",
+    "Instruksi dan bahan hanya mengarahkan, jadi tetap periksa hasil dan jangan menaruh rahasia atau data pribadi di dalamnya.",
+    "Buat asisten bila tugasnya berulang dan ada yang merawat, serta simpan salinan instruksi dan bahan di berkas milikmu."
+  ]
+}

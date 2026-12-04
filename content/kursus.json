@@ -334,6 +334,47 @@
               "isi": "belum"
             }
           ]
+        },
+        {
+          "id": "l3-m2",
+          "judul": "Membuat asisten AI sendiri (tanpa kode)",
+          "pelajaran": [
+            {
+              "id": "l3-m2-p1",
+              "judul": "Apa itu asisten kustom",
+              "jenis": "Konsep",
+              "xp": 10,
+              "isi": "draf"
+            },
+            {
+              "id": "l3-m2-p2",
+              "judul": "Menulis instruksi tetap",
+              "jenis": "Praktik",
+              "xp": 20,
+              "isi": "belum"
+            },
+            {
+              "id": "l3-m2-p3",
+              "judul": "Menyiapkan bahan acuan",
+              "jenis": "Praktik",
+              "xp": 20,
+              "isi": "belum"
+            },
+            {
+              "id": "l3-m2-p4",
+              "judul": "Menguji dan memperbaiki asisten",
+              "jenis": "Latihan",
+              "xp": 30,
+              "isi": "belum"
+            },
+            {
+              "id": "l3-m2-p5",
+              "judul": "Memelihara asisten",
+              "jenis": "Praktik",
+              "xp": 20,
+              "isi": "belum"
+            }
+          ]
         }
       ]
     }

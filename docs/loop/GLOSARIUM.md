@@ -110,6 +110,10 @@ Empat kata kerja dipakai untuk hal yang berbeda. Pakailah sesuai pembagian ini d
 | pemicu | kejadian yang membuat sebuah tugas dimulai | "trigger" | l3-m1-p1 |
 | hemat bersih | waktu yang dihemat setelah dikurangi waktu memeriksa dan merawat | menyebut hemat kotor sebagai hasil akhir | l3-m1-p1 |
 | serahkan, dampingi, pegang sendiri | tiga label pembagian kerja untuk satu tugas atau bagian tugas | nama golongan dari sumber rujukan | l3-m1-p1 |
+| asisten kustom | chatbot dengan instruksi tetap, bahan acuan, dan batas tugas yang tersimpan untuk dipakai ulang | "bot"; nama fitur satu produk sebagai nama umum | l3-m2-p1 |
+| instruksi tetap | instruksi tersimpan yang berlaku di setiap percakapan sebuah asisten | "system prompt" (istilah pengembang) | l3-m2-p1 |
+| bahan acuan | dokumen tersimpan tempat jawaban asisten bersandar; beda dengan "bahan" yang diolah satu prompt | "basis pengetahuan", "knowledge" | l3-m2-p1 |
+| batas tugas | apa yang ditangani asisten, apa yang ditolak, dan kapan diserahkan ke orang | "guardrail" | l3-m2-p1 |
 
 ## 4. Pasangan yang paling sering tertukar
 
