@@ -166,3 +166,26 @@ Cakupan: 30 pelajaran disaring dengan pencarian kata (nama produk, fitur, tahun,
 **Periksa lagi segera:** status RUU Hak Cipta sesudah 12 dan 17 Des 2026. Bila disahkan, bagian hukum l2-m3-p5 (termasuk soal cek pertama) harus ditinjau ulang oleh orang yang paham hukum.
 
 **Belum terkonfirmasi atau tidak diperiksa ulang:** status dan perubahan UU Pelindungan Data Pribadi (halaman resmi gagal dibuka; l1-m3-p1 hanya menyebut aturan itu ada); halaman privasi Anthropic (tidak terbuka); posisi TEQSA dan Oxford (sudah diperiksa pada E2 siang ini); halaman Microsoft Learn dan Google Cloud soal pemecahan tugas; kategori dampak Microsoft; panduan menulis Kanada; Digital.gov; hasil studi bertanggal (ASIC, Tow Center, Breakstone, Dunlosky, Kestin, Bastani, CMU, Drexel, Sharma) yang tidak termasuk klaim cepat basi.
+
+## Audit fakta Level 3 Modul 1 (slot 1, kerja D, 4 Des 2026 malam, cabang `materi-l3`)
+Cakupan: `l3-m1-p1` dan `l3-m1-p2` (bagian, contoh, latihan, latihan interaktif, cek, ringkasan). p3 sampai p5 belum ditulis. Sumber di RUJUKAN. Tidak ditemukan klaim yang bertentangan dengan sumbernya.
+
+| Klaim | Pelajaran | Hasil 4 Des 2026 |
+|---|---|---|
+| Claude Academy memulai dari beban kerja, bukan alat; “apakah sebaiknya”, bukan hanya “bisa” | p1 | Cocok |
+| Power Platform: dahulukan tugas prosedural dan rawan salah; yang jarang tidak diprioritaskan; umur tugas; alur campuran | p1 | Cocok |
+| NIST: catat kerugian akibat kesalahan AI, termasuk non-uang (MAP 3.2) | p1 | Cocok. **Diperjelas:** disebut versi 1.0; dua contoh kerugian diberi tanda buatan sendiri, bukan dari NIST |
+| Pola rantai untuk subtugas tetap; waktu tunggu ditukar ketepatan; istilah “gate” | p2 | Cocok |
+| Google Cloud: bagian yang tidak saling menunggu dikerjakan terpisah lalu digabung | p2 | Cocok (alamat halaman berganti) |
+| Microsoft Learn: tetapkan bentuk masukan dan keluaran; cek bentuk lalu isi | p2 | Cocok |
+| Claude Academy: pekerjaan tanpa model boleh disisipkan; buat lalu revisi terarah | p2 | Cocok |
+| AI Chains: 20 peserta; hasil dan rasa kendali membaik | p2 | Cocok. **Diperjelas:** tahun 2022 dicantumkan |
+| Model Claude terbaru menangani sebagian besar penalaran bertahap | p2 | Cocok (alamat halaman berganti). **Diperjelas:** diberi “Per Desember 2026” |
+| Hitungan contoh dan soal (330, 160, 1,5, 27.000) | p1, p2 | Dihitung ulang, cocok |
+| Rujukan ke pelajaran Level 1 (data; memecah tugas) | p1, p2 | Judul tujuan ada di `kursus.json` |
+
+Kalimat lain di p2 dipendekkan sedikit agar jumlah kata tetap di batas 1.100. Id, status, dan `kursus.json` tidak berubah.
+
+**Periksa lagi:** (a) NIST menyatakan AI RMF 1.0 sedang direvisi, tanpa tanggal terbit pengganti; (b) saran Claude Platform Docs soal rantai prompt cepat basi; (c) halaman Anthropic 2024 memberi catatan bahwa banyak alatnya sudah berubah.
+
+**Tidak diperiksa:** halaman bantuan Google SUMIF dan SUMIFS (latihan tidak menyebut fungsi itu); sumber di luar Claude Academy dan Microsoft Learn hanya dibaca lewat ringkasan alat; contoh dan latihan tidak dijalankan di chatbot sungguhan.

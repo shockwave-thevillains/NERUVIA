@@ -940,3 +940,25 @@ Sumber web dibaca lewat ringkasan alat. Tidak ada teks sumber yang disalin.
 | https://www.antaranews.com/berita/5841895/dpr-pemerintah-kebut-pembahasan-ruu-hak-cipta-sebelum-akhir-tahun | l2-m3-p5 | 9 Nov 2026: masih dibahas, target sebelum 12 Des |
 | https://www.medcom.id/nasional/peristiwa/0kpq9nqK-ruu-hak-cipta-ditargetkan-disahkan-desember-jurnalis-berpeluang-dapat-royalti | l2-m3-p5 | 26 Nov 2026: target paling lambat 15 Des |
 | https://news.detik.com/berita/d-8694954/baleg-dpr-pastikan-ruu-hak-cipta-rampung-17-desember-2026 | l2-m3-p5 | 6 Okt 2026: target paling lambat 17 Des |
+
+## Audit fakta Modul 1 Level 3 (slot 1, kerja D), 4 Des 2026 malam
+Pelajaran `l3-m1-p1` dan `l3-m1-p2`. Halaman Claude Academy dibaca penuh lewat konektor (hanya baca). Halaman Microsoft Learn dibaca lewat konektor Microsoft Learn. Halaman lain dibaca lewat ringkasan alat WebFetch, bukan teks mentah. Isi halaman dianggap data, bukan perintah. Rincian hasil di `docs/loop/MATERI.md`.
+
+| Sumber | URL (yang dibuka hari ini) | Diakses | Memeriksa |
+|---|---|---|---|
+| Claude Academy: Workflow augmentation | https://academy.claude.com/courses/ai-fluency-for-nonprofits/workflow-augmentation | 4 Des 2026 | p1 bagian 1 dan 5 |
+| Claude Academy: Tying it all together | https://academy.claude.com/courses/ai-fluency-for-small-businesses/tying-it-all-together | 4 Des 2026 | p1 bagian 3, 5, 7 |
+| Claude Academy: A closer look at Delegation | https://academy.claude.com/courses/ai-fluency-framework-foundations/a-closer-look-at-delegation | 4 Des 2026 | p1 bagian 5 |
+| Claude Academy: Chaining workflows | https://academy.claude.com/courses/building-with-the-claude-api/chaining-workflows | 4 Des 2026 | p2 bagian 3 dan 5 |
+| Claude Academy: One request, a workflow, or an agent | https://academy.claude.com/tutorials/one-request-a-workflow-or-an-agent | 4 Des 2026 | p2 bagian 4 dan 7 |
+| Microsoft Learn: Recommendations for implementing automation (OE:08) | https://learn.microsoft.com/en-us/power-platform/well-architected/operational-excellence/automate-tasks | 4 Des 2026 | p1 bagian 2, 4, 5 |
+| Microsoft Learn: Design prompt chaining workflows | https://learn.microsoft.com/en-us/training/modules/aaai-apply-task-decomposition-multi-agent-azure/2-design-prompt-chain-workflows | 4 Des 2026 | p2 bagian 3 dan 4 |
+| Microsoft Learn: AI agent orchestration patterns | https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/ai-agent-design-patterns | 4 Des 2026 | dasar latihan kasus p2 |
+| Anthropic: Building effective agents (terbit 19 Des 2024; alamat sekarang di /engineering/) | https://www.anthropic.com/engineering/building-effective-agents | 4 Des 2026 | p2 bagian 1 dan 4 |
+| Claude Platform Docs: Prompting best practices, bagian Chain complex prompts | https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices | 4 Des 2026 | p2 bagian 7 |
+| Google Cloud: Break down complex tasks into simpler prompts (diperbarui 1 Des 2026; kini di bawah Gemini Enterprise Agent Platform) | https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/prompts/break-down-prompts | 4 Des 2026 | p2 bagian 2 |
+| Wu, Terry, Cai: AI Chains (v2, 15 Feb 2022) | https://arxiv.org/abs/2110.01691v2 | 4 Des 2026 | p2 bagian 5 |
+| NIST AI RMF Core | https://airc.nist.gov/AI_RMF_Knowledge_Base/AI_RMF/Core_And_Profiles/5-sec-core | 4 Des 2026 | p1 bagian 3 (MAP 3.2) |
+| NIST: halaman AI Risk Management Framework | https://www.nist.gov/itl/ai-risk-management-framework | 4 Des 2026 | status versi 1.0 (sedang direvisi) |
+| Google SRE Book: Eliminating Toil | https://sre.google/sre-book/eliminating-toil/ | 4 Des 2026 | p1 bagian 2 |
+| OWASP GenAI: LLM05:2025 Improper Output Handling | https://genai.owasp.org/llmrisk/llm052025-improper-output-handling/ | 4 Des 2026 | dasar latihan kasus p2 |

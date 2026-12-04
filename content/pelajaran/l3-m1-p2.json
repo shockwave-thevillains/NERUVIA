@@ -20,7 +20,7 @@
     {
       "judul": "Isi lima keterangan tiap langkah",
       "paragraf": [
-        "Tulis lima hal. Masukan: bahan apa yang diterima. Tindakan: satu kata kerja utama, misalnya menyalin, menandai, atau menyusun. Pelaksana: AI, rumus atau templat, atau kamu. Bentuk hasil: misalnya tabel dengan kolom tertentu. Cek: tanda bahwa hasilnya boleh diteruskan. Microsoft Learn juga menyarankan menetapkan bentuk masukan dan keluaran.",
+        "Tulis lima hal. Masukan: bahan apa yang diterima. Tindakan: satu kata kerja utama, misalnya menyalin, menandai, atau menyusun. Pelaksana: AI, rumus atau templat, atau kamu. Bentuk hasil: misalnya tabel dengan kolom tertentu. Cek: tanda bahwa hasilnya boleh diteruskan. Microsoft Learn menyarankan menetapkan bentuk masukan dan keluaran.",
         "Tidak semua langkah butuh AI. Menjumlahkan angka lebih cocok diserahkan ke rumus spreadsheet. Claude Academy mencatat bahwa pekerjaan tanpa model AI boleh disisipkan di antara langkah."
       ]
     },
@@ -35,7 +35,7 @@
       "judul": "Jalankan manual dan catat",
       "paragraf": [
         "Simpan instruksi tiap langkah dengan nomor urut. Jalankan di chatbot, baca hasilnya, lalu tempel hanya bagian yang dibutuhkan langkah berikutnya. Catat langkah yang sering gagal dan menit yang terpakai, termasuk untuk mengecek. Pakai angka itu untuk menghitung ulang hemat bersih.",
-        "Claude Academy menyarankan mencoba dua langkah, yaitu buat lalu revisi terarah, ketika prompt panjang sering melanggar syarat. Dalam penelitian AI Chains dengan 20 peserta, merangkai langkah memperbaiki hasil dan rasa memegang kendali. Itu memakai alat penelitian, jadi uji sendiri. Simpan catatanmu untuk pelajaran tentang merancang dan menguji otomasi."
+        "Claude Academy menyarankan mencoba dua langkah, yaitu buat lalu revisi terarah, ketika prompt panjang sering melanggar syarat. Dalam penelitian AI Chains (2022) dengan 20 peserta, merangkai langkah memperbaiki hasil dan rasa memegang kendali. Itu memakai alat penelitian, jadi uji sendiri. Simpan catatanmu untuk pelajaran merancang dan menguji otomasi."
       ]
     },
     {
@@ -47,8 +47,8 @@
     {
       "judul": "Kapan tidak perlu rantai",
       "paragraf": [
-        "Bila satu prompt berkali-kali lolos cek, pertahankan yang sederhana. Dokumen Anthropic menyebut model Claude terbaru menangani sebagian besar penalaran bertahap sendiri. Pemecahan tetap berguna saat hasil antara perlu diperiksa atau urutan perlu dipaksakan.",
-        "Rantai langkah juga kurang pas bila langkah berikutnya baru diketahui setelah melihat temuan di tengah jalan. Pelajaran berikutnya membahas pilihan antara alur tetap dan agen. Tunda pula bila tidak ada orang yang bisa mengecek hasilnya."
+        "Bila satu prompt berkali-kali lolos cek, pertahankan yang sederhana. Per Desember 2026, dokumen Anthropic menyebut model Claude terbaru menangani sebagian besar penalaran bertahap sendiri. Pemecahan tetap berguna saat hasil antara perlu diperiksa atau urutan perlu dipaksakan.",
+        "Rantai langkah juga kurang pas bila langkah berikutnya baru diketahui setelah melihat temuan di tengah jalan. Pelajaran berikutnya membahas pilihan antara alur tetap dan agen. Tunda pula bila tidak ada yang bisa mengecek hasilnya."
       ]
     }
   ],

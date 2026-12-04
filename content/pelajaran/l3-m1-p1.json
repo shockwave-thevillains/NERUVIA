@@ -6,7 +6,7 @@
     {
       "judul": "Mulai dari catatan tugas, bukan dari alat",
       "paragraf": [
-        "Otomasi berarti sebagian langkah sebuah tugas berjalan dengan lebih sedikit campur tanganmu. Rangkaian langkahnya disebut alur kerja. Pelajaran Claude Academy tentang alur kerja memulai dari beban kerja yang sebenarnya, bukan dari alatnya.",
+        "Otomasi berarti sebagian langkah sebuah tugas berjalan dengan lebih sedikit campur tanganmu. Rangkaian langkahnya disebut alur kerja. Claude Academy menyarankan mulai dari beban kerja sebenarnya, bukan dari alatnya.",
         "Selama seminggu, catat tugas yang terasa berulang. Tulis lima hal: nama tugas, pemicunya (apa yang membuatmu mulai), berapa kali dalam sebulan, berapa menit sekali kerja, dan apa akibatnya bila salah. Angka perkiraan boleh, asalkan ditandai."
       ]
     },
@@ -22,7 +22,7 @@
       "judul": "Timbang akibat bila hasilnya salah",
       "paragraf": [
         "Nilai akibat sebelum melihat waktunya. Tanyakan tiga hal: siapa yang terkena, apakah kesalahan bisa dibatalkan, dan apakah ia ketahuan sebelum sampai ke orang lain. Lalu beri nilai ringan, sedang, atau berat.",
-        "Kerangka risiko AI dari NIST, lembaga standar Amerika Serikat, menganjurkan agar kerugian akibat kesalahan AI dicatat, termasuk yang bukan uang. Contohnya pelanggan kecewa atau data orang tersebar."
+        "Kerangka risiko AI versi 1.0 dari NIST, lembaga standar Amerika Serikat, menganjurkan agar kerugian akibat kesalahan AI dicatat, termasuk yang bukan uang. Contoh dari kami: pelanggan kecewa atau data orang tersebar."
       ]
     },
     {
