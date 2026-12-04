@@ -189,3 +189,31 @@ Kalimat lain di p2 dipendekkan sedikit agar jumlah kata tetap di batas 1.100. Id
 **Periksa lagi:** (a) NIST menyatakan AI RMF 1.0 sedang direvisi, tanpa tanggal terbit pengganti; (b) saran Claude Platform Docs soal rantai prompt cepat basi; (c) halaman Anthropic 2024 memberi catatan bahwa banyak alatnya sudah berubah.
 
 **Tidak diperiksa:** halaman bantuan Google SUMIF dan SUMIFS (latihan tidak menyebut fungsi itu); sumber di luar Claude Academy dan Microsoft Learn hanya dibaca lewat ringkasan alat; contoh dan latihan tidak dijalankan di chatbot sungguhan.
+
+## Audit fakta Level 3 Modul 2 (slot 2, kerja D, 4 Des 2026 malam, cabang `materi-l3`)
+Cakupan: `l3-m2-p1` dan `l3-m2-p2` (bagian, contoh, latihan, latihan interaktif p1, cek, ringkasan). p3 sampai p5 belum ditulis. Sumber di RUJUKAN. Empat kalimat diperbaiki.
+
+| Klaim | Pelajaran | Hasil 4 Des 2026 |
+|---|---|---|
+| Instruksi proyek berlaku di tiap percakapan; kapan proyek layak dipakai | p1, p2 | Cocok |
+| Proyek menyimpan pengetahuan, skill menyimpan cara mengerjakan | p1 | Cocok |
+| Microsoft: pisahkan instruksi dan sumber pengetahuan | p1 | Cocok |
+| “Microsoft: instruksi tidak menjamin perilaku” | p1 | **Diubah.** Halaman praktik terbaik tidak menyatakan itu secara umum. Yang tertulis: menambah sumber tidak otomatis menghentikan pengetahuan bawaan, dan pengaturan khusus untuk membatasinya bukan jaminan |
+| Isi berkas unggahan bisa sampai ke pengguna asisten (Agent Builder, ada pengecualian label sensitivitas) | p1 interaktif | Cocok |
+| Pengalihan GPT kustom (11 Des 2026, rincian tanggal untuk Enterprise, bisa berubah) dan Gems (17 Nov dan 17 Des 2026, akun pribadi 18 tahun ke atas); tindakan khusus dan sebagian jenis berkas tidak pindah | p1 | Cocok |
+| OWASP: rahasia tidak ditaruh di instruksi tersembunyi; instruksi bukan pengaman | p1 | Cocok |
+| Peran satu kalimat memengaruhi fokus dan nada; sebut alasan; uji rekan | p2 | Cocok. **Diperjelas:** uji rekan di sumber menyebut Claude, bukan model apa pun |
+| “Anthropic dan Microsoft: utamakan yang harus dilakukan” | p2 | **Dipersempit.** Saran Anthropic ada di bagian bentuk jawaban; Microsoft menyatakannya umum |
+| “Bahasa terlalu keras membuat aturan diterapkan berlebihan pada model Claude yang lebih baru” | p2 | **Dipersempit.** Sumber menyebut Claude Opus 4.5 dan 4.6, dan pemicuan alat atau skill yang berlebihan |
+| Izinkan mengaku tidak tahu; teknik mengurangi, tidak menghilangkan | p2 | Cocok |
+| OpenAI (5 Sep 2025): pelatihan dan penilaian menghargai tebakan | p2 | Cocok |
+| Contoh uji Academy: isian kosong diizinkan tanpa syarat | p2 | Cocok |
+| Arahan pendek dan bisa dicek lebih terkendali; nyatakan tujuan | p2 | Cocok |
+| Google Cloud (diperbarui 1 Des 2026): instruksi tidak sepenuhnya mencegah pembobolan dan kebocoran | p2 | Cocok |
+| Microsoft dan Google menempatkan nada dan aturan di instruksi | p2 | Cocok |
+
+Id, status, struktur, dan `kursus.json` tidak berubah. Kedua pelajaran 1.098 kata.
+
+**Periksa lagi:** (a) pengalihan GPT kustom dan Gems sesudah 11 dan 17 Des 2026 (kalimat “Per 4 Desember 2026” di p1 bagian 3); (b) saran Anthropic tentang Opus 4.5 dan 4.6 cepat basi; pertimbangkan membuang kalimat itu saat sunting karena terlalu khusus untuk pemula.
+
+**Tidak diperiksa:** halaman Gemini “Get started with Gems” dan Microsoft “Declarative agents overview” (tidak ada klaim yang hanya bergantung pada keduanya); halaman web selain Claude Academy dan Microsoft Learn dibaca lewat ringkasan alat; contoh dan latihan tidak dijalankan di chatbot sungguhan.

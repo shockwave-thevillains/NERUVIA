@@ -21,16 +21,16 @@
     {
       "judul": "Tulis tindakan dan alasannya",
       "paragraf": [
-        "Dokumentasi Anthropic dan Microsoft menyarankan mengutamakan apa yang harus dilakukan, bukan hanya yang dihindari. “Jangan bertele-tele” masih bisa ditafsirkan macam-macam. “Jawab paling banyak empat kalimat” bisa dihitung.",
+        "Dokumentasi Microsoft menyarankan mengutamakan apa yang harus dilakukan, bukan yang dihindari. Anthropic menyarankan serupa untuk bentuk jawaban. “Jangan bertele-tele” masih bisa ditafsirkan macam-macam. “Jawab paling banyak empat kalimat” bisa dihitung.",
         "Anthropic juga menyarankan menyebut alasan. “Tulis tanggal lengkap, karena pesan ini sering diteruskan berhari-hari kemudian” memberi model pegangan untuk kasus serupa.",
-        "Larangan tetap perlu untuk hal yang tidak boleh terjadi. Pasangkan dengan tindakan pengganti. Huruf kapital dan kata “wajib” berulang bukan jalan pintas. Anthropic memperingatkan, pada model Claude yang lebih baru, bahasa terlalu keras bisa membuat aturan diterapkan berlebihan."
+        "Larangan tetap perlu untuk hal yang tidak boleh terjadi. Pasangkan dengan tindakan pengganti. Huruf kapital dan kata “wajib” berulang bukan jalan pintas. Anthropic mencatat, pada Claude Opus 4.5 dan 4.6, desakan keras bisa membuat alat atau skill dipakai berlebihan."
       ]
     },
     {
       "judul": "Cara menjawab “saya tidak tahu”",
       "paragraf": [
-        "Model bisa menebak saat bahannya kosong. Tulisan OpenAI tahun 2025 berpendapat bahwa cara model dilatih dan dinilai ikut menghargai tebakan. Dokumentasi Anthropic menyarankan memberi izin terang-terangan untuk mengaku tidak tahu.",
-        "Izin saja belum cukup. Sebutkan kapan berlaku dan apa yang harus ditulis. Dalam satu contoh uji di Academy, sebuah model tetap mengisi karena prompt membolehkan isian kosong tanpa menjelaskan kapan.",
+        "Model bisa menebak saat bahannya kosong. Tulisan OpenAI tahun 2025 berpendapat bahwa cara model dilatih dan dinilai ikut menghargai tebakan. Dokumentasi Anthropic menyarankan izin terang-terangan untuk mengaku tidak tahu.",
+        "Izin saja belum cukup. Sebutkan kapan berlaku dan apa yang harus ditulis. Dalam satu uji di Academy, model tetap mengisi karena prompt membolehkan isian kosong tanpa menjelaskan kapan.",
         "Contoh kalimatnya: “Bila jawabannya tidak ada di bahan acuan, tulis: Ini perlu dicek admin. Jangan memperkirakan.” Anthropic mengingatkan cara ini mengurangi karangan, tetapi tidak menghilangkannya."
       ]
     },
@@ -38,7 +38,7 @@
       "judul": "Singkat, tersusun, bisa dicek",
       "paragraf": [
         "Academy menjelaskan bahwa arahan yang pendek, konkret, dan bisa dicek lebih mudah dikendalikan daripada arahan abstrak. Beri judul pendek tiap unsur, pakai butir, dan jelaskan singkatan buatan sendiri.",
-        "Sebelum menguji, minta seorang rekan membacanya tanpa penjelasanmu. Anthropic menyebut: bila rekanmu bingung, model kemungkinan juga bingung. Bila asisten patuh harfiah tetapi meleset, jelaskan tujuannya, jangan sekadar mengulang aturan lebih keras."
+        "Sebelum menguji, minta rekan membacanya tanpa penjelasanmu. Anthropic menyebut: bila rekanmu bingung, Claude pun akan bingung. Bila asisten patuh harfiah tetapi meleset, jelaskan tujuannya, jangan sekadar mengulang aturan lebih keras."
       ]
     },
     {

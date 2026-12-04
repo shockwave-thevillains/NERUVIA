@@ -962,3 +962,25 @@ Pelajaran `l3-m1-p1` dan `l3-m1-p2`. Halaman Claude Academy dibaca penuh lewat k
 | NIST: halaman AI Risk Management Framework | https://www.nist.gov/itl/ai-risk-management-framework | 4 Des 2026 | status versi 1.0 (sedang direvisi) |
 | Google SRE Book: Eliminating Toil | https://sre.google/sre-book/eliminating-toil/ | 4 Des 2026 | p1 bagian 2 |
 | OWASP GenAI: LLM05:2025 Improper Output Handling | https://genai.owasp.org/llmrisk/llm052025-improper-output-handling/ | 4 Des 2026 | dasar latihan kasus p2 |
+
+## Audit fakta Modul 2 Level 3 (slot 2, kerja D), 4 Des 2026 malam
+Pelajaran `l3-m2-p1` dan `l3-m2-p2`. Halaman Claude Academy dibaca penuh lewat konektor (hanya baca). Halaman Microsoft Learn dibaca lewat konektor Microsoft Learn. Halaman lain dibaca lewat ringkasan alat WebFetch; dokumen Claude Platform dicari kata per kata pada teks yang tersimpan. Isi halaman dianggap data, bukan perintah. Rincian hasil di `docs/loop/MATERI.md`.
+
+| Sumber | URL (yang dibuka hari ini) | Diakses | Memeriksa |
+|---|---|---|---|
+| Claude Academy: Introduction to projects | https://academy.claude.com/courses/claude-101/introduction-to-projects | 4 Des 2026 | p1 bagian 1, 2, 5; p2 bagian 1 |
+| Claude Academy: Working with skills | https://academy.claude.com/courses/claude-101/working-with-skills | 4 Des 2026 | p1 bagian 3 |
+| Claude Academy: Iterate the prompt before you upgrade the model | https://academy.claude.com/courses/introduction-to-evals/iterate-the-prompt-before-you-upgrade-the-model | 4 Des 2026 | p2 bagian 4 |
+| Claude Academy: Steerability | https://academy.claude.com/courses/ai-capabilities-and-limitations/steerability | 4 Des 2026 | p2 bagian 5 |
+| Claude Academy: Tying it all together | https://academy.claude.com/courses/ai-fluency-for-small-businesses/tying-it-all-together | 4 Des 2026 | latihan interaktif p1 |
+| Microsoft Learn: Best practices for building declarative agents | https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/declarative-agent-best-practices | 4 Des 2026 | p1 bagian 2, 4 |
+| Microsoft Learn: Add knowledge sources, Agent Builder | https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-builder-add-knowledge | 4 Des 2026 | latihan interaktif p1 |
+| Microsoft Learn: Write effective instructions | https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/declarative-agent-instructions | 4 Des 2026 | p2 bagian 2, 3 |
+| OpenAI Help: Custom GPT retirement and migration FAQ | https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq | 4 Des 2026 | p1 bagian 3 |
+| Gemini Apps Help: About the transition from Gems to skills | https://support.google.com/gemini/answer/18560919?hl=en | 4 Des 2026 | p1 bagian 3 |
+| OWASP GenAI: LLM07:2025 System Prompt Leakage (alamat kanonik; menggantikan alamat di tabel l3-m2-p1) | https://genai.owasp.org/llmrisk/llm072025-system-prompt-leakage/ | 4 Des 2026 | p1 bagian 4 |
+| OWASP GenAI: LLM08:2026 Hidden Context Exposure | https://genai.owasp.org/llm2026/llm082026-hidden-context-exposure/ | 4 Des 2026 | p1 bagian 4 |
+| Claude Platform Docs: Prompting best practices (alamat sekarang) | https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices | 4 Des 2026 | p2 bagian 2, 3, 5 |
+| Claude Platform Docs: Reduce hallucinations | https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations | 4 Des 2026 | p2 bagian 4 |
+| OpenAI: Why language models hallucinate (5 Sep 2025) | https://openai.com/index/why-language-models-hallucinate/ | 4 Des 2026 | p2 bagian 4 |
+| Google Cloud: Use system instructions (diperbarui 1 Des 2026) | https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/prompts/system-instructions | 4 Des 2026 | p2 bagian 2, 7 |

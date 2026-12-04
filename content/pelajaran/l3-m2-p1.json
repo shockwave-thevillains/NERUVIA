@@ -29,7 +29,7 @@
     {
       "judul": "Arahan bukan jaminan",
       "paragraf": [
-        "Dokumentasi Microsoft tadi mengingatkan bahwa instruksi tidak menjamin perilaku. Menambahkan sumber juga tidak otomatis menghentikan model memakai pengetahuan umumnya. Jadi asisten bisa menjawab di luar bahan, atau mengarang, dengan nada meyakinkan.",
+        "Dokumentasi Microsoft tadi mengingatkan bahwa menambahkan sumber tidak otomatis menghentikan model memakai pengetahuan umumnya. Pengaturan khusus untuk membatasinya pun bukan jaminan. Jadi asisten bisa menjawab di luar bahan, atau mengarang, dengan nada meyakinkan.",
         "Instruksi juga bukan brankas. OWASP, komunitas keamanan aplikasi, menyarankan agar kata sandi dan kunci akses tidak ditaruh di instruksi tersembunyi. Anggap isinya bisa terbaca atau tertebak orang lain, dan jangan jadikan instruksi satu-satunya pengaman."
       ]
     },
