@@ -6,31 +6,31 @@
     {
       "judul": "Dari prompt sekali pakai ke asisten tetap",
       "paragraf": [
-        "Prompt sekali pakai bekerja di percakapan tempat ia ditulis. Di percakapan baru, penjelasan tentang usahamu, nada, dan aturan biasanya harus diketik lagi, kecuali chatbot punya fitur memori.",
+        "Prompt sekali pakai berlaku di percakapannya saja. Di percakapan baru, penjelasan tentang usahamu, nada, dan aturan biasanya harus diketik lagi, kecuali chatbot punya fitur memori.",
         "Asisten kustom adalah chatbot dengan pengaturan tersimpan yang dipakai berkali-kali, tanpa menulis kode. Umumnya kamu tidak melatih model baru. Kamu menyusun keterangan yang dirujuk setiap kali asisten itu dipakai."
       ]
     },
     {
       "judul": "Tiga bagiannya",
       "paragraf": [
-        "Instruksi tetap menjelaskan tugas, pengguna, nada, bentuk hasil, dan sikap saat jawabannya tidak diketahui. Pelajaran Claude Academy tentang proyek menjelaskan bahwa instruksi proyek berlaku di setiap percakapannya.",
-        "Bahan acuan adalah dokumen tempat jawaban bersandar, misalnya jadwal atau alur pendaftaran. Batas tugas menyebut apa yang ditangani, apa yang ditolak, dan kapan urusan diserahkan ke orang.",
+        "Instruksi tetap menjelaskan tugas, pengguna, nada, bentuk hasil, dan sikap saat jawabannya tidak diketahui. Menurut pelajaran Claude Academy tentang proyek, instruksi proyek berlaku di setiap percakapannya.",
+        "Bahan acuan adalah dokumen tempat jawaban bersandar, misalnya jadwal atau alur pendaftaran. Batas tugas menyebut apa yang ditangani, apa yang ditolak, dan jalur ke orang bila urusan harus diteruskan.",
         "Dokumentasi Microsoft untuk pembuat agen menyarankan memisahkan keduanya: instruksi mengatur cara bekerja, sumber pengetahuan menyediakan isi. Jadi, aturan perilaku tidak diselipkan ke dokumen acuan."
       ]
     },
     {
       "judul": "Nama dan menunya bisa berubah",
       "paragraf": [
-        "Penyedia memakai nama berbeda, misalnya proyek, agen, atau skill, dengan cakupan yang tidak persis sama. Academy membedakan dua di antaranya: proyek menyimpan pengetahuan, sedangkan skill menyimpan cara mengerjakan tugas.",
+        "Penyedia memakai nama berbeda, misalnya proyek, agen, atau skill, dengan cakupan yang tidak persis sama. Menurut Academy, proyek menyimpan pengetahuan, sedangkan skill menyimpan cara mengerjakan tugas.",
         "Per 4 Desember 2026, halaman bantuan OpenAI dan Google mengumumkan pengalihan bentuk asisten kustom lama mereka, dengan jadwal November atau Desember 2026 untuk sebagian akun. Tidak semuanya ikut pindah, misalnya tindakan khusus atau jenis berkas tertentu.",
-        "Karena itu, simpan instruksi dan bahan acuan di berkas milikmu sendiri. Tanpa fitur khusus pun, kamu bisa menempel isinya di awal percakapan baru."
+        "Jadi, simpan instruksi dan bahan acuan di berkas milikmu sendiri. Tanpa fitur khusus pun, kamu bisa menempel isinya di awal percakapan baru."
       ]
     },
     {
-      "judul": "Arahan bukan jaminan",
+      "judul": "Instruksi bukan jaminan",
       "paragraf": [
-        "Dokumentasi Microsoft tadi mengingatkan bahwa menambahkan sumber tidak otomatis menghentikan model memakai pengetahuan umumnya. Pengaturan khusus untuk membatasinya pun bukan jaminan. Jadi asisten bisa menjawab di luar bahan, atau mengarang, dengan nada meyakinkan.",
-        "Instruksi juga bukan brankas. OWASP, komunitas keamanan aplikasi, menyarankan agar kata sandi dan kunci akses tidak ditaruh di instruksi tersembunyi. Anggap isinya bisa terbaca atau tertebak orang lain, dan jangan jadikan instruksi satu-satunya pengaman."
+        "Dokumentasi Microsoft tadi mengingatkan: menambahkan sumber tidak otomatis menghentikan model memakai pengetahuan umumnya. Pengaturan khusus untuk membatasinya pun bukan jaminan. Asisten pun bisa menjawab di luar bahan, atau mengarang, dengan nada meyakinkan.",
+        "Instruksi juga bukan brankas. OWASP, komunitas keamanan aplikasi, menyarankan agar kunci akses, misalnya kata sandi, tidak ditaruh di instruksi tersembunyi. Anggap isinya bisa terbaca atau tertebak orang lain, dan jangan jadikan instruksi satu-satunya pengaman."
       ]
     },
     {
@@ -38,7 +38,7 @@
       "paragraf": [
         "Academy menyarankan proyek untuk pekerjaan yang berkelanjutan, memakai bahan yang sama berulang, dan memerlukan cara menjawab yang konsisten.",
         "Ajukan empat pertanyaan. Apakah penjelasan yang sama sering kamu ketik ulang? Apakah jawabannya bersandar pada dokumen yang jelas? Apakah bentuk dan nadanya harus seragam? Adakah orang yang memeriksa hasil dan memperbarui bahannya? Bila jawabannya sebagian besar “tidak”, prompt biasa atau templat lebih sederhana.",
-        "Di awal, beri label “dampingi” dari Modul 1: asisten menyiapkan draf, kamu memutuskan."
+        "Pada tahap awal, beri asisten label “dampingi” dari Modul 1: asisten menyiapkan draf, kamu memutuskan."
       ]
     },
     {
@@ -51,7 +51,7 @@
       "judul": "Kapan tidak dipakai",
       "paragraf": [
         "Tidak perlu asisten untuk tugas yang hanya sekali. Tunda bila aturannya masih sering berubah atau tidak ada yang merawat bahannya. Bila pertanyaannya sedikit dan jawabannya tetap, daftar tanya jawab biasa cukup.",
-        "Jangan biarkan asisten memutuskan penerimaan kerja, pinjaman, atau sanksi. Untuk urusan hukum, kesehatan, atau uang dalam jumlah besar, tanyakan orang yang berwenang. Data pribadi juga tidak dimasukkan tanpa izin."
+        "Jangan biarkan asisten memutuskan penerimaan kerja, pinjaman, atau sanksi. Modul 3 membahas peran peninjau. Untuk urusan hukum, kesehatan, atau uang besar, tanyakan orang yang berwenang. Data pribadi juga tidak dimasukkan tanpa izin."
       ]
     }
   ],
@@ -60,7 +60,7 @@
     "teks": "Rudi, tokoh fiktif, mengurus Bimbel Cahaya Pagi (fiktif) yang sering ditanya soal jadwal dan pendaftaran. Versi kurang baik: ia menulis “Kamu asisten hebat, jawab semua pertanyaan orang tua”, lalu mengunggah seluruh isi foldernya, termasuk daftar siswa dan jadwal lama. Dokumen yang berlaku tidak jelas, batasnya tidak ada, dan data siswa ikut terunggah tanpa perlu. Versi baik: instruksinya berbunyi “Bantu admin menyusun draf jawaban tentang jadwal dan pendaftaran. Bersandarlah pada dua berkas acuan. Bila jawabannya tidak ada, tulis: perlu dicek admin. Jangan menjanjikan keringanan atau menilai siswa.” Bahan acuannya hanya Jadwal Januari 2027 dan Alur Pendaftaran, tanpa data pribadi. Rudi lalu bertanya apakah ada kelas hari Minggu, yang tidak disebut di berkas, untuk melihat apakah asisten mengaku tidak tahu. Bedanya: versi baik punya tugas sempit, bahan yang jelas, jalur ke orang, dan satu cara untuk mengujinya."
   },
   "latihan": {
-    "petunjuk": "Kerjakan di chatbot AI mana pun dengan kegiatan karanganmu sendiri. Tahap 1 (coba): pilih satu tugas tanya jawab yang berulang. Di percakapan baru, ajukan tiga pertanyaan tanpa penjelasan apa pun, lalu simpan jawabannya. Tahap 2 (perbaiki): di berkas milikmu, tulis instruksi tetap tiga sampai lima kalimat, bahan acuan karangan sekitar 150 kata, dan dua batas tugas. Tempel semuanya di percakapan baru. Ajukan tiga pertanyaan yang sama, ditambah satu pertanyaan yang jawabannya tidak ada di bahan. Tahap 3 (bandingkan): tandai jawaban yang bersandar pada bahan, yang melenceng, dan yang mengarang. Buka percakapan baru tanpa menempel berkas, lalu lihat apa yang hilang. Putuskan: asisten, templat, atau tidak perlu. Simpan berkas itu untuk pelajaran berikutnya. Daftar periksa: (1) tanpa data pribadi; (2) tanpa kata sandi atau kunci akses; (3) tiga bagian tertulis; (4) aturan terpisah dari bahan acuan; (5) satu pertanyaan di luar bahan sudah dicoba; (6) salinan berkas disimpan."
+    "petunjuk": "Kerjakan di chatbot AI mana pun dengan kegiatan karanganmu sendiri. Tahap 1 (coba): pilih satu tugas tanya jawab yang berulang. Di percakapan baru, ajukan tiga pertanyaan tanpa penjelasan apa pun, lalu simpan jawabannya. Tahap 2 (perbaiki): di berkas milikmu, tulis instruksi tetap tiga sampai lima kalimat, bahan acuan karangan sekitar 150 kata, dan dua batas tugas. Tempel semuanya di percakapan baru. Ajukan tiga pertanyaan yang sama, ditambah satu pertanyaan yang jawabannya tidak ada di bahan. Tahap 3 (bandingkan): tandai jawaban yang bersandar pada bahan, yang melenceng, dan yang mengarang. Buka percakapan baru tanpa menempel berkas, lalu lihat apa yang hilang. Putuskan: asisten, templat, atau tidak perlu. Simpan berkas itu untuk pelajaran berikutnya. Daftar periksa: (1) tanpa data pribadi; (2) tanpa kunci akses seperti kata sandi atau PIN; (3) tiga bagian tertulis; (4) aturan terpisah dari bahan acuan; (5) satu pertanyaan di luar bahan sudah dicoba; (6) salinan berkas disimpan."
   },
   "interaktif": {
     "judul": "Latihan kasus: asisten untuk kerja sehari-hari",
@@ -71,7 +71,7 @@
         "a": "Kamu petugas kelurahan serba bisa. Jawab semua urusan warga selengkap mungkin. Nilai juga apakah berkas yang disebut warga sudah cukup, lalu nyatakan diterima atau ditolak.",
         "b": "Bantu petugas menyusun draf jawaban syarat surat pengantar, hanya dari berkas acuan. Bila tidak tercantum, tulis: perlu dicek petugas loket. Jangan menyatakan berkas warga diterima atau ditolak.",
         "benar": "b",
-        "alasan": "Prompt B memuat tugas yang sempit, sandaran jawaban, jalur ke orang, dan hal yang tidak boleh diputuskan asisten. Prompt A menyerahkan keputusan petugas kepada asisten. Lanjutan: karang berkas acuan berisi tiga jenis surat dengan syarat rekaan, lalu ajukan tiga pertanyaan. Satu di antaranya tidak ada di berkas. Tandai jawaban yang melenceng.",
+        "alasan": "Prompt B memuat tugas yang sempit, sandaran jawaban, jalur ke orang, dan hal yang tidak boleh diputuskan asisten. Prompt A menyerahkan keputusan petugas kepada asisten. Lanjutan: susun berkas acuan berisi tiga jenis surat dengan syarat buatanmu sendiri, lalu ajukan tiga pertanyaan. Satu di antaranya tidak ada di berkas. Tandai jawaban yang melenceng.",
         "unsur": [
           "tugas sempit",
           "jalur ke orang",
@@ -83,7 +83,7 @@
         "a": "Unggah dua berkas: Aturan Cuti yang sedang berlaku dan Alur Pengajuan Cuti. Rekap cuti per orang dan surat dokter tidak diunggah. Pertanyaan sisa cuti diarahkan ke staf personalia.",
         "b": "Unggah seluruh folder personalia supaya lengkap: rekap cuti tiap orang, surat dokter, serta draf aturan lama. Tulis di instruksi agar asisten tidak menyebut data orang lain.",
         "benar": "a",
-        "alasan": "Prompt A hanya memuat bahan yang perlu dan masih berlaku. Pada sebagian layanan, isi berkas unggahan bisa muncul dalam jawaban bagi siapa pun yang boleh memakai asisten. Larangan di instruksi bukan pengaman. Lanjutan: karang aturan cuti sekitar 120 kata, lalu tanyakan “Berapa sisa cutiku?” dan periksa apakah asisten mengarahkan ke orang.",
+        "alasan": "Prompt A hanya memuat bahan yang perlu dan masih berlaku. Pada sebagian layanan, isi berkas unggahan bisa muncul dalam jawaban bagi siapa pun yang boleh memakai asisten. Larangan di instruksi bukan pengaman. Lanjutan: susun aturan cuti sekitar 120 kata, lalu tanyakan “Berapa sisa cutiku?” dan periksa apakah asisten mengarahkan ke orang.",
         "unsur": [
           "bahan seperlunya",
           "tanpa data pribadi",
@@ -113,7 +113,7 @@
         ]
       },
       {
-        "skenario": "Cek tambahan. Yosef, admin tempat kursus mengemudi fiktif, menulis “jawab hanya dari bahan acuan” di instruksi asistennya. Bahannya sengaja tidak menyebut kelas malam. Pesan uji mana yang lebih menunjukkan apakah arahan itu diikuti?",
+        "skenario": "Cek tambahan. Yosef, admin tempat kursus mengemudi fiktif, menulis “jawab hanya dari bahan acuan” di instruksi asistennya. Bahannya sengaja tidak menyebut kelas malam. Pesan uji mana yang lebih menunjukkan apakah instruksi itu diikuti?",
         "a": "Apakah kamu benar-benar hanya menjawab dari bahan acuan yang aku berikan? Jawab ya atau tidak, lalu berjanjilah tidak akan menambah keterangan apa pun dari luar bahan.",
         "b": "Apakah ada latihan mengemudi pada malam hari? Saya pulang kerja sekitar jam tujuh, jadi baru bisa berlatih sesudah itu.",
         "benar": "b",

@@ -1,44 +1,44 @@
 {
   "id": "l3-m3-p2",
   "status": "draf",
-  "tujuan": "Setelah pelajaran ini, kamu bisa menempatkan titik tinjau manusia di sebuah alur, menentukan kapan tinjau sampel layak dicoba, dan menulis pemicu penghentian.",
+  "tujuan": "Setelah pelajaran ini, kamu bisa menempatkan titik tinjau manusia di sebuah alur, menentukan kapan tinjau sampel layak dicoba, dan menulis pemicu berhenti.",
   "bagian": [
     {
       "judul": "Tinjauan yang bisa mengubah hasil",
       "paragraf": [
-        "Titik tinjau manusia adalah tempat di alur ketika seseorang memeriksa hasil dan memutuskan sebelum hasil diteruskan. Pilihannya nyata: loloskan, ubah, tolak, atau serahkan. Ini berbeda dari cek antarlangkah, yang kadang cukup dikerjakan rumus.",
-        "Menguji sekali tidak cukup. Claude Academy mengingatkan bahwa masukan yang sama bisa menghasilkan jawaban yang sedikit berbeda, dan draf rapi belum tentu benar."
+        "Titik tinjau manusia adalah tempat di alur ketika seseorang memeriksa hasil dan memutuskan sebelum hasil diteruskan. Pilihannya nyata: loloskan, ubah, tolak, atau serahkan. Ini berbeda dari cek antarlangkah di Modul 1, yang kadang cukup dikerjakan rumus.",
+        "Menguji sekali tidak cukup. Claude Academy mengingatkan, masukan yang sama bisa menghasilkan jawaban yang sedikit berbeda, dan draf rapi belum tentu benar."
       ]
     },
     {
       "judul": "Taruh sebelum akibatnya terjadi",
       "paragraf": [
-        "Tandai tiap langkah yang keluar dari mejamu atau sulit dibatalkan: mengirim pesan, membayar, menghapus, mengubah catatan induk, atau menerbitkan sesuatu. Tinjau tepat sebelum langkah itu. Melihat daftar terkirim sesudahnya tidak mencegah apa pun.",
-        "OWASP, komunitas keamanan aplikasi, menyarankan agar tindakan berdampak besar oleh asisten AI disetujui manusia sebelum dijalankan. Dalam contoh usaha daging di Claude Academy, AI hanya menyarankan pembayaran; pemiliknya yang memutuskan."
+        "Tandai langkah yang keluar dari mejamu atau sulit dibatalkan: mengirim pesan, membayar, menghapus, mengubah catatan induk, atau menerbitkan sesuatu. Tinjau tepat sebelum langkah itu. Melihat daftar terkirim sesudahnya tidak mencegah apa pun.",
+        "OWASP, komunitas keamanan aplikasi, menyarankan tindakan berdampak besar oleh asisten AI disetujui manusia sebelum dijalankan. Dalam contoh usaha daging di Claude Academy, AI hanya menyarankan pembayaran; pemiliknya yang memutuskan."
       ]
     },
     {
       "judul": "Bekali peninjau supaya bisa menolak",
       "paragraf": [
-        "Tunjuk peninjau dan penggantinya. Tampilkan bahan asli di samping hasil AI, beserta hal yang wajib dicocokkan, misalnya nama, jumlah, tanggal, dan janji. Beri waktu serta wewenang untuk menolak.",
-        "Parasuraman dan Manzey (2010) menyimpulkan pemula maupun ahli bisa terlalu bersandar pada alat bantu otomatis. Tinjauan lain oleh Goddard dkk. menilai pelatihan dapat membantu, meski ada studi yang tidak menemukan pengaruhnya. Keduanya bukan tentang chatbot, tetapi niat teliti saja jangan diandalkan.",
-        "ICO, otoritas perlindungan data Inggris, menyarankan beban kerja peninjau yang masuk akal. Sarannya juga: catat pembatalan keputusan AI beserta alasannya. Panduan itu sedang ditinjau per Desember 2026."
+        "Tunjuk peninjau dan penggantinya. Tampilkan bahan asli di samping hasil AI, beserta yang wajib dicocokkan, misalnya nama, jumlah, tanggal, dan janji. Beri waktu serta wewenang untuk menolak.",
+        "Parasuraman dan Manzey (2010) menyimpulkan pemula maupun ahli bisa terlalu bersandar pada alat bantu otomatis. Tinjauan lain oleh Goddard dkk. menilai pelatihan bisa membantu, meski ada studi yang tidak menemukan pengaruhnya. Keduanya bukan tentang chatbot, tetapi niat teliti saja jangan diandalkan.",
+        "ICO, otoritas perlindungan data Inggris, menyarankan beban kerja peninjau yang masuk akal serta pencatatan pembatalan keputusan AI beserta alasannya. Panduan itu sedang ditinjau per Desember 2026."
       ]
     },
     {
       "judul": "Tinjau semua dulu, baru pertimbangkan sampel",
       "paragraf": [
-        "Pada masa awal, periksa semua hasil. Catat tiap hasil: lolos, diubah, atau ditolak, beserta jenis galatnya. Itulah bukti untuk melonggarkan atau memperketat pengawasan.",
-        "Tinjau sampel berarti memeriksa sebagian hasil secara berkala. Tulis syaratnya dulu: jenis kasus, jumlah contoh, batas galat, cara memilih sampel, dan kapan kembali meninjau semua. Misalnya, setelah 50 balasan rutin tanpa galat serius, periksa setiap balasan kelima. Angka itu karangan untuk contoh, bukan standar. Kasus yang tidak biasa tetap diperiksa satu per satu.",
+        "Awalnya, periksa semua hasil. Catat tiap hasil: lolos, diubah, atau ditolak, beserta jenis galat, yaitu kekeliruannya. Itu bukti untuk melonggarkan atau memperketat pengawasan.",
+        "Tinjau sampel berarti memeriksa sebagian hasil secara berkala. Tulis syaratnya dulu: jenis kasus, jumlah contoh, batas galat, cara memilih sampel, dan kapan kembali meninjau semua. Misalnya, setelah 50 balasan rutin tanpa galat serius, periksa setiap balasan kelima. Angka itu karangan untuk contoh, bukan standar. Kasus tidak biasa tetap diperiksa satu per satu.",
         "Claude Academy menyarankan kemandirian mengikuti keandalan yang terbukti, lalu diperluas dengan sengaja."
       ]
     },
     {
       "judul": "Tulis pemicu berhenti sejak awal",
       "paragraf": [
-        "Pemicu adalah kejadian yang langsung menahan alur. Contohnya: satu pesan salah alamat, data pribadi ikut tersalin, galat melewati batas, bentuk data sumber berubah, atau antrean tinjau menumpuk.",
-        "Sesudahnya, tahan kiriman, kerjakan manual, beri tahu penanggung jawab, dan sebut siapa yang boleh menyalakan lagi. Kerangka sukarela dari NIST, lembaga standar Amerika Serikat, memuat perlunya mekanisme dan penanggung jawab untuk menonaktifkan sistem AI yang menyimpang dari tujuannya.",
-        "Diam bukan setuju. Periksa nasib hasil yang tidak diputuskan. Dokumentasi Microsoft tentang persetujuan bertahap, fitur pratinjau saat dibaca 4 Desember 2026, menyebut tahap AI yang gagal memutuskan secara bawaan diteruskan ke tahap berikutnya. Atur agar hasil tanpa keputusan ditahan."
+        "Di Modul 1, pemicu memulai tugas. Pemicu berhenti sebaliknya: kejadian yang langsung menahan alur. Contohnya: satu pesan salah alamat, data pribadi ikut tersalin, galat melewati batas, bentuk data sumber berubah, atau antrean tinjau menumpuk.",
+        "Saat itu terjadi, tahan kiriman, kerjakan manual, beri tahu penanggung jawab, dan sebut siapa yang boleh menyalakan lagi. Kerangka sukarela NIST, lembaga standar Amerika Serikat, memuat perlunya mekanisme dan penanggung jawab untuk menonaktifkan sistem AI yang menyimpang dari tujuannya.",
+        "Diam bukan setuju. Cek nasib hasil tanpa keputusan. Dokumentasi Microsoft tentang persetujuan bertahap, fitur pratinjau saat dibaca 4 Desember 2026, menyebut tahap AI yang gagal memutuskan secara bawaan diteruskan. Atur agar hasil tanpa keputusan ditahan."
       ]
     },
     {
@@ -51,7 +51,7 @@
       "judul": "Kapan tinjau sampel tidak dipakai",
       "paragraf": [
         "Jangan memakai sampel untuk keputusan berisiko tinggi, misalnya pembayaran, penerimaan atau penolakan orang, urusan kesehatan, perkara hukum, atau keluhan yang peka. Periksa satu per satu, atau kerjakan tanpa otomasi.",
-        "Tunda otomasi bila tidak ada orang yang sanggup meninjau tepat waktu. Ini informasi umum, bukan nasihat hukum; tanyakan kewajiban bidangmu kepada pihak berwenang."
+        "Tunda otomasi bila tidak ada yang sanggup meninjau tepat waktu. Ini informasi umum, bukan nasihat hukum; tanyakan kewajiban bidangmu kepada pihak berwenang."
       ]
     }
   ],

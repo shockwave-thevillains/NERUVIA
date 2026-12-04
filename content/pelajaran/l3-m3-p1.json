@@ -6,7 +6,7 @@
     {
       "judul": "Menyambungkan alat berarti memberi akses",
       "paragraf": [
-        "Menyambungkan AI ke email atau folder biasanya dimulai dengan masuk akun, lalu menyetujui daftar izin. Pelajaran Claude Academy tentang konektor menjelaskan bahwa setelahnya AI bisa mencari, membaca, dan pada sebagian sambungan bertindak atas namamu.",
+        "Menyambungkan AI ke email atau folder biasanya dimulai dengan masuk akun, lalu menyetujui daftar izin. Sambungan siap pakai seperti ini disebut konektor. Pelajaran Claude Academy tentang konektor menjelaskan bahwa setelahnya AI bisa mencari, membaca, dan pada sebagian sambungan bertindak atas namamu.",
         "Bila aksesnya atas namamu, jangkauannya dibatasi hak akunmu. Hak itu bisa lebih luas dari dugaanmu, misalnya folder bersama satu tim. Dokumentasi Microsoft juga mengenal akses aplikasi tanpa pengguna, yang bisa jauh lebih luas dan perlu persetujuan admin."
       ]
     },
@@ -20,15 +20,15 @@
     {
       "judul": "Izin sekecil mungkin",
       "paragraf": [
-        "NIST, lembaga standar Amerika Serikat, mengartikan prinsip ini begini: tiap pengguna atau proses hanya diberi akses minimum untuk tugasnya. Kalau tugasnya meringkas, hak membaca mungkin sudah cukup.",
-        "OWASP, komunitas keamanan aplikasi, menyebut tiga akar tindakan merugikan oleh asisten AI: fungsi, izin, dan kemandirian yang berlebihan. Tanyakan satu per satu: fungsi apa yang tidak dipakai, data mana yang tidak perlu, dan tindakan mana yang harus menunggu persetujuanmu?",
-        "Kalimat “jangan menghapus” di instruksi bukan pengganti izin tanpa hak hapus. Arahan bisa diabaikan atau disalahpahami model."
+        "NIST, lembaga standar Amerika Serikat, mengartikan prinsip ini begini: tiap pengguna atau proses hanya diberi akses minimum untuk tugasnya. Bila tugasnya meringkas, hak membaca mungkin sudah cukup.",
+        "OWASP, komunitas keamanan aplikasi, menyebut tiga akar tindakan merugikan oleh asisten AI: fungsi, izin, dan kemandirian yang berlebihan. Kemandirian berarti seberapa jauh asisten boleh bertindak tanpa menunggu orang. Tanyakan satu per satu: fungsi apa yang tidak dipakai, data mana yang tidak perlu, dan tindakan mana yang harus menunggu persetujuanmu?",
+        "Kalimat “jangan menghapus” di instruksi tetap (Modul 2) bukan pengganti izin tanpa hak hapus. Instruksi bisa diabaikan atau disalahpahami model."
       ]
     },
     {
       "judul": "Tulisan orang lain ikut masuk",
       "paragraf": [
-        "Asisten yang membaca email juga membaca tulisan pengirimnya. OWASP memberi contoh email berisi perintah tersembunyi yang membuat asisten mencari data peka lalu meneruskannya. Hak baca saja dan pengiriman manual menutup jalur kirim itu, tetapi ringkasannya masih bisa dipengaruhi sehingga perlu kamu periksa.",
+        "Asisten yang membaca email juga membaca tulisan pengirimnya. Perintah tersembunyi adalah tulisan yang menyuruh AI melakukan hal yang tidak kamu minta, kadang tanpa terlihat olehmu. OWASP memberi contoh email berisi perintah semacam itu yang membuat asisten mencari data peka lalu meneruskannya. Hak baca saja dan pengiriman manual menutup jalur kirim itu, tetapi ringkasannya masih bisa dipengaruhi sehingga perlu kamu periksa.",
         "Ingat lima kelompok data dari Level 1. Jangan biarkan asisten membaca kata sandi, PIN, atau OTP, yang sering tersimpan di kotak masuk pribadi. Nomor identitas atau rekening, data kesehatan, data orang lain, dan dokumen rahasia hanya boleh dijangkau bila perlu dan diizinkan."
       ]
     },
@@ -94,7 +94,7 @@
         "a": "Sambungkan seluruh penyimpanan akun sekolah. Tulis di instruksi: buka folder nilai saja, abaikan folder konseling, dan jangan menyebut isinya kepada siapa pun.",
         "b": "Minta izin sekolah, salin kolom nilai yang perlu ke berkas terpisah dengan nama siswa diganti kode, lalu berikan hanya berkas itu.",
         "benar": "b",
-        "alasan": "Akses atas namamu bisa menjangkau apa yang bisa dibuka akunmu, termasuk folder bersama. Salinan terpisah membatasi bahan yang benar-benar dijangkau. Prompt A hanya menulis larangan, sedangkan haknya tetap luas dan arahan bisa diabaikan atau disalahpahami.",
+        "alasan": "Akses atas namamu bisa menjangkau apa yang bisa dibuka akunmu, termasuk folder bersama. Salinan terpisah membatasi bahan yang benar-benar dijangkau. Prompt A hanya menulis larangan, sedangkan haknya tetap luas dan instruksi bisa diabaikan atau disalahpahami.",
         "unsur": [
           "jangkauan akun",
           "salinan terpisah",

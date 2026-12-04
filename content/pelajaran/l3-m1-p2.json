@@ -7,35 +7,35 @@
       "judul": "Dari satu tugas ke rantai langkah",
       "paragraf": [
         "Rantai langkah adalah satu tugas yang dipecah menjadi langkah berurutan. Hasil satu langkah dicek, lalu menjadi masukan langkah berikutnya. Dasarnya ada di pelajaran Level 1 tentang memecah tugas. Kini rantainya harus bisa dipakai ulang setiap pemicunya muncul.",
-        "Pakai calon yang kamu pilih di pelajaran sebelumnya. Anthropic menyebut pola rantai cocok untuk tugas yang bisa dibagi rapi menjadi bagian yang sudah pasti. Waktu tunggu bertambah demi hasil yang diharapkan lebih tepat."
+        "Pakai calon pilihanmu di pelajaran sebelumnya. Anthropic menyebut pola rantai cocok untuk tugas yang bisa dibagi rapi menjadi bagian yang sudah pasti. Waktu tunggu bertambah demi hasil yang diharapkan lebih tepat."
       ]
     },
     {
       "judul": "Mulai dari hasil akhir, lalu mundur",
       "paragraf": [
-        "Tulis hasil akhirnya dalam satu kalimat, termasuk pemakainya. Lalu tanyakan berulang: apa yang harus sudah ada sebelum ini? Berhenti di bahan mentah, misalnya pesan masuk atau catatan harian.",
-        "Buat langkah baru bila bentuk hasilnya berubah, cara mengeceknya berbeda, atau pelaksananya berganti. Langkah yang saling menunggu disusun berurutan. Panduan Google Cloud mencatat bahwa bagian yang tidak saling menunggu bisa dikerjakan terpisah, lalu digabung."
+        "Tulis hasil akhirnya dalam satu kalimat, termasuk pemakainya. Lalu tanyakan berulang: apa yang harus ada sebelumnya? Berhenti di bahan mentah, misalnya pesan masuk atau catatan harian.",
+        "Buat langkah baru bila bentuk hasilnya berubah, cara mengeceknya berbeda, atau pelaksananya berganti. Langkah yang saling menunggu disusun berurutan. Menurut panduan Google Cloud, bagian yang tidak saling menunggu bisa dikerjakan terpisah, lalu digabung."
       ]
     },
     {
       "judul": "Isi lima keterangan tiap langkah",
       "paragraf": [
         "Tulis lima hal. Masukan: bahan apa yang diterima. Tindakan: satu kata kerja utama, misalnya menyalin, menandai, atau menyusun. Pelaksana: AI, rumus atau templat, atau kamu. Bentuk hasil: misalnya tabel dengan kolom tertentu. Cek: tanda bahwa hasilnya boleh diteruskan. Microsoft Learn menyarankan menetapkan bentuk masukan dan keluaran.",
-        "Tidak semua langkah butuh AI. Menjumlahkan angka lebih cocok diserahkan ke rumus spreadsheet. Claude Academy mencatat bahwa pekerjaan tanpa model AI boleh disisipkan di antara langkah."
+        "Tidak semua langkah butuh AI. Menjumlahkan angka lebih cocok diserahkan ke rumus spreadsheet. Menurut Claude Academy, pekerjaan tanpa model AI boleh disisipkan di antara langkah."
       ]
     },
     {
       "judul": "Pasang cek di antara langkah",
       "paragraf": [
-        "Anthropic menyebut pemeriksaan otomatis di tengah rantai sebagai “gate”, semacam gerbang. Saat berlatih manual, kamulah gerbangnya. Periksa bentuk lebih dulu: semua kolom terisi, tidak ada baris hilang. Lalu periksa isi: angkanya masuk akal dan cocok dengan bahan asli.",
-        "Tentukan juga tindakan saat cek gagal. Jangan teruskan hasilnya. Cari langkah tempat kesalahan pertama muncul, perbaiki di sana, lalu jalankan ulang dari titik itu. Bila keterangannya memang tidak ada, tanyakan ke orangnya. Bila dua kali masih gagal, kerjakan langkah itu dengan tangan."
+        "Anthropic menyebut cek otomatis di tengah rantai “gate” (gerbang). Saat berlatih manual, kamulah gerbangnya. Cek yang meminta keputusan orang disebut titik tinjau manusia (Modul 3). Periksa bentuk lebih dulu: semua kolom terisi, tidak ada baris hilang. Lalu periksa isi: angkanya masuk akal dan cocok dengan bahan asli.",
+        "Tentukan juga tindakan saat cek gagal. Jangan teruskan hasilnya. Cari langkah tempat kesalahan pertama muncul, perbaiki di sana, lalu jalankan ulang dari titik itu. Bila keterangannya tidak ada, tanyakan ke orangnya. Bila dua kali masih gagal, kerjakan langkah itu dengan tangan."
       ]
     },
     {
       "judul": "Jalankan manual dan catat",
       "paragraf": [
         "Simpan instruksi tiap langkah dengan nomor urut. Jalankan di chatbot, baca hasilnya, lalu tempel hanya bagian yang dibutuhkan langkah berikutnya. Catat langkah yang sering gagal dan menit yang terpakai, termasuk untuk mengecek. Pakai angka itu untuk menghitung ulang hemat bersih.",
-        "Claude Academy menyarankan mencoba dua langkah, yaitu buat lalu revisi terarah, ketika prompt panjang sering melanggar syarat. Dalam penelitian AI Chains (2022) dengan 20 peserta, merangkai langkah memperbaiki hasil dan rasa memegang kendali. Itu memakai alat penelitian, jadi uji sendiri. Simpan catatanmu untuk pelajaran merancang dan menguji otomasi."
+        "Claude Academy menyarankan dua langkah, buat lalu revisi terarah, ketika prompt panjang sering melanggar syarat. Dalam penelitian AI Chains (2022) dengan 20 peserta, merangkai langkah memperbaiki hasil dan rasa memegang kendali. Studi itu memakai alat penelitian, jadi ujilah sendiri. Simpan catatanmu untuk pelajaran merancang dan menguji otomasi."
       ]
     },
     {
@@ -48,7 +48,7 @@
       "judul": "Kapan tidak perlu rantai",
       "paragraf": [
         "Bila satu prompt berkali-kali lolos cek, pertahankan yang sederhana. Per Desember 2026, dokumen Anthropic menyebut model Claude terbaru menangani sebagian besar penalaran bertahap sendiri. Pemecahan tetap berguna saat hasil antara perlu diperiksa atau urutan perlu dipaksakan.",
-        "Rantai langkah juga kurang pas bila langkah berikutnya baru diketahui setelah melihat temuan di tengah jalan. Pelajaran berikutnya membahas pilihan antara alur tetap dan agen. Tunda pula bila tidak ada yang bisa mengecek hasilnya."
+        "Rantai langkah kurang pas bila langkah berikutnya baru diketahui dari temuan di tengah jalan. Pelajaran berikutnya membahas pilihan antara alur tetap dan agen. Tunda pula bila tidak ada yang bisa mengecek hasilnya."
       ]
     }
   ],
@@ -68,7 +68,7 @@
         "a": "Salin tiap pesan ke tabel: kode, tanggal, keperluan, nominal, ada nota (ya/tidak). Satu baris tiap klaim. Keterangan yang tidak ada tulis “belum ada”. Jangan menjumlahkan atau menilai.",
         "b": "Periksa semua klaim ini, setujui yang menurutmu wajar, hitung total tiap orang, lalu tulis pesan siap kirim ke bagian keuangan.",
         "benar": "a",
-        "alasan": "Prompt A punya satu tindakan, bentuk hasil yang jelas, dan hasil yang bisa dicocokkan dengan pesan asli. Prompt B mencampur penyalinan, keputusan, dan hitungan. Lanjutan: karang enam klaim, kosongkan satu nominal, lalu tulis langkah berikutnya sampai ringkasan untuk keuangan. Beri tiap langkah pelaksana dan cek. Keputusan setuju atau tolak tetap pada orang yang berwenang.",
+        "alasan": "Prompt A punya satu tindakan, bentuk hasil yang jelas, dan hasil yang bisa dicocokkan dengan pesan asli. Prompt B mencampur penyalinan, keputusan, dan hitungan. Lanjutan: buat enam klaim, kosongkan satu nominal, lalu tulis langkah berikutnya sampai ringkasan untuk keuangan. Beri tiap langkah pelaksana dan cek. Keputusan setuju atau tolak tetap pada orang yang berwenang.",
         "unsur": [
           "satu tindakan",
           "bentuk hasil",
@@ -80,7 +80,7 @@
         "a": "Baca semua aduan ini, buat kategori yang menurutmu cocok, tentukan yang paling penting, lalu tulis balasan berisi janji kapan selesai.",
         "b": "Golongkan tiap aduan ke satu dari: jalan, sampah, air, atau perlu dibaca petugas. Pilih yang terakhir bila ragu atau tidak cocok. Hasil: tabel kode, golongan, dan potongan aduan yang jadi alasannya.",
         "benar": "b",
-        "alasan": "Prompt B membatasi pilihan, menyediakan jalan keluar bila ragu, dan mudah dicek: tiap kode harus muncul dan golongannya harus ada di daftar. Prompt A bisa melahirkan janji yang tidak pernah diputuskan siapa pun. Lanjutan: karang delapan aduan, termasuk satu yang membingungkan, jalankan prompt B, lalu rancang langkah prioritas dan draf balasan beserta ceknya.",
+        "alasan": "Prompt B membatasi pilihan, menyediakan jalan keluar bila ragu, dan mudah dicek: tiap kode harus muncul dan golongannya harus ada di daftar. Prompt A bisa melahirkan janji yang tidak pernah diputuskan siapa pun. Lanjutan: buat delapan aduan, termasuk satu yang membingungkan, jalankan prompt B, lalu rancang langkah prioritas dan draf balasan beserta ceknya.",
         "unsur": [
           "pilihan terbatas",
           "jalan keluar bila ragu",

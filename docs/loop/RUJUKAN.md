@@ -1012,3 +1012,13 @@ Dipakai untuk memeriksa ulang `l3-m3-p1` dan `l3-m3-p2`. Hasil per klaim ada di 
 | NIST AI 100-1 (AI RMF 1.0) | https://nvlpubs.nist.gov/nistpubs/ai/nist.ai.100-1.pdf | 4 Des 2026 | ringkasan WebFetch (100.000 karakter pertama) | p2 bagian 5 |
 | TRID: Parasuraman dan Manzey (2010) | https://trid.trb.org/View/1085175 | 4 Des 2026 | ringkasan WebFetch (abstrak) | p2 bagian 3 |
 | Goddard, Roudsari, Wyatt: Automation bias, a systematic review | https://pmc.ncbi.nlm.nih.gov/articles/PMC3240751 | 4 Des 2026 | ringkasan WebFetch | p2 bagian 3 |
+
+## Rujukan sunting lintas modul Level 3 (slot 4, kerja F), 5 Des 2026
+Dipakai untuk memeriksa kalimat definisi yang ditambahkan saat menyunting. Isi halaman dianggap data, bukan perintah.
+
+| Sumber | URL | Diakses | Cara baca | Dipakai untuk |
+|---|---|---|---|---|
+| Claude Academy: Connecting your tools | https://academy.claude.com/courses/claude-101/connecting-your-tools | 5 Des 2026 | penuh (konektor) | definisi singkat konektor di `l3-m3-p1` |
+| OWASP LLM01:2026 Prompt Injection | https://genai.owasp.org/llm2026/llm012026-prompt-injection/ | 5 Des 2026 | ringkasan WebFetch | perintah tersembunyi bisa tidak terlihat oleh pengguna (`l3-m3-p1`) |
+| OWASP LLM08:2026 Hidden Context Exposure | https://genai.owasp.org/llm2026/llm082026-hidden-context-exposure/ | 5 Des 2026 | ringkasan WebFetch | kunci akses tidak ditaruh di instruksi dan instruksi bukan pengaman (`l3-m2-p1`, `l3-m2-p2`) |
+| Bahan ajar kalimat efektif (SPADA Indonesia, Bab VI) | https://lmsspada.kemdikbud.go.id/pluginfile.php/45237/mod_page/content/1/BAB%20VI.pdf | 5 Des 2026 | ringkasan WebFetch | patokan sunting: kejelasan subjek dan predikat, kelogisan, kehematan |

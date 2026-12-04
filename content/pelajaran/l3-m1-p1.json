@@ -14,14 +14,14 @@
       "judul": "Cari pola yang bisa ditulis",
       "paragraf": [
         "Calon yang baik punya pemicu jelas, bahan yang bentuknya mirip, langkah yang hampir selalu sama, dan hasil yang bisa diperiksa. Tes cepatnya: bisakah orang baru mengikuti langkah tertulismu? Jika isinya penuh “tergantung”, polanya belum siap.",
-        "Panduan Power Platform dari Microsoft menyarankan mendahulukan pekerjaan yang sangat prosedural dan rawan salah manusia. Pekerjaan yang jarang terjadi tidak diprioritaskan.",
+        "Panduan Power Platform Microsoft menyarankan mendahulukan pekerjaan yang sangat prosedural dan rawan salah manusia. Pekerjaan yang jarang terjadi tidak diprioritaskan.",
         "Sebelum mengotomasi, tanyakan: apakah tugas ini bisa dihapus, misalnya laporan yang tidak pernah dibaca? Apakah templat atau rumus spreadsheet sudah cukup? Tidak semuanya butuh AI."
       ]
     },
     {
       "judul": "Timbang akibat bila hasilnya salah",
       "paragraf": [
-        "Nilai akibat sebelum melihat waktunya. Tanyakan tiga hal: siapa yang terkena, apakah kesalahan bisa dibatalkan, dan apakah ia ketahuan sebelum sampai ke orang lain. Lalu beri nilai ringan, sedang, atau berat.",
+        "Nilai akibat sebelum melihat waktunya. Tanyakan: siapa yang terkena, apakah kesalahan bisa dibatalkan, dan apakah ia ketahuan sebelum sampai ke orang lain. Lalu beri nilai ringan, sedang, atau berat.",
         "Kerangka risiko AI versi 1.0 dari NIST, lembaga standar Amerika Serikat, menganjurkan agar kerugian akibat kesalahan AI dicatat, termasuk yang bukan uang. Contoh dari kami: pelanggan kecewa atau data orang tersebar."
       ]
     },
@@ -30,14 +30,14 @@
       "paragraf": [
         "Kamu masih harus memeriksa hasil dan merawat alurnya. Hemat bersih per bulan sama dengan menit sekarang dikurangi menit memeriksa, dikali jumlah kerja sebulan, lalu dikurangi menit merawat.",
         "Lalu bagi menit menyiapkan dengan hemat bersih untuk mendapat jumlah bulan sampai terbayar. Contoh: menyiapkan 180 menit dan hemat bersih 90 menit sebulan berarti terbayar dalam dua bulan.",
-        "Jika hemat bersih nol atau minus, jangan diteruskan. Jika tugas itu akan hilang sebelum usahamu terbayar, jangan juga. Panduan Microsoft yang sama menekankan umur tugas yang cukup panjang."
+        "Jika hemat bersih nol atau minus, jangan diteruskan. Jangan diteruskan pula bila tugasnya hilang sebelum usahamu terbayar. Panduan Microsoft tadi menekankan umur tugas yang cukup panjang."
       ]
     },
     {
       "judul": "Beri label: serahkan, dampingi, atau pegang sendiri",
       "paragraf": [
-        "Serahkan: aturannya jelas, akibatnya ringan, dan hasilnya mudah diperiksa. Pada awalnya, semua hasil tetap kamu lihat. Dampingi: AI menyiapkan draf, kamu memutuskan sebelum ada yang terkirim atau berubah. Pegang sendiri: akibatnya berat, perlu empati, atau menyangkut keputusan tentang orang.",
-        "Tanyakan apakah AI sebaiknya mengerjakannya, bukan hanya apakah bisa. Satu tugas juga boleh dibelah. Mengumpulkan pesanan bisa diserahkan, sedangkan menyetujui permintaan khusus tetap kamu pegang. Panduan Microsoft pun membolehkan alur campuran.",
+        "Serahkan: aturannya jelas, akibatnya ringan, dan hasilnya mudah diperiksa. Pada awalnya, semua hasil tetap kamu lihat. Dampingi: AI menyiapkan draf, kamu memutuskan sebelum ada yang terkirim atau berubah. Modul 3 membahas titik tinjau manusia. Pegang sendiri: akibatnya berat, perlu empati, atau menyangkut keputusan tentang orang.",
+        "Tanyakan apakah AI sebaiknya mengerjakannya, bukan hanya apakah bisa. Satu tugas juga boleh dibelah. Mengumpulkan pesanan bisa diserahkan, sedangkan menyetujui permintaan khusus tetap kamu pegang. Panduan Microsoft membolehkan alur campuran.",
         "Pilih satu calon saja: berlabel serahkan atau dampingi, polanya paling jelas, dan hemat bersihnya terasa. Mulai kecil agar kesalahan mudah dilacak."
       ]
     },
@@ -50,8 +50,8 @@
     {
       "judul": "Kapan jangan diotomasi",
       "paragraf": [
-        "Jangan serahkan penanganan keluhan emosional, keputusan tentang pekerjaan atau pinjaman seseorang, dan tindakan yang sulit dibatalkan. Tunda juga bila langkahnya masih sering berubah, tugasnya hanya sesekali, atau tidak ada orang yang bisa memeriksa hasilnya.",
-        "Perhatikan datanya. Bila bahan memuat data pribadi yang tidak bisa disamarkan, jangan tempel ke chatbot. Pelajaran Level 1 tentang data menjelaskan batasnya. Urusan hukum, kesehatan, atau keuangan besar perlu orang berwenang."
+        "Jangan serahkan penanganan keluhan emosional, keputusan tentang pekerjaan atau pinjaman seseorang, dan tindakan yang sulit dibatalkan. Tunda juga bila langkahnya masih sering berubah, tugasnya hanya sesekali, atau tidak ada yang bisa memeriksa hasilnya.",
+        "Bila bahan memuat data pribadi yang tidak bisa disamarkan, jangan tempel ke chatbot. Pelajaran Level 1 tentang data menjelaskan batasnya. Modul 3 membahas izin akses. Urusan hukum, kesehatan, atau keuangan besar perlu orang berwenang."
       ]
     }
   ],

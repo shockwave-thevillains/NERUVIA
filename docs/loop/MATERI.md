@@ -246,3 +246,14 @@ Beberapa kalimat p2 dipendekkan agar tetap 1.100 kata (p1 1.060). Id, status, st
 **Periksa lagi:** (a) persetujuan bertahap Microsoft masih pratinjau, perilaku bawaannya cepat basi; (b) panduan ICO bisa berubah karena Data (Use and Access) Act; (c) NIST menyatakan AI RMF 1.0 sedang direvisi (catatan audit l3-m1, tidak dibaca ulang di sini).
 
 **Belum terkonfirmasi atau tidak diperiksa:** abstrak PubMed Parasuraman dan Manzey tidak terbuka dan teks penuhnya tidak dibaca; tidak ada sumber atau peraturan Indonesia yang dibaca, jadi bagian data pelanggan dan keputusan berisiko tinggi tetap informasi umum dan perlu ditinjau; contoh dan latihan tidak dijalankan di chatbot sungguhan.
+
+## Sunting lintas modul Level 3 (slot 4, kerja F, cabang `materi-l3`)
+5 Des 2026: enam pelajaran `l3-*` yang sudah ada disunting. Id, status, struktur, jawaban benar, dan `kursus.json` tidak berubah.
+
+- Istilah disamakan dengan GLOSARIUM: “arahan” menjadi “instruksi”; “kata sandi atau kunci akses” menjadi “kunci akses seperti kata sandi”; “pemicu” di `l3-m3-p2` dibedakan dari “pemicu berhenti”; “pemicu penghentian” menjadi “pemicu berhenti”.
+- Di latihan interaktif `l3-m1-p2` dan `l3-m2-p1`: kata kerja “karang” menjadi “buat” atau “susun”, dan “rekaan” diganti, sesuai GLOSARIUM.
+- Definisi singkat pada pemakaian pertama: konektor, kemandirian, perintah tersembunyi (`l3-m3-p1`), galat (`l3-m3-p2`), jalur ke orang (`l3-m2-p1`).
+- Rujukan silang antar modul berupa teks (skema tidak punya bidang tautan): Modul 1 ke Modul 3 (`l3-m1-p1` dua tempat, `l3-m1-p2`), Modul 2 ke Modul 3 (`l3-m2-p1`, `l3-m2-p2`), Modul 3 ke Modul 1 dan 2 (`l3-m3-p1`, `l3-m3-p2`).
+- Kalimat saran Anthropic tentang Claude Opus 4.5 dan 4.6 di `l3-m2-p2` dibuang (saran audit fakta Modul 2: cepat basi dan terlalu khusus). Butir periksa ulang (b) pada audit itu tidak berlaku lagi.
+
+Untuk penulis p3 sampai p5: pakai “instruksi”, bukan “arahan”. Jumlah kata keenam pelajaran kini 1.097 sampai 1.100, jadi tambahan baru perlu diimbangi pemangkasan.

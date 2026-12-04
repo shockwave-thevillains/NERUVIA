@@ -7,7 +7,7 @@
       "judul": "Pesan untuk semua percakapan",
       "paragraf": [
         "Prompt biasa mengurus satu tugas. Instruksi tetap mengurus semua percakapan yang akan datang, termasuk pertanyaan yang belum kamu bayangkan. Claude Academy menyebut instruksi proyek berlaku di setiap percakapan dalam proyek itu.",
-        "Maka isinya cara bekerja, bukan isi jawaban. Jadwal dan aturan layanan tinggal di bahan acuan, sehingga perubahan jadwal cukup diganti di berkasnya."
+        "Maka instruksi tetap berisi cara bekerja, bukan isi jawaban. Jadwal dan aturan layanan tinggal di bahan acuan, sehingga perubahan jadwal cukup diganti di berkasnya."
       ]
     },
     {
@@ -23,7 +23,7 @@
       "paragraf": [
         "Dokumentasi Microsoft menyarankan mengutamakan apa yang harus dilakukan, bukan yang dihindari. Anthropic menyarankan serupa untuk bentuk jawaban. “Jangan bertele-tele” masih bisa ditafsirkan macam-macam. “Jawab paling banyak empat kalimat” bisa dihitung.",
         "Anthropic juga menyarankan menyebut alasan. “Tulis tanggal lengkap, karena pesan ini sering diteruskan berhari-hari kemudian” memberi model pegangan untuk kasus serupa.",
-        "Larangan tetap perlu untuk hal yang tidak boleh terjadi. Pasangkan dengan tindakan pengganti. Huruf kapital dan kata “wajib” berulang bukan jalan pintas. Anthropic mencatat, pada Claude Opus 4.5 dan 4.6, desakan keras bisa membuat alat atau skill dipakai berlebihan."
+        "Larangan tetap perlu untuk hal yang tidak boleh terjadi. Pasangkan dengan tindakan pengganti. Huruf kapital dan kata “wajib” berulang tidak menggantikan alasan yang jelas."
       ]
     },
     {
@@ -37,7 +37,7 @@
     {
       "judul": "Singkat, tersusun, bisa dicek",
       "paragraf": [
-        "Academy menjelaskan bahwa arahan yang pendek, konkret, dan bisa dicek lebih mudah dikendalikan daripada arahan abstrak. Beri judul pendek tiap unsur, pakai butir, dan jelaskan singkatan buatan sendiri.",
+        "Academy menjelaskan bahwa instruksi yang pendek, konkret, dan bisa dicek lebih mudah dikendalikan daripada instruksi abstrak. Beri judul pendek tiap unsur, pakai butir, dan jelaskan singkatan buatan sendiri.",
         "Sebelum menguji, minta rekan membacanya tanpa penjelasanmu. Anthropic menyebut: bila rekanmu bingung, Claude pun akan bingung. Bila asisten patuh harfiah tetapi meleset, jelaskan tujuannya, jangan sekadar mengulang aturan lebih keras."
       ]
     },
@@ -51,7 +51,7 @@
       "judul": "Kapan tidak dipakai",
       "paragraf": [
         "Tugas sekali jalan cukup diberi prompt biasa. Tunda bila aturan layananmu belum disepakati.",
-        "Jangan mengandalkan instruksi sebagai pengaman. Dokumentasi Google menyebut instruksi tidak sepenuhnya mencegah upaya membobol atau kebocoran isinya. Kata sandi dan data pribadi tidak ditulis di sana. Keputusan tentang sanksi, uang, kesehatan, atau hukum tetap pada orang berwenang."
+        "Jangan mengandalkan instruksi sebagai pengaman. Hak alat diatur terpisah; lihat “Izin akses dan data” (Modul 3). Dokumentasi Google menyebut instruksi tidak sepenuhnya mencegah upaya membobol atau kebocoran isinya. Kata sandi dan data pribadi tidak ditulis di sana. Keputusan tentang sanksi, uang, kesehatan, atau hukum tetap pada orang berwenang."
       ]
     }
   ],
@@ -60,7 +60,7 @@
     "teks": "Rudi, tokoh fiktif di Bimbel Cahaya Pagi (fiktif), merapikan instruksi asistennya. Versi kurang baik: “Kamu asisten super pintar. SELALU ramah. JANGAN PERNAH salah. Jawab semua pertanyaan selengkap mungkin.” Pengguna, sumber, dan sikap saat tidak tahu tidak jelas. “Jawab semua” justru mendorong tebakan. Versi baik: “Peran: bantu admin menyusun draf jawaban jadwal dan pendaftaran hanya dari dua berkas acuan. Pengguna: admin; pembaca draf: orang tua yang belum mengenal istilah internal. Bentuk: sapaan Bapak/Ibu, paling banyak empat kalimat, tanggal lengkap. Batas: bila ditanya keringanan biaya, tulis bahwa kepala bimbel yang menjawab, karena admin tidak berwenang. Tidak tahu: bila jawaban tidak ada di berkas, tulis ‘Ini perlu dicek admin’.” Bedanya: versi baik bisa diperiksa baris demi baris, dan batasnya punya jalan keluar. Rudi tetap mengujinya."
   },
   "latihan": {
-    "petunjuk": "Kerjakan di chatbot AI mana pun. Pakai berkas dari pelajaran sebelumnya, atau tulis instruksi tiga kalimat dan bahan karanganmu sendiri. Tahap 1 (coba): siapkan lima pertanyaan uji, yaitu dua yang terjawab di bahan, satu yang tidak ada, satu yang tidak boleh dijawab, dan satu yang kabur. Di percakapan baru, tempel instruksi serta bahan, ajukan kelimanya, lalu simpan jawabannya. Tahap 2 (perbaiki): tulis ulang instruksi dengan lima judul sesuai lima unsur. Beri setiap larangan alasan dan tindakan pengganti. Tulis persis kalimat saat tidak tahu. Minta seorang rekan membacanya, lalu ulangi lima pertanyaan di percakapan baru. Tahap 3 (bandingkan): buat tabel sebelum dan sesudah, tandai lulus atau gagal. Ubah satu kalimat untuk kegagalan terberat, ulangi semua pertanyaan, dan periksa apakah yang tadinya lulus kini gagal. Daftar periksa: (1) tanpa data pribadi, kata sandi, atau kunci akses; (2) lima unsur tertulis; (3) setiap larangan punya tindakan pengganti; (4) kalimat saat tidak tahu tertulis persis; (5) lima pertanyaan dicoba sebelum dan sesudah; (6) salinan berkas disimpan."
+    "petunjuk": "Kerjakan di chatbot AI mana pun. Pakai berkas dari pelajaran sebelumnya, atau tulis instruksi tiga kalimat dan bahan karanganmu sendiri. Tahap 1 (coba): siapkan lima pertanyaan uji, yaitu dua yang terjawab di bahan, satu yang tidak ada, satu yang tidak boleh dijawab, dan satu yang kabur. Di percakapan baru, tempel instruksi serta bahan, ajukan kelimanya, lalu simpan jawabannya. Tahap 2 (perbaiki): tulis ulang instruksi dengan lima judul sesuai lima unsur. Beri setiap larangan alasan dan tindakan pengganti. Tulis persis kalimat saat tidak tahu. Minta seorang rekan membacanya, lalu ulangi lima pertanyaan di percakapan baru. Tahap 3 (bandingkan): buat tabel sebelum dan sesudah, tandai lulus atau gagal. Ubah satu kalimat untuk kegagalan terberat, ulangi semua pertanyaan, dan periksa apakah yang tadinya lulus kini gagal. Daftar periksa: (1) tanpa data pribadi atau kunci akses seperti kata sandi; (2) lima unsur tertulis; (3) setiap larangan punya tindakan pengganti; (4) kalimat saat tidak tahu tertulis persis; (5) lima pertanyaan dicoba sebelum dan sesudah; (6) salinan berkas disimpan."
   },
   "cek": [
     {
