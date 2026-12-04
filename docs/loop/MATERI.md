@@ -124,6 +124,8 @@ Catatan untuk audit l3-m3-p2: (a) perilaku bawaan persetujuan bertahap Microsoft
 ## Glosarium Level 3 (cabang `materi-l3`)
 4 Des 2026: sepuluh istilah dari usulan kurikulum ditambahkan ke `docs/loop/GLOSARIUM.md` bagian 3.6 (rantai langkah, alur tetap, agen, titik berhenti, kartu rancangan, contoh lama, titik tinjau manusia, tinjau sampel, jalur ke orang, catatan versi). Penulis pelajaran Level 3 berikutnya memakai bentuk di tabel itu, dan memperbarui kolom "Pertama" bila pelajarannya sudah ditulis.
 
+4 Des 2026 (slot 4, kerja C2): sepuluh istilah dari enam pelajaran `l3-*` ditambahkan ke `docs/loop/GLOSARIUM.md` bagian 3.7 (konektor, akses atas namamu, perintah tersembunyi, kemandirian, kunci akses, data peka, menyamarkan, hasil antara, prompt sekali pakai, galat). Pelajaran tidak diubah. Untuk sunting lintas modul: `l3-m2-p1` dan `l3-m2-p2` menulis “kata sandi atau kunci akses”, padahal `l1-m3-p1` memakai “kunci akses” sebagai nama kelompok yang sudah mencakup kata sandi. Untuk jalur keamanan: lihat PERLU-KEPUTUSAN butir G-KA tentang passkey.
+
 ## Perdalaman Level 1 dan 2 (cabang `materi-l3`)
 4 Des 2026 (slot 5, E1): `l1-m1-p2` diperdalam. Alasan dipilih: kata paling sedikit di Level 1, 6 bagian, tiga catatan `cek-materi` (opsi benar terpanjang, posisi jawaban sama, frasa kembar dengan `l1-m1-p1`). Id, urutan, dan status tidak berubah. Klaim cepat basi untuk diperiksa pada audit: (a) fitur memori bisa sudah aktif secara bawaan; (b) angka uji Tow Center Maret 2025 (lebih dari 60 persen) hanya untuk uji itu.
 

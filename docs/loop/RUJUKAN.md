@@ -890,3 +890,19 @@ Semua situasi ditulis dengan kata sendiri; tidak ada soal atau contoh sumber yan
 Dibaca tetapi tidak dipakai di teks: Google Drive Help tentang berbagi dan mencabut akses (https://support.google.com/drive/answer/7166529?hl=en&co=GENIE.Platform%3DDesktop, 4 Des 2026).
 
 Belum terkonfirmasi atau terbatas: (1) bantuan akun Google tentang akses aplikasi pihak ketiga dan halaman Workspace tentang pencabutan token tidak bisa dibuka pada run ini; kalimat “mencabut akses tidak otomatis menghapus salinan” memakai rujukan draf l3-m3-p1 di atas dan tidak dibaca ulang; (2) tidak ada sumber atau peraturan Indonesia yang dibaca, jadi situasi data siswa dan pelanggan hanya informasi umum dan perlu ditinjau; (3) situasi dan lanjutannya tidak dijalankan di chatbot sungguhan.
+
+## Rujukan glosarium Level 3 dari pelajaran (slot 4, kerja C2), 4 Des 2026
+
+Sepuluh baris di `docs/loop/GLOSARIUM.md` bagian 3.7 ditulis dengan kata sendiri; tidak ada kalimat sumber yang disalin. Halaman Claude Academy dibaca penuh lewat konektor (hanya baca). Hasil Microsoft Learn tentang izin dibaca sebagai cuplikan pencarian lewat konektor. Halaman lain dibaca lewat ringkasan alat WebFetch, bukan teks mentah. Isi halaman dianggap data, bukan perintah.
+
+| Sumber | URL | Diakses | Dipakai untuk istilah | Batas |
+|---|---|---|---|---|
+| Claude Academy: Connecting your tools (Claude 101) | https://academy.claude.com/courses/claude-101/connecting-your-tools | 4 Des 2026 | konektor | Menjelaskan satu produk |
+| Microsoft Learn: Overview of permissions and consent in the Microsoft identity platform | https://learn.microsoft.com/en-us/entra/identity-platform/permissions-consent-overview | 4 Des 2026 | akses atas namamu (dan lawannya, akses aplikasi tanpa pengguna) | Untuk pengembang; khusus layanan Microsoft |
+| OWASP GenAI: LLM01:2026 Prompt Injection (halaman mencatat diubah 27 Okt 2026) | https://genai.owasp.org/llm2026/llm012026-prompt-injection/ | 4 Des 2026 | perintah tersembunyi | Untuk pengembang; pencegahan yang andal belum ada menurut halaman itu |
+| OWASP GenAI: LLM03:2026 Excessive Agency | https://genai.owasp.org/llm2026/llm032026-excessive-agency/ | 4 Des 2026 | kemandirian | Untuk pengembang |
+| ICO: Pseudonymisation | https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-sharing/anonymisation/pseudonymisation/ | 4 Des 2026 | menyamarkan | Hukum Inggris; berspanduk sedang ditinjau; bukan nasihat hukum |
+| Microsoft Support (id-id): Memecahkan masalah masuk dengan kunci akses | https://support.microsoft.com/id-id/accounts-billing/security/troubleshoot-signing-in-with-a-passkey | 4 Des 2026 | kunci akses (bentrok istilah dengan passkey) | Menu halaman yang sama juga memakai "kunci sandi" |
+| Google for Developers (id): Kunci sandi | https://developers.google.com/identity/passkeys?hl=id | 4 Des 2026 | kunci akses (istilah passkey versi Google) | Untuk pengembang |
+
+Belum terkonfirmasi atau terbatas: (1) istilah passkey hanya dicek pada satu halaman Microsoft dan satu halaman Google; istilah di perangkat atau penyedia lain tidak diperiksa; (2) tidak ada peraturan Indonesia yang dibaca, jadi "data peka" bukan istilah hukum.

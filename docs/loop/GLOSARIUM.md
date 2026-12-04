@@ -145,6 +145,25 @@ Istilah diambil dari `docs/riset/kurikulum-level3.md`. Tanda "(rencana)" berarti
 
 Sumber definisi yang bukan arti umum (diakses 4 Des 2026, rincian di `docs/loop/RUJUKAN.md`): rantai langkah, alur tetap, dan agen bersandar pada Claude Academy ("Chaining workflows", "Workflows vs agents", "The agent loop explained") dan artikel Anthropic "Building effective agents"; titik berhenti pada artikel yang sama dan "The agent loop explained"; contoh lama dan jalur ke orang pada Claude Academy "Tying it all together"; titik tinjau manusia pada NIST AI RMF (MAP 3.5, proses pengawasan manusia perlu ditetapkan dan dicatat) dan Claude Academy "Human in the loop". "Kartu rancangan", "tinjau sampel", dan "catatan versi" mengikuti pemakaian di usulan kurikulum.
 
+### 3.7 Istilah dari pelajaran Level 3 yang belum terdaftar
+
+Istilah diambil dari enam pelajaran `l3-*` yang sudah DRAF. Arti mengikuti pemakaian di pelajaran.
+
+| Istilah | Arti di NERUVIA | Hindari atau pakai untuk lain | Pertama |
+|---|---|---|---|
+| konektor | sambungan siap pakai antara chatbot atau asisten AI dan aplikasi lain, misalnya email atau penyimpanan; AI bisa mencari dan membaca di sana, dan pada sebagian konektor bertindak, sebatas izin yang disetujui | "plugin" atau "integrasi" tanpa penjelasan; menganggap terhubung berarti boleh melakukan apa saja | l3-m3-p1 |
+| akses atas namamu | alat bekerja memakai hak akunmu setelah kamu menyetujui; yang terjangkau dibatasi izin yang disetujui dan hak akunmu sendiri | menyamakannya dengan "akses aplikasi tanpa pengguna", yaitu aplikasi bertindak dengan identitasnya sendiri dan jangkauannya bisa jauh lebih luas | l3-m3-p1 |
+| perintah tersembunyi | tulisan di email, halaman web, atau berkas yang menyuruh AI melakukan hal yang tidak kamu minta; kamu belum tentu melihatnya | tertukar dengan "instruksi tersembunyi" di `l3-m2-p1`, yaitu instruksi asisten yang tidak ditampilkan ke penggunanya; "prompt injection" hanya sebagai padanan dalam kurung | l3-m3-p1 |
+| kemandirian | seberapa jauh asisten atau alur boleh bertindak tanpa menunggu pemeriksaan atau persetujuan orang; berlebihan bila tindakan berdampak besar berjalan tanpa diperiksa | "otonomi"; tertukar dengan "izin" (izin mengatur apa yang bisa dijangkau, kemandirian mengatur kapan boleh bertindak sendiri) | l3-m3-p1 |
+| kunci akses | rahasia untuk membuka akun atau sistem, misalnya kata sandi, PIN, dan kode OTP; tidak ditempel ke chatbot dan tidak ditaruh di instruksi atau bahan acuan | memakainya untuk "passkey": halaman bantuan Microsoft berbahasa Indonesia memakai "kunci akses" untuk passkey, sedangkan Google memakai "kunci sandi" | l1-m3-p1 |
+| data peka | data yang bisa merugikan orang atau organisasi bila tersebar atau disalahgunakan; contohnya lima kelompok di `l1-m3-p1`, termasuk dokumen rahasia kerja | "data sensitif" sebagai ganti; menyamakannya dengan "data pribadi" (tidak semua data peka menunjuk orang); memakainya sebagai kategori hukum | l3-m3-p1 |
+| menyamarkan, disamarkan | mengganti pengenal dengan sebutan atau kode sebelum bahan dipakai, misalnya nama menjadi "Pelanggan A"; gabungan keterangan lain masih bisa menunjuk orangnya | menganggap hasil samaran pasti anonim, apalagi bila daftar kode dan nama masih disimpan; kata sandi, PIN, dan OTP tidak punya versi samaran | l1-m1-p1 (dipakai), l1-m3-p1 (cara membersihkan data) |
+| hasil antara | hasil satu langkah di tengah rantai yang diperiksa atau diolah lagi sebelum menjadi hasil akhir | "output antara"; tertukar dengan "hasil akhir" | l1-m2-p4 |
+| prompt sekali pakai | prompt untuk satu keperluan yang berlaku di percakapan tempat ia ditulis, tidak disimpan sebagai pengaturan asisten (fitur memori bisa membawa sebagian keterangan) | tertukar dengan "instruksi tetap"; "tugas sekali jalan" menyebut sifat tugas, bukan prompt | l3-m2-p1 |
+| galat | kekeliruan pada hasil atau jalannya alur yang dicatat jenis dan jumlahnya saat pengawasan, misalnya harga salah; "batas galat" adalah jumlah yang masih diterima menurut aturan tinjau | "error"; kata "kesalahan" tetap dipakai dalam kalimat umum dan di judul "Kesalahan yang sering terjadi" | l3-m3-p2 |
+
+Sumber definisi yang bukan arti umum (diakses 4 Des 2026, rincian di `docs/loop/RUJUKAN.md`): konektor pada Claude Academy "Connecting your tools"; akses atas namamu pada Microsoft Learn tentang izin dan persetujuan (model layanan Microsoft, layanan lain bisa berbeda); perintah tersembunyi pada OWASP LLM01:2026; kemandirian pada OWASP LLM03:2026; penggantian pengenal pada panduan pseudonimisasi ICO (Inggris, berstatus sedang ditinjau; informasi umum, bukan nasihat hukum). Kunci akses, data peka, hasil antara, prompt sekali pakai, dan galat mengikuti pemakaian di pelajaran.
+
 ## 4. Pasangan yang paling sering tertukar
 
 1. **prompt, perintah, instruksi, permintaan.** Satu prompt memuat instruksi; instruksi memuat perintah. "Permintaan" tetap sah untuk isi email atau permintaan maaf ("tiga kalimat permintaan maaf"). Sebelum L5, pelajaran Level 2 memakai "permintaan" dan "perintah" untuk prompt utuh di 16 tempat, sementara Level 1 memakai "prompt". Sekarang prompt utuh selalu "prompt".
