@@ -28,7 +28,7 @@
       "judul": "Minta langkahnya terlihat, bukan hanya angkanya",
       "paragraf": [
         "Angka tanpa jejak sulit diperiksa. Minta AI menyebut kolom yang dipakai, baris yang dibuang atau diubah beserta alasannya, dan rumus yang bisa kamu tempel di spreadsheet. Pelajaran Academy untuk lembaga nirlaba menyebut AI bisa menulis rumus Excel.",
-        "Halaman bantuan Anthropic tentang alat analisisnya menyebut kode yang dijalankan bisa dilihat untuk memeriksa hasil. Fitur seperti itu tergantung aplikasinya; bila tidak ada, minta saja rumusnya ditulis."
+        "Menurut halaman bantuan Anthropic, asistennya bisa menjalankan kode untuk mengolah berkas data, dan tindakannya bisa kamu tinjau. Fitur seperti itu tergantung aplikasinya; bila tidak ada, minta saja rumusnya ditulis."
       ]
     },
     {

@@ -906,3 +906,37 @@ Sepuluh baris di `docs/loop/GLOSARIUM.md` bagian 3.7 ditulis dengan kata sendiri
 | Google for Developers (id): Kunci sandi | https://developers.google.com/identity/passkeys?hl=id | 4 Des 2026 | kunci akses (istilah passkey versi Google) | Untuk pengembang |
 
 Belum terkonfirmasi atau terbatas: (1) istilah passkey hanya dicek pada satu halaman Microsoft dan satu halaman Google; istilah di perangkat atau penyedia lain tidak diperiksa; (2) tidak ada peraturan Indonesia yang dibaca, jadi "data peka" bukan istilah hukum.
+
+## Audit klaim cepat basi Level 1 dan 2 (slot 5, D2), diakses 4 Des 2026
+Sumber web dibaca lewat ringkasan alat. Tidak ada teks sumber yang disalin.
+
+| Sumber | Pelajaran | Temuan |
+|---|---|---|
+| https://academy.claude.com/courses/ai-fluency-for-nonprofits/understanding-privacy-and-data | l1-m3-p1 | Cocok |
+| https://academy.claude.com/tutorials/what-does-ai-know-about-me | l1-m3-p1 | Cocok |
+| https://academy.claude.com/tutorials/writing-an-ai-diligence-statement | l1-m3-p4, l2-m2-p5, l2-m3-p5 | Cocok |
+| https://academy.claude.com/courses/ai-fluency-framework-foundations/effective-prompting-techniques | l1-m2-p4 | Cocok |
+| https://academy.claude.com/courses/ai-fluency-for-nonprofits/data-analysis-with-ai | l2-m1-p4 | Cocok |
+| https://academy.claude.com/courses/ai-capabilities-and-limitations/knowledge | l1-m3-p3, l2-m2-p1 | Cocok |
+| https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices | l1-m2-p3 sampai p5, l2-m1-p1, l2-m3-p2 | Cocok |
+| https://platform.claude.com/docs/en/build-with-claude/multilingual-support | l2-m3-p4 | Cocok |
+| https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations | l1-m3-p2 | Cocok |
+| https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context | l1-m1-p2 | Memori aktif bawaan pada paket pribadi |
+| https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude | l2-m1-p4 | Pengganti rujukan alat analisis: menjalankan kode, tindakan bisa ditinjau |
+| https://support.google.com/gemini/answer/16598469?hl=en | l1-m1-p2 | Cara mematikan memori; bawaan tidak disebut |
+| https://support.google.com/docs/answer/190843 | l1-m3-p5 | Cocok |
+| https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/prompts/few-shot-examples | l1-m2-p3 | Cocok; diperbarui 1 Des 2026 |
+| https://apastyle.apa.org/blog/cite-generative-ai-references | l1-m3-p4, l2-m2-p5 | Cocok (terbit 9 Sep 2025) |
+| https://apastyle.apa.org/blog/cite-generative-ai-search-software | l1-m3-p4 | Dasar “tidak semua perlu disitasi” |
+| https://apastyle.apa.org/blog/ai-contribution-statement | l1-m3-p4 | Pernyataan wajib hanya bila pengajar atau institusi memintanya (15 Sep 2026) |
+| https://apastyle.apa.org/instructional-aids/ai-contribution-statement.pdf | l1-m3-p4 | Cocok (1 Sep 2026) |
+| https://support.microsoft.com/en-us/excel/copilot/frequently-asked-questions-about-copilot-in-excel | l2-m1-p4 | Cocok; alamat baru |
+| https://support.microsoft.com/en-us/microsoft-365-copilot/evaluate-copilot-output-for-clarity-accuracy-tone-and-coverage | l2-m1-p5 | Cocok; alamat baru |
+| https://support.microsoft.com/en-us/microsoft-365-copilot/validate-a-copilot-generated-decision-brief-before-you-share-it | l2-m1-p5 | Cocok |
+| https://www.priv.gc.ca/en/privacy-topics/technology/artificial-intelligence/ai-chatbots_ind/ | l1-m3-p1 | Cocok (diubah 6 Mei 2025) |
+| https://ico.org.uk/for-organisations/advice-and-services/audits/data-protection-audit-framework/toolkits/artificial-intelligence/human-review/ | l1-m3-p5 | Cocok; spanduk sedang ditinjau |
+| https://www.copyright.gov/newsnet/2025/1060.html | l2-m3-p5 | Cocok |
+| https://bali.antaranews.com/berita/415012/karya-100-persen-ai-tak-dapat-perlindungan-hak-cipta-dari-kemenhum | l2-m3-p5 | Cocok; masih rencana |
+| https://www.antaranews.com/berita/5841895/dpr-pemerintah-kebut-pembahasan-ruu-hak-cipta-sebelum-akhir-tahun | l2-m3-p5 | 9 Nov 2026: masih dibahas, target sebelum 12 Des |
+| https://www.medcom.id/nasional/peristiwa/0kpq9nqK-ruu-hak-cipta-ditargetkan-disahkan-desember-jurnalis-berpeluang-dapat-royalti | l2-m3-p5 | 26 Nov 2026: target paling lambat 15 Des |
+| https://news.detik.com/berita/d-8694954/baleg-dpr-pastikan-ruu-hak-cipta-rampung-17-desember-2026 | l2-m3-p5 | 6 Okt 2026: target paling lambat 17 Des |

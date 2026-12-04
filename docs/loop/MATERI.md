@@ -135,3 +135,34 @@ Catatan untuk audit l3-m3-p2: (a) perilaku bawaan persetujuan bertahap Microsoft
 Untuk penulis pelajaran Level 3 berikutnya (saran, bukan perubahan cakupan): `l3-m2-p4` melanjutkan uji di `l3-m2-p2`, bukan mengulangnya; `l3-m2-p3` merapikan berkas bahan yang sama lalu mengulang lima pertanyaan; `l3-m1-p4` memberi definisi singkat "titik tinjau manusia" dan menunjuk ke Modul 3; `l3-m3-p3` berfokus pada cara menyadari kegagalan dan menautkannya ke pemicu berhenti di `l3-m3-p2`.
 
 4 Des 2026 (slot 5, E2): `l2-m3-p5` diperdalam. Alasan dipilih: contoh paling pendek di Level 2, latihan termasuk paling pendek, tidak ada satu pun sumber Indonesia, empat kalimat di atas 30 kata, dan 19 kata kembar dengan `l2-m2-p5`. Ditambah: bagian hak cipta Indonesia (informasi umum, perlu ditinjau), contoh kasus Indonesia, latihan interaktif lima pasangan, dua soal cek diganti. Id, urutan, dan status tidak berubah. Klaim cepat basi untuk diperiksa pada audit: (a) revisi UU Hak Cipta belum disahkan per 4 Des 2026; (b) pernyataan Menteri Hukum soal karya sepenuhnya AI (Okt 2026) baru rencana pengaturan; (c) laporan U.S. Copyright Office 2025; (d) posisi Oxford dan TEQSA soal detektor.
+
+## Audit klaim cepat basi Level 1 dan 2 (slot 5, D2, 4 Des 2026 malam, cabang `materi-l3`)
+Cakupan: 30 pelajaran disaring dengan pencarian kata (nama produk, fitur, tahun, angka, aturan), lalu klaim tentang produk, fitur, panduan resmi, dan regulasi diperiksa ke sumbernya. Sumber web dibaca lewat ringkasan alat. Rincian URL ada di RUJUKAN.
+
+| Klaim | Pelajaran | Hasil 4 Des 2026 |
+|---|---|---|
+| Fitur memori bisa sudah aktif sejak awal | l1-m1-p2 | Cocok (bantuan Claude: aktif bawaan pada paket pribadi). Halaman Gemini tidak menyebut bawaannya |
+| Model tidak tahu hal sesudah batas pengetahuan kecuali memakai pencarian | l1-m3-p3, l2-m2-p1 | Cocok |
+| Tiga sampai lima contoh; contoh beragam; pemisah | l1-m2-p3 | Cocok (dokumen Claude; halaman Google diperbarui 1 Des 2026) |
+| Pemecahan eksplisit tetap berguna untuk memeriksa hasil antara; pola draf, tinjau, perbaiki | l1-m2-p4, l1-m2-p5 | Cocok |
+| Model penalaran modern makin mampu berpikir bertahap sendiri | l1-m2-p4 | Cocok |
+| Sebagian layanan melatih model dari masukan; hapus percakapan dan minta penghapusan | l1-m3-p1 | Cocok (Claude Academy, kantor privasi Kanada) |
+| Definisi halusinasi; teknik mengurangi, tidak menghilangkan | l1-m3-p2 | Cocok |
+| Pernyataan lima unsur | l1-m3-p4, l2-m2-p5, l2-m3-p5 | Cocok |
+| APA: penulis rujukan perusahaan, tanggal percakapan, prompt tidak masuk daftar, AI bukan penulis, unsur pernyataan kontribusi | l1-m3-p4, l2-m2-p5 | Cocok |
+| APA: tidak semua pemakaian AI perlu disitasi | l1-m3-p4 | Cocok; dasarnya Bagian 2 (bukan Bagian 1). Kalimat diberi contoh yang tepat |
+| Google Docs: versi bisa diberi nama, hapus riwayat permanen | l1-m3-p5 | Cocok (hapus riwayat hanya untuk pemilik berkas dengan akun pribadi) |
+| ICO soal automation bias | l1-m3-p5 | Cocok, tetapi panduan berspanduk sedang ditinjau. Diberi keterangan di pelajaran |
+| Dokumen panjang di bagian atas | l2-m1-p1 | Cocok |
+| “Alat analisis” Anthropic: kode yang dijalankan bisa dilihat | l2-m1-p4 | **Diubah.** Halaman alat analisis tidak ditemukan lewat pencarian; halaman penggantinya menyebut asisten menjalankan kode dan tindakannya bisa ditinjau, tidak tegas menyebut kode bisa dilihat |
+| FAQ Copilot di Excel: tinjau dan verifikasi; hindari keputusan bidang sensitif | l2-m1-p4 | Cocok (alamat halaman berganti) |
+| Empat sudut menilai hasil; klaim tak terlacak belum terkonfirmasi | l2-m1-p5 | Cocok |
+| Sebut bahasa asal dan tujuan; gaya penutur asli; konteks budaya | l2-m3-p4 | Cocok |
+| Uji “tunjukkan prompt ke rekan” | l2-m3-p2 | Cocok |
+| Revisi UU Hak Cipta belum disahkan | l2-m3-p5 | **Diperbarui.** Masih dibahas; berita menyebut target 12, 15, atau 17 Des 2026. Ditambah “ditargetkan Desember 2026” |
+| Menteri Hukum soal karya sepenuhnya AI (rencana) | l2-m3-p5 | Cocok (ANTARA Bali, 7 Okt 2026) |
+| U.S. Copyright Office: prompt saja tidak cukup | l2-m3-p5 | Cocok (laporan 29 Jan 2025) |
+
+**Periksa lagi segera:** status RUU Hak Cipta sesudah 12 dan 17 Des 2026. Bila disahkan, bagian hukum l2-m3-p5 (termasuk soal cek pertama) harus ditinjau ulang oleh orang yang paham hukum.
+
+**Belum terkonfirmasi atau tidak diperiksa ulang:** status dan perubahan UU Pelindungan Data Pribadi (halaman resmi gagal dibuka; l1-m3-p1 hanya menyebut aturan itu ada); halaman privasi Anthropic (tidak terbuka); posisi TEQSA dan Oxford (sudah diperiksa pada E2 siang ini); halaman Microsoft Learn dan Google Cloud soal pemecahan tugas; kategori dampak Microsoft; panduan menulis Kanada; Digital.gov; hasil studi bertanggal (ASIC, Tow Center, Breakstone, Dunlosky, Kestin, Bastani, CMU, Drexel, Sharma) yang tidak termasuk klaim cepat basi.
