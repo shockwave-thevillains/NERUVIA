@@ -120,3 +120,8 @@ Catatan untuk audit l3-m3-p2: (a) perilaku bawaan persetujuan bertahap Microsoft
 
 ## Perdalaman Level 1 dan 2 (cabang `materi-l3`)
 4 Des 2026 (slot 5, E1): `l1-m1-p2` diperdalam. Alasan dipilih: kata paling sedikit di Level 1, 6 bagian, tiga catatan `cek-materi` (opsi benar terpanjang, posisi jawaban sama, frasa kembar dengan `l1-m1-p1`). Id, urutan, dan status tidak berubah. Klaim cepat basi untuk diperiksa pada audit: (a) fitur memori bisa sudah aktif secara bawaan; (b) angka uji Tow Center Maret 2025 (lebih dari 60 persen) hanya untuk uji itu.
+
+## Celah kurikulum Level 3 (slot 4, kerja G, cabang `materi-l3`)
+4 Des 2026: tinjauan celah topik dan urutan prasyarat ada di `docs/riset/celah-level3-04des.md`. Empat usulan pelajaran (U1 sampai U4) menunggu keputusan Master (PERLU-KEPUTUSAN butir G-L3); belum ada yang masuk `kursus.json`.
+
+Untuk penulis pelajaran Level 3 berikutnya (saran, bukan perubahan cakupan): `l3-m2-p4` melanjutkan uji di `l3-m2-p2`, bukan mengulangnya; `l3-m2-p3` merapikan berkas bahan yang sama lalu mengulang lima pertanyaan; `l3-m1-p4` memberi definisi singkat "titik tinjau manusia" dan menunjuk ke Modul 3; `l3-m3-p3` berfokus pada cara menyadari kegagalan dan menautkannya ke pemicu berhenti di `l3-m3-p2`.

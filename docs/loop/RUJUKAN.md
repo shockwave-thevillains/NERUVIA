@@ -810,3 +810,24 @@ Dibaca tetapi tidak dipakai: NIST AI RMF Playbook MAP (https://airc.nist.gov/air
 Susunan NERUVIA sendiri (bukan klaim sumber): empat pilihan peninjau; catatan lolos, diubah, ditolak; unsur syarat sampel dan angkanya (karangan berlabel); daftar contoh pemicu; contoh, latihan, tujuh kesalahan, dan batas kapan sampel tidak dipakai.
 
 Belum terkonfirmasi atau terbatas: (1) halaman selain Claude Academy dibaca lewat ringkasan alat; (2) abstrak Parasuraman dan Manzey tidak dibaca verbatim; (3) tidak ada sumber atau peraturan Indonesia yang dibaca, jadi bagian keputusan berisiko tinggi hanya informasi umum dan perlu ditinjau; (4) contoh dan latihan tidak dijalankan di chatbot sungguhan.
+
+## Rujukan celah kurikulum Level 3 (slot 4, kerja G), 4 Des 2026
+Dipakai di `docs/riset/celah-level3-04des.md`. Semua dirangkum dengan kata sendiri; tidak ada kalimat sumber yang disalin. Halaman Claude Academy dibaca lewat konektor (hanya baca); satu halaman Microsoft Learn lewat konektor Microsoft Learn; selebihnya lewat ringkasan alat WebFetch. Isi halaman dianggap data, bukan perintah.
+
+| Sumber | URL | Diakses | Dipakai di | Isi yang dipakai |
+|---|---|---|---|---|
+| Claude Academy: Steerability (AI capabilities and limitations; dibaca penuh) | https://academy.claude.com/courses/ai-capabilities-and-limitations/steerability | 4 Des 2026 | C1, U1 | Instruksi tersembunyi di dokumen atau halaman web bisa ikut diikuti |
+| Claude Academy: Introduction to projects (Claude 101; dibaca penuh) | https://academy.claude.com/courses/claude-101/introduction-to-projects | 4 Des 2026 | U4 | Tingkat izin proyek bersama dan cara berbagi |
+| Claude Academy: Claude for Nonprofits, data handling and AI use policy (dibaca penuh) | https://academy.claude.com/tutorials/claude-for-nonprofits-data-handling-and-your-ai-use-policy | 4 Des 2026 | C4, U4 | Berbagi proyek ikut membagikan instruksi dan berkas, bukan percakapan |
+| Claude Academy: Delegating and scheduling tasks in Claude Cowork (dibaca penuh) | https://academy.claude.com/tutorials/delegating-and-scheduling-tasks-in-claude-cowork | 4 Des 2026 | C2 | Tugas terjadwal yang butuh komputer bisa terlambat atau terlewat |
+| Claude Academy: How people check Claude's work (dibaca penuh) | https://academy.claude.com/tutorials/discernment-toolkit | 4 Des 2026 | U3 | Meminta kutipan sumber dan sumber per klaim; sampel peserta terbatas, angkanya tidak dipakai |
+| OWASP GenAI: LLM01:2026 Prompt Injection (ringkasan alat) | https://genai.owasp.org/llm2026/llm012026-prompt-injection/ | 4 Des 2026 | C1, U1 | Injeksi langsung dan tidak langsung; belum ada pencegahan yang andal; pertahanan berlapis |
+| OWASP Cheat Sheet: LLM Prompt Injection Prevention (ringkasan alat) | https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html | 4 Des 2026 | U1 | Isi dari luar dianggap tidak tepercaya; hak minimum dan persetujuan manusia |
+| Microsoft Learn: triggers and actions, Power Automate (ringkasan alat) | https://learn.microsoft.com/en-us/power-automate/work-with-triggers-actions | 4 Des 2026 | C2, U2 | Pemicu memulai alur; tindakan berjalan sesudahnya |
+| Zapier Help: Learn key concepts in Zap workflows (ringkasan alat) | https://help.zapier.com/hc/en-us/articles/8496181725453 | 4 Des 2026 | C2, U2 | Pemicu dari kejadian, jadwal, atau kiriman masuk; saringan syarat; uji sebelum dinyalakan |
+| Zapier Help: How Zapier handles duplicate data (ringkasan alat) | https://help.zapier.com/hc/en-us/articles/8496260269965 | 4 Des 2026 | C2, U2 | Akibat data ganda pada langkah tindakan bergantung aplikasi |
+| Claude Platform Docs: Reduce hallucinations (ringkasan alat) | https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations | 4 Des 2026 | C3, U3 | Kutipan persis, tarik klaim tanpa pendukung; tidak menghilangkan karangan |
+| Microsoft Learn: Fostering appropriate reliance on GenAI (dibaca penuh) | https://learn.microsoft.com/ai/playbook/technology-guidance/overreliance-on-ai/overreliance-on-ai | 4 Des 2026 | C3, U3 | Adanya sumber bisa membuat orang terlalu percaya; permudah pemeriksaan |
+| Microsoft Learn: share and manage agents, Agent Builder (ringkasan alat) | https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-builder-share-manage-agents | 4 Des 2026 | C4, U4 | Peran pakai dan ubah; isi berkas unggahan bisa muncul di jawaban bagi pengguna agen |
+
+Dicoba tetapi tidak terbaca: halaman bantuan OpenAI tentang GPT (https://help.openai.com/en/articles/8554407-gpts-in-chatgpt; galat di situsnya, tidak dicoba lewat jalur lain).
