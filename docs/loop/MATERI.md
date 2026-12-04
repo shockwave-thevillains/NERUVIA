@@ -217,3 +217,32 @@ Id, status, struktur, dan `kursus.json` tidak berubah. Kedua pelajaran 1.098 kat
 **Periksa lagi:** (a) pengalihan GPT kustom dan Gems sesudah 11 dan 17 Des 2026 (kalimat “Per 4 Desember 2026” di p1 bagian 3); (b) saran Anthropic tentang Opus 4.5 dan 4.6 cepat basi; pertimbangkan membuang kalimat itu saat sunting karena terlalu khusus untuk pemula.
 
 **Tidak diperiksa:** halaman Gemini “Get started with Gems” dan Microsoft “Declarative agents overview” (tidak ada klaim yang hanya bergantung pada keduanya); halaman web selain Claude Academy dan Microsoft Learn dibaca lewat ringkasan alat; contoh dan latihan tidak dijalankan di chatbot sungguhan.
+
+## Audit fakta Level 3 Modul 3 (slot 3, kerja D, 4 Des 2026 malam, cabang `materi-l3`)
+Cakupan: `l3-m3-p1` dan `l3-m3-p2` (bagian, contoh, latihan, latihan interaktif p1, cek, ringkasan). p3 sampai p5 belum ditulis. Sumber di RUJUKAN. Tiga temuan disunting; tidak ada angka atau nama fitur yang keliru.
+
+| Klaim | Pelajaran | Hasil 4 Des 2026 |
+|---|---|---|
+| Konektor bisa mencari, membaca, dan pada sebagian sambungan bertindak atas namamu; jangkauan mengikuti hak akun | p1 | Cocok |
+| Microsoft Graph: akses aplikasi tanpa pengguna jauh lebih luas dan perlu persetujuan admin | p1 | Cocok |
+| Bantuan akun Google: hak lihat dan salin atau ubah dan hapus; jangan beri kata sandi; mencabut akses tidak otomatis menghapus data yang sudah diambil | p1 | Cocok (kini dibaca ulang, melengkapi catatan slot 3 kerja B) |
+| “Periksa nama pembuat aplikasinya” | p1 bagian 2 | **Diubah.** Dokumentasi Microsoft memperingatkan nama dan domain aplikasi bisa ditiru. Kini: periksa siapa pembuatnya, sebab nama aplikasi bisa ditiru |
+| NIST: izin minimum; OWASP: fungsi, izin, kemandirian berlebihan; otorisasi tidak diserahkan ke model | p1 | Cocok |
+| OWASP LLM06:2025: contoh email berisi perintah tersembunyi, hak baca saja, kirim manual | p1 | Cocok. Daftar 2026 sudah ada (LLM03:2026); teks pelajaran tidak menyebut nomor |
+| Folder kerja tersendiri, uji pada salinan, cadangan | p1 | Cocok |
+| Ganti kata sandi tidak mempan terhadap persetujuan aplikasi jahat; Google: pemutusan karena ganti kata sandi hanya disebut untuk token berizin Gmail | p1 interaktif | Cocok (halaman Google bertanggal 19 Nov 2026) |
+| PS-5 meminta peninjauan akses saat pindah tugas | p1 interaktif | Cocok, kini dibaca di publikasi NIST SP 800-53 Rev. 5 (sebelumnya hanya salinan FedRAMP) |
+| Masukan sama bisa beda hasil; draf rapi belum tentu benar; AI menyarankan pembayaran, pemilik memutuskan; kemandirian sebanding keandalan | p2 | Cocok |
+| OWASP: tindakan berdampak besar disetujui manusia sebelum dijalankan | p2 | Cocok |
+| Parasuraman dan Manzey (2010): pada pemula maupun ahli | p2 | Cocok menurut abstrak di TRID |
+| Goddard dkk.: “bukti manfaat pelatihan masih campuran” | p2 | **Diubah.** Simpulan tinjauan itu menyatakan pelatihan memperbaiki ketergantungan yang pantas, sementara bagian pembahasan mencatat studi tanpa pengaruh. Kini kedua sisi disebut |
+| ICO: beban peninjau masuk akal; pembatalan dicatat beserta alasan | p2 | Cocok. **Ditambah:** panduan itu sedang ditinjau (spanduk di halaman) |
+| NIST AI RMF, MANAGE 2.4 | p2 | Cocok (versi 1.0) |
+| Microsoft: tahap AI yang gagal memutuskan secara bawaan diteruskan; fitur pratinjau | p2 | Cocok, masih pratinjau |
+| Rujukan silang: lima kelompok data (l1-m3-p1), cek antarlangkah, tokoh Bima | p1, p2 | Cocok |
+
+Beberapa kalimat p2 dipendekkan agar tetap 1.100 kata (p1 1.060). Id, status, struktur, soal, dan `kursus.json` tidak berubah.
+
+**Periksa lagi:** (a) persetujuan bertahap Microsoft masih pratinjau, perilaku bawaannya cepat basi; (b) panduan ICO bisa berubah karena Data (Use and Access) Act; (c) NIST menyatakan AI RMF 1.0 sedang direvisi (catatan audit l3-m1, tidak dibaca ulang di sini).
+
+**Belum terkonfirmasi atau tidak diperiksa:** abstrak PubMed Parasuraman dan Manzey tidak terbuka dan teks penuhnya tidak dibaca; tidak ada sumber atau peraturan Indonesia yang dibaca, jadi bagian data pelanggan dan keputusan berisiko tinggi tetap informasi umum dan perlu ditinjau; contoh dan latihan tidak dijalankan di chatbot sungguhan.

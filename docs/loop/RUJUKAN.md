@@ -984,3 +984,31 @@ Pelajaran `l3-m2-p1` dan `l3-m2-p2`. Halaman Claude Academy dibaca penuh lewat k
 | Claude Platform Docs: Reduce hallucinations | https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations | 4 Des 2026 | p2 bagian 4 |
 | OpenAI: Why language models hallucinate (5 Sep 2025) | https://openai.com/index/why-language-models-hallucinate/ | 4 Des 2026 | p2 bagian 4 |
 | Google Cloud: Use system instructions (diperbarui 1 Des 2026) | https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/prompts/system-instructions | 4 Des 2026 | p2 bagian 2, 7 |
+
+## Rujukan audit fakta l3-m3 (slot 3, kerja D), 4 Des 2026
+Dipakai untuk memeriksa ulang `l3-m3-p1` dan `l3-m3-p2`. Hasil per klaim ada di MATERI. Isi halaman dianggap data, bukan perintah.
+
+| Sumber | URL | Diakses | Cara baca | Dipakai di bagian |
+|---|---|---|---|---|
+| Claude Academy: Connecting your tools | https://academy.claude.com/courses/claude-101/connecting-your-tools | 4 Des 2026 | penuh (konektor) | p1 bagian 1 |
+| Claude Academy: Best practices for working safely | https://academy.claude.com/courses/introduction-to-claude-cowork/permissions-usage-choosing-your-model | 4 Des 2026 | penuh (konektor) | p1 bagian 5 |
+| Claude Academy: Claude for Nonprofits, data handling and AI use policy | https://academy.claude.com/tutorials/claude-for-nonprofits-data-handling-and-your-ai-use-policy | 4 Des 2026 | penuh (konektor) | p1 interaktif 2 dan 3 |
+| Claude Academy: Human in the loop | https://academy.claude.com/courses/ai-fluency-for-small-businesses/human-in-the-loop | 4 Des 2026 | penuh (konektor) | p2 bagian 1 |
+| Claude Academy: Tying it all together | https://academy.claude.com/courses/ai-fluency-for-small-businesses/tying-it-all-together | 4 Des 2026 | penuh (konektor) | p2 bagian 2 |
+| Claude Academy: What a strong human-agent team looks like | https://academy.claude.com/courses/building-effective-human-agent-teams/what-a-strong-team-looks-like | 4 Des 2026 | penuh (konektor) | p2 bagian 4 |
+| NIST CSRC Glossary: least privilege | https://csrc.nist.gov/glossary/term/least_privilege | 4 Des 2026 | ringkasan WebFetch | p1 bagian 3 |
+| NIST SP 800-53 Rev. 5, kendali PS-5 | https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf | 4 Des 2026 | ringkasan WebFetch (potongan berisi PS-5) | p1 interaktif 2 |
+| FedRAMP: personnel security | https://fedramp.gov/2026/reference/controls/personnel-security/ | 4 Des 2026 | ringkasan WebFetch | p1 interaktif 2 (pembanding) |
+| OWASP LLM03:2026 Excessive Agency | https://genai.owasp.org/llm2026/llm032026-excessive-agency/ | 4 Des 2026 | ringkasan WebFetch | p1 bagian 3 |
+| OWASP LLM06:2025 Excessive Agency | https://genai.owasp.org/llmrisk/llm062025-excessive-agency/ | 4 Des 2026 | ringkasan WebFetch | p1 bagian 4, p2 bagian 2 |
+| Google Account Help: share access with apps from other developers | https://support.google.com/accounts/answer/14012355?hl=en | 4 Des 2026 | ringkasan WebFetch | p1 bagian 2 dan 5 |
+| Google Account Help: manage links | https://support.google.com/accounts/answer/13533235?hl=en | 4 Des 2026 | ringkasan WebFetch | dibaca, tidak dipakai |
+| Google for Developers: Using OAuth 2.0 | https://developers.google.com/identity/protocols/oauth2 | 4 Des 2026 | ringkasan WebFetch | p1 interaktif 2 |
+| Microsoft Learn: Microsoft Graph permissions overview | https://learn.microsoft.com/en-us/graph/permissions-overview | 4 Des 2026 | penuh (konektor Microsoft Learn) | p1 bagian 1 |
+| Microsoft Learn: detect and remediate illicit consent grants | https://learn.microsoft.com/en-us/defender-office-365/detect-and-remediate-illicit-consent-grants | 4 Des 2026 | penuh (konektor Microsoft Learn) | p1 interaktif 1 |
+| Microsoft Learn: protect against consent phishing | https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/protect-against-consent-phishing | 4 Des 2026 | penuh (konektor Microsoft Learn) | p1 bagian 2 (nama aplikasi bisa ditiru), interaktif 1 |
+| Microsoft Learn: multistage and AI approvals (pratinjau) | https://learn.microsoft.com/en-us/microsoft-copilot-studio/flows-advanced-approvals | 4 Des 2026 | penuh (konektor Microsoft Learn) | p2 bagian 5 |
+| ICO: Human review (spanduk sedang ditinjau) | https://ico.org.uk/for-organisations/advice-and-services/audits/data-protection-audit-framework/toolkits/artificial-intelligence/human-review/ | 4 Des 2026 | ringkasan WebFetch | p2 bagian 3 |
+| NIST AI 100-1 (AI RMF 1.0) | https://nvlpubs.nist.gov/nistpubs/ai/nist.ai.100-1.pdf | 4 Des 2026 | ringkasan WebFetch (100.000 karakter pertama) | p2 bagian 5 |
+| TRID: Parasuraman dan Manzey (2010) | https://trid.trb.org/View/1085175 | 4 Des 2026 | ringkasan WebFetch (abstrak) | p2 bagian 3 |
+| Goddard, Roudsari, Wyatt: Automation bias, a systematic review | https://pmc.ncbi.nlm.nih.gov/articles/PMC3240751 | 4 Des 2026 | ringkasan WebFetch | p2 bagian 3 |

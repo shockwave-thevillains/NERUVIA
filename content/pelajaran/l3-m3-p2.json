@@ -13,22 +13,22 @@
     {
       "judul": "Taruh sebelum akibatnya terjadi",
       "paragraf": [
-        "Tandai tiap langkah yang keluar dari mejamu atau sulit dibatalkan: mengirim pesan, membayar, menghapus, mengubah catatan induk, atau menerbitkan sesuatu. Tinjauan berada tepat sebelum langkah itu. Melihat daftar terkirim sesudahnya tidak mencegah apa pun.",
+        "Tandai tiap langkah yang keluar dari mejamu atau sulit dibatalkan: mengirim pesan, membayar, menghapus, mengubah catatan induk, atau menerbitkan sesuatu. Tinjau tepat sebelum langkah itu. Melihat daftar terkirim sesudahnya tidak mencegah apa pun.",
         "OWASP, komunitas keamanan aplikasi, menyarankan agar tindakan berdampak besar oleh asisten AI disetujui manusia sebelum dijalankan. Dalam contoh usaha daging di Claude Academy, AI hanya menyarankan pembayaran; pemiliknya yang memutuskan."
       ]
     },
     {
       "judul": "Bekali peninjau supaya bisa menolak",
       "paragraf": [
-        "Tunjuk peninjau dan penggantinya. Tampilkan bahan asli di samping hasil AI, beserta beberapa hal yang wajib dicocokkan, misalnya nama, jumlah, tanggal, dan janji. Beri waktu serta wewenang untuk menolak.",
-        "Parasuraman dan Manzey (2010) menyimpulkan bahwa pemula maupun ahli bisa terlalu bersandar pada alat bantu otomatis. Tinjauan lain oleh Goddard dkk. menilai bukti manfaat pelatihan masih campuran. Keduanya bukan tentang chatbot, tetapi niat teliti saja jangan diandalkan.",
-        "ICO, otoritas perlindungan data Inggris, menyarankan beban kerja peninjau yang masuk akal. Ia juga menyarankan pembatalan keputusan AI dicatat beserta alasannya."
+        "Tunjuk peninjau dan penggantinya. Tampilkan bahan asli di samping hasil AI, beserta hal yang wajib dicocokkan, misalnya nama, jumlah, tanggal, dan janji. Beri waktu serta wewenang untuk menolak.",
+        "Parasuraman dan Manzey (2010) menyimpulkan pemula maupun ahli bisa terlalu bersandar pada alat bantu otomatis. Tinjauan lain oleh Goddard dkk. menilai pelatihan dapat membantu, meski ada studi yang tidak menemukan pengaruhnya. Keduanya bukan tentang chatbot, tetapi niat teliti saja jangan diandalkan.",
+        "ICO, otoritas perlindungan data Inggris, menyarankan beban kerja peninjau yang masuk akal. Sarannya juga: catat pembatalan keputusan AI beserta alasannya. Panduan itu sedang ditinjau per Desember 2026."
       ]
     },
     {
       "judul": "Tinjau semua dulu, baru pertimbangkan sampel",
       "paragraf": [
-        "Pada masa awal, periksa semua hasil. Catat tiap hasil: lolos, diubah, atau ditolak, beserta jenis galatnya. Catatan itulah bukti untuk melonggarkan atau memperketat pengawasan.",
+        "Pada masa awal, periksa semua hasil. Catat tiap hasil: lolos, diubah, atau ditolak, beserta jenis galatnya. Itulah bukti untuk melonggarkan atau memperketat pengawasan.",
         "Tinjau sampel berarti memeriksa sebagian hasil secara berkala. Tulis syaratnya dulu: jenis kasus, jumlah contoh, batas galat, cara memilih sampel, dan kapan kembali meninjau semua. Misalnya, setelah 50 balasan rutin tanpa galat serius, periksa setiap balasan kelima. Angka itu karangan untuk contoh, bukan standar. Kasus yang tidak biasa tetap diperiksa satu per satu.",
         "Claude Academy menyarankan kemandirian mengikuti keandalan yang terbukti, lalu diperluas dengan sengaja."
       ]
@@ -36,9 +36,9 @@
     {
       "judul": "Tulis pemicu berhenti sejak awal",
       "paragraf": [
-        "Pemicu adalah kejadian yang langsung membuat alur ditahan. Contohnya: satu pesan salah alamat, data pribadi ikut tersalin, galat melewati batas, bentuk data sumber berubah, atau antrean tinjau menumpuk.",
+        "Pemicu adalah kejadian yang langsung menahan alur. Contohnya: satu pesan salah alamat, data pribadi ikut tersalin, galat melewati batas, bentuk data sumber berubah, atau antrean tinjau menumpuk.",
         "Sesudahnya, tahan kiriman, kerjakan manual, beri tahu penanggung jawab, dan sebut siapa yang boleh menyalakan lagi. Kerangka sukarela dari NIST, lembaga standar Amerika Serikat, memuat perlunya mekanisme dan penanggung jawab untuk menonaktifkan sistem AI yang menyimpang dari tujuannya.",
-        "Diam bukan setuju. Periksa nasib hasil yang tidak diputuskan. Dokumentasi Microsoft tentang persetujuan bertahap, fitur pratinjau saat dibaca 4 Desember 2026, menyebut bahwa tahap AI yang gagal memutuskan secara bawaan diteruskan ke tahap berikutnya. Atur agar hasil tanpa keputusan ditahan."
+        "Diam bukan setuju. Periksa nasib hasil yang tidak diputuskan. Dokumentasi Microsoft tentang persetujuan bertahap, fitur pratinjau saat dibaca 4 Desember 2026, menyebut tahap AI yang gagal memutuskan secara bawaan diteruskan ke tahap berikutnya. Atur agar hasil tanpa keputusan ditahan."
       ]
     },
     {
