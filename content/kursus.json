@@ -375,6 +375,47 @@
               "isi": "belum"
             }
           ]
+        },
+        {
+          "id": "l3-m3",
+          "judul": "Otomasi yang aman dan bisa dipertanggungjawabkan",
+          "pelajaran": [
+            {
+              "id": "l3-m3-p1",
+              "judul": "Izin akses dan data",
+              "jenis": "Praktik",
+              "xp": 20,
+              "isi": "draf"
+            },
+            {
+              "id": "l3-m3-p2",
+              "judul": "Titik tinjau manusia",
+              "jenis": "Praktik",
+              "xp": 20,
+              "isi": "belum"
+            },
+            {
+              "id": "l3-m3-p3",
+              "judul": "Kegagalan umum dan cara memantau",
+              "jenis": "Konsep",
+              "xp": 10,
+              "isi": "belum"
+            },
+            {
+              "id": "l3-m3-p4",
+              "judul": "Keterbukaan dan aturan pakai di tim atau usaha kecil",
+              "jenis": "Praktik",
+              "xp": 20,
+              "isi": "belum"
+            },
+            {
+              "id": "l3-m3-p5",
+              "judul": "Proyek akhir: rancang satu otomasi dari awal sampai pemeliharaan",
+              "jenis": "Latihan",
+              "xp": 30,
+              "isi": "belum"
+            }
+          ]
         }
       ]
     }

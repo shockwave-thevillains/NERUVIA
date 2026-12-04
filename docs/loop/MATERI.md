@@ -96,3 +96,15 @@ Judul dan urutan mengikuti `docs/riset/kurikulum-level3.md` bagian 4. Modul ini 
 
 Catatan untuk audit: l3-m2-p1 bagian 3 menyebut pengalihan asisten kustom lama di OpenAI (11 Des 2026) dan Google (17 Nov dan 17 Des 2026) per 4 Des 2026. Periksa ulang setelah tanggal-tanggal itu.
 
+## Level 3 · Modul 3 · Otomasi yang aman dan bisa dipertanggungjawabkan (cabang `materi-l3`, mulai 4 Des 2026)
+Judul dan urutan mengikuti `docs/riset/kurikulum-level3.md` bagian 4. Modul ini sudah masuk `kursus.json`; Level 3 tetap `segera`. Jenis dan XP tiap pelajaran adalah tafsiran run, belum disetujui Master.
+
+| No | Pelajaran | Jenis | Status |
+|---|---|---|---|
+| 1 | Izin akses dan data | Praktik | DRAF (4 Des 2026) |
+| 2 | Titik tinjau manusia | Praktik | belum |
+| 3 | Kegagalan umum dan cara memantau | Konsep | belum |
+| 4 | Keterbukaan dan aturan pakai di tim atau usaha kecil | Praktik | belum |
+| 5 | Proyek akhir: rancang satu otomasi dari awal sampai pemeliharaan | Latihan | belum |
+
+Catatan untuk audit: l3-m3-p1 memuat saran tentang data pelanggan sebagai informasi umum (perlu ditinjau, bukan nasihat hukum). Klaim OWASP merujuk entri LLM03:2026 dan contoh dari LLM06:2025.

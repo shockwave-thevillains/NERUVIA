@@ -1,0 +1,104 @@
+{
+  "id": "l3-m3-p1",
+  "status": "draf",
+  "tujuan": "Setelah pelajaran ini, kamu bisa mendaftar izin yang diminta sebuah otomasi, memangkasnya sampai sekecil mungkin, dan menentukan cara serta waktu mencabutnya.",
+  "bagian": [
+    {
+      "judul": "Menyambungkan alat berarti memberi akses",
+      "paragraf": [
+        "Menyambungkan AI ke email atau folder biasanya dimulai dengan masuk akun, lalu menyetujui daftar izin. Pelajaran Claude Academy tentang konektor menjelaskan bahwa setelahnya AI bisa mencari, membaca, dan pada sebagian sambungan bertindak atas namamu.",
+        "Bila aksesnya atas namamu, jangkauannya dibatasi hak akunmu. Hak itu bisa lebih luas dari dugaanmu, misalnya folder bersama satu tim. Dokumentasi Microsoft juga mengenal akses aplikasi tanpa pengguna, yang bisa jauh lebih luas dan perlu persetujuan admin."
+      ]
+    },
+    {
+      "judul": "Baca layar izin sebelum menekan setuju",
+      "paragraf": [
+        "Pisahkan tiap izin menjadi dua hal: data apa, dan boleh diapakan. Cari kata kerjanya: melihat, membuat, mengubah, menghapus, mengirim, atau membagikan. Bantuan akun Google menjelaskan bahwa aplikasi bisa meminta hak melihat dan menyalin data, atau juga membuat, mengubah, dan menghapusnya. Jadi “hanya melihat” pun bisa berarti datanya tersalin.",
+        "Bantuan itu juga menyarankan tidak memberikan kata sandimu kepada aplikasi pihak ketiga. Pakai jalur persetujuan resmi, dan periksa nama pembuat aplikasinya."
+      ]
+    },
+    {
+      "judul": "Izin sekecil mungkin",
+      "paragraf": [
+        "NIST, lembaga standar Amerika Serikat, mengartikan prinsip ini begini: tiap pengguna atau proses hanya diberi akses minimum untuk tugasnya. Kalau tugasnya meringkas, hak membaca mungkin sudah cukup.",
+        "OWASP, komunitas keamanan aplikasi, menyebut tiga akar tindakan merugikan oleh asisten AI: fungsi, izin, dan kemandirian yang berlebihan. Tanyakan satu per satu: fungsi apa yang tidak dipakai, data mana yang tidak perlu, dan tindakan mana yang harus menunggu persetujuanmu?",
+        "Kalimat “jangan menghapus” di instruksi bukan pengganti izin tanpa hak hapus. Arahan bisa diabaikan atau disalahpahami model."
+      ]
+    },
+    {
+      "judul": "Tulisan orang lain ikut masuk",
+      "paragraf": [
+        "Asisten yang membaca email juga membaca tulisan pengirimnya. OWASP memberi contoh email berisi perintah tersembunyi yang membuat asisten mencari data peka lalu meneruskannya. Hak baca saja dan pengiriman manual menutup jalur kirim itu, tetapi ringkasannya masih bisa dipengaruhi sehingga perlu kamu periksa.",
+        "Ingat lima kelompok data dari Level 1. Jangan biarkan asisten membaca kata sandi, PIN, atau OTP, yang sering tersimpan di kotak masuk pribadi. Nomor identitas atau rekening, data kesehatan, data orang lain, dan dokumen rahasia hanya boleh dijangkau bila perlu dan diizinkan."
+      ]
+    },
+    {
+      "judul": "Pisahkan, catat, dan cabut",
+      "paragraf": [
+        "Claude Academy menyarankan folder kerja tersendiri dan uji coba pada salinan. Simpan cadangan berkas yang tidak bisa dibuat ulang.",
+        "Buat kartu izin: tugas, data, kata kerja yang diizinkan, penanggung jawab, tanggal tinjau, dan cara mencabut. Cabut saat tugas selesai atau alatnya tidak dipakai lagi.",
+        "Menurut bantuan akun Google, mencabut akses menghentikan akses berikutnya, tetapi tidak otomatis menghapus data yang sudah disalin pengembang. Mintalah penghapusan bila perlu."
+      ]
+    },
+    {
+      "judul": "Kesalahan yang sering terjadi",
+      "paragraf": [
+        "Pertama, menyetujui semua izin supaya cepat. Kedua, memakai akun pribadi atau akun admin untuk uji coba. Ketiga, memberi seluruh penyimpanan online padahal tugasnya hanya satu folder. Keempat, mengira instruksi sudah membatasi hak. Kelima, lupa mencabut sambungan lama. Keenam, mengira mencabut akses ikut menghapus salinan."
+      ]
+    },
+    {
+      "judul": "Kapan jangan disambungkan",
+      "paragraf": [
+        "Tunda bila izinnya tidak kamu pahami, pembuat aplikasinya tidak jelas, atau alat hanya menawarkan akses jauh lebih luas dari kebutuhan. Tunda juga bila sumbernya memuat data peka yang tidak bisa dipisahkan.",
+        "Untuk akun kantor atau data pelanggan, minta izin pengelola lebih dulu. Ini informasi umum, bukan nasihat hukum. Menempel salinan yang sudah dibersihkan sering cukup untuk tugas kecil."
+      ]
+    }
+  ],
+  "contoh": {
+    "judul": "Contoh berpasangan (cerita fiktif)",
+    "teks": "Bima, tokoh fiktif, staf admin Toko Pena Biru (fiktif), ingin ringkasan pesanan dari email setiap pagi. Versi kurang baik: ia menyambungkan email pribadinya dan seluruh penyimpanan online, lalu menyetujui hak baca, kirim, dan hapus “supaya tidak repot nanti”. Versi baik: ia meminta pemilik toko menyetujui satu alamat khusus pesanan, termasuk bahwa alat akan membaca data pembeli. Alat diberi hak baca saja untuk alamat itu, tanpa akses penyimpanan. Balasan ke pembeli ia kirim sendiri. Kartu izinnya berbunyi: “Tugas: ringkas pesanan. Yang dijangkau: email pesanan. Boleh: baca. Penanggung jawab: Bima. Tinjau: tiap tanggal 1. Cabut: lewat pengaturan keamanan akun.” Bila alat tidak menyediakan hak baca saja, ia menempel salinan pesanan yang nama dan kontaknya sudah diganti. Bedanya: versi baik mengikuti tugas, sehingga kerusakan yang mungkin terjadi lebih kecil dan pencabutannya jelas."
+  },
+  "latihan": {
+    "petunjuk": "Kerjakan di chatbot AI mana pun tanpa menyambungkan akun apa pun; pakai usaha karanganmu sendiri. Tahap 1 (coba): tulis satu tugas, misalnya mengingatkan jadwal piket, lalu tanyakan “izin apa yang dibutuhkan?” Simpan jawabannya. Tahap 2 (perbaiki): buat tabel sumber data dan enam kata kerja dari pelajaran ini. Centang yang dibutuhkan tiap langkah. Lalu minta AI menantang tiap centang: “Apa yang gagal bila izin ini dibuang?” Tahap 3 (bandingkan): bandingkan dengan jawaban pertama, pangkas izinnya, dan tulis kartu izin. Daftar periksa: (1) tanpa data pribadi; (2) data dan kata kerja disebut terpisah; (3) hak hapus, kirim, dan bagikan punya alasan atau dibuang; (4) uji direncanakan pada salinan; (5) penanggung jawab, tanggal tinjau, dan cara mencabut terisi."
+  },
+  "cek": [
+    {
+      "tanya": "Apa arti prinsip izin sekecil mungkin?",
+      "opsi": [
+        "Memberi semua izin sekali saja agar tidak ditanya berulang kali",
+        "Memberi hanya akses minimum yang dibutuhkan untuk menjalankan tugas",
+        "Memberi akses penuh lalu menulis larangan di dalam instruksi",
+        "Menolak setiap sambungan alat, apa pun tugas yang dikerjakan"
+      ],
+      "benar": 1,
+      "jelas": "Akses mengikuti kebutuhan tugas. Opsi pertama dan ketiga keliru karena haknya tetap luas. Opsi keempat berlebihan, sebab akses minimum yang perlu boleh diberikan."
+    },
+    {
+      "tanya": "Mengapa asisten yang hanya perlu meringkas email sebaiknya tidak diberi hak mengirim?",
+      "opsi": [
+        "Karena hak kirim pasti membuat ringkasan menjadi jauh lebih panjang",
+        "Karena hak baca saja sudah menghapus semua risiko dari email jahat",
+        "Karena isi email yang menipu bisa memicu pengiriman yang tidak kamu mau",
+        "Karena asisten AI tidak mampu menyusun draf balasan untuk email"
+      ],
+      "benar": 2,
+      "jelas": "Tanpa hak kirim, perintah tersembunyi tidak bisa memakai jalur itu. Opsi lain keliru: panjang ringkasan tidak terkait, risiko tidak hilang seluruhnya, dan draf tetap bisa disusun."
+    },
+    {
+      "tanya": "Ayu (tokoh fiktif) selesai menguji aplikasi perapi kontak, lalu tidak memakainya lagi. Aplikasi itu sempat menyalin daftar kontak fiktifnya. Apa langkah yang paling tepat?",
+      "opsi": [
+        "Menghapus ikon aplikasi dari ponsel dan menganggap semuanya sudah beres",
+        "Membiarkan aksesnya karena aplikasi yang tidak dibuka tidak berbahaya",
+        "Mengganti nama folder kontak agar aplikasi tidak menemukannya lagi",
+        "Mencabut akses di pengaturan akun, lalu meminta pengembang menghapus salinan"
+      ],
+      "benar": 3,
+      "jelas": "Pencabutan menghentikan akses berikutnya, sedangkan salinan perlu diminta hapus. Menghapus ikon belum tentu mencabut izin, membiarkan menyisakan akses, dan ganti nama bukan pencabutan."
+    }
+  ],
+  "ringkasan": [
+    "Sebelum menyetujui sambungan, sebut data apa yang dijangkau dan boleh diapakan: lihat, buat, ubah, hapus, kirim, atau bagikan.",
+    "Pangkas fungsi, izin, dan kemandirian sampai sekadar cukup, lalu pisahkan data kerja dan uji pada salinan.",
+    "Tulis kartu izin, tinjau berkala, dan cabut yang tidak dipakai; salinan yang sudah diambil bisa tetap ada."
+  ]
+}

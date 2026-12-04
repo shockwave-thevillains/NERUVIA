@@ -114,6 +114,10 @@ Empat kata kerja dipakai untuk hal yang berbeda. Pakailah sesuai pembagian ini d
 | instruksi tetap | instruksi tersimpan yang berlaku di setiap percakapan sebuah asisten | "system prompt" (istilah pengembang) | l3-m2-p1 |
 | bahan acuan | dokumen tersimpan tempat jawaban asisten bersandar; beda dengan "bahan" yang diolah satu prompt | "basis pengetahuan", "knowledge" | l3-m2-p1 |
 | batas tugas | apa yang ditangani asisten, apa yang ditolak, dan kapan diserahkan ke orang | "guardrail" | l3-m2-p1 |
+| izin | hak yang kamu setujui untuk sebuah alat: data apa dan boleh diapakan | "permission", "scope" | l3-m3-p1 |
+| izin sekecil mungkin | hanya akses minimum yang dibutuhkan tugas | "least privilege" tanpa penjelasan | l3-m3-p1 |
+| mencabut izin | mengakhiri akses alat lewat pengaturan; berbeda dari menghapus salinan data | menyamakannya dengan menghapus aplikasi | l3-m3-p1 |
+| kartu izin | catatan tugas, data, hak, penanggung jawab, tanggal tinjau, dan cara mencabut | tertukar dengan "kartu rancangan" | l3-m3-p1 |
 
 ## 4. Pasangan yang paling sering tertukar
 
