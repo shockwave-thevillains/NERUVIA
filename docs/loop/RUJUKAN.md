@@ -719,3 +719,17 @@ Dibaca tetapi tidak dipakai di teks: Claude Academy “Connect your tools to unl
 Susunan NERUVIA sendiri (bukan klaim sumber): istilah “kartu izin” dan isinya; pasangan “data apa, boleh diapakan” dengan enam kata kerja; contoh Bima dan Toko Pena Biru; latihan tiga tahap; daftar enam kesalahan; syarat kapan jangan disambungkan.
 
 Belum terkonfirmasi atau terbatas: (1) halaman NIST, OWASP, Google, dan Microsoft dibaca lewat ringkasan alat, bukan teks mentah; (2) tidak semua alat menyediakan hak baca saja atau izin per folder, jadi pelajaran memberi jalan lain berupa salinan yang dibersihkan; (3) tidak ada sumber atau peraturan Indonesia yang dibaca, jadi bagian data pelanggan hanya informasi umum dan perlu ditinjau; (4) contoh dan latihan tidak dijalankan di chatbot sungguhan.
+
+## Rujukan glosarium Level 3 (slot 4, kerja C), 4 Des 2026
+
+Dipakai untuk `docs/loop/GLOSARIUM.md` bagian 3.6. Semua definisi ditulis ulang dengan kata sendiri.
+
+| Sumber | URL | Diakses | Cara baca | Dipakai untuk | Batas |
+|---|---|---|---|---|---|
+| Claude Academy: Workflows vs agents | https://academy.claude.com/courses/building-with-the-claude-api/workflows-vs-agents | 4 Des 2026 | Penuh (konektor) | alur tetap, agen | Untuk pengembang |
+| Claude Academy: Chaining workflows | https://academy.claude.com/courses/building-with-the-claude-api/chaining-workflows | 4 Des 2026 | Penuh (konektor) | rantai langkah | Untuk pengembang |
+| Claude Academy: The agent loop explained | https://academy.claude.com/courses/claude-platform-101/the-agent-loop-explained | 4 Des 2026 | Penuh (konektor) | agen, titik berhenti | Berbasis kode |
+| Claude Academy: Tying it all together | https://academy.claude.com/courses/ai-fluency-for-small-businesses/tying-it-all-together | 4 Des 2026 | Penuh (konektor) | contoh lama, jalur ke orang | Satu contoh usaha, bukan bukti umum |
+| Claude Academy: Human in the loop | https://academy.claude.com/courses/ai-fluency-for-small-businesses/human-in-the-loop | 4 Des 2026 | Penuh (konektor) | titik tinjau manusia | Tingkat kebiasaan kerja, bukan rancangan alur |
+| Anthropic: Building effective agents (terbit 19 Des 2024; halaman memberi catatan bahwa banyak alatnya sudah berubah) | https://www.anthropic.com/research/building-effective-agents | 4 Des 2026 | Ringkasan alat web-fetch | rantai langkah, alur tetap, agen, titik berhenti | Untuk pengembang |
+| NIST AI RMF Core | https://airc.nist.gov/airmf-resources/airmf/5-sec-core/ | 4 Des 2026 | Ringkasan alat web-fetch | titik tinjau manusia (MAP 3.5) | Kerangka untuk organisasi; kutipan MAP 3.5 tentang proses, bukan definisi istilah NERUVIA |

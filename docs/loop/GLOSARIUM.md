@@ -119,6 +119,25 @@ Empat kata kerja dipakai untuk hal yang berbeda. Pakailah sesuai pembagian ini d
 | mencabut izin | mengakhiri akses alat lewat pengaturan; berbeda dari menghapus salinan data | menyamakannya dengan menghapus aplikasi | l3-m3-p1 |
 | kartu izin | catatan tugas, data, hak, penanggung jawab, tanggal tinjau, dan cara mencabut | tertukar dengan "kartu rancangan" | l3-m3-p1 |
 
+### 3.6 Rancangan, uji, dan pengawasan otomasi (Level 3)
+
+Istilah diambil dari `docs/riset/kurikulum-level3.md`. Tanda "(rencana)" berarti pelajaran tempat istilah itu akan dijelaskan belum ditulis.
+
+| Istilah | Arti di NERUVIA | Hindari atau pakai untuk lain | Pertama |
+|---|---|---|---|
+| rantai langkah | satu tugas yang dipecah menjadi langkah kecil berurutan; hasil satu langkah dicek, lalu menjadi masukan langkah berikutnya | "chaining" tanpa penjelasan; menyamakannya dengan satu prompt panjang | l3-m1-p2 (rencana) |
+| alur tetap | alur kerja yang langkah dan urutannya sudah ditentukan sebelum dijalankan; AI boleh mengerjakan suatu langkah, tetapi tidak memilih urutannya | "workflow"; menyebutnya "agen" | l3-m1-p3 (rencana) |
+| agen | AI yang diberi tujuan dan alat, lalu memilih sendiri langkah berikutnya secara berulang sampai selesai atau dihentikan | menyebut setiap chatbot atau asisten kustom "agen"; nama "agen" pada suatu produk bisa bercakupan lain | l3-m1-p3 (rencana) |
+| titik berhenti | syarat yang ditetapkan sebelum alur atau agen dijalankan agar ia berhenti, misalnya tugas selesai, batas percobaan tercapai, atau orang harus memutuskan | "kill switch"; "putaran" saja untuk pengulangan agen (kegagalannya ditulis lengkap: "putaran tanpa henti") | l3-m1-p3 (rencana) |
+| kartu rancangan | catatan rancangan satu otomasi: hasil yang diinginkan, langkah dan titik keputusan, serta aturan perilaku, termasuk "jangan menebak" dan kapan diserahkan ke orang | "SOP"; tertukar dengan "kartu izin" | l3-m1-p4 (rencana) |
+| contoh lama | kasus yang sudah pernah terjadi dan jawaban benarnya sudah diketahui, dipakai untuk menguji sebelum otomasi diandalkan; data pribadinya disamarkan dulu | "data latih" (mengujinya tidak melatih model); tertukar dengan bagian "Contoh berpasangan" | l3-m1-p5 (rencana) |
+| titik tinjau manusia | tempat di dalam alur ketika seseorang memeriksa hasil dan memutuskan sebelum hasil itu diteruskan | "human in the loop" tanpa penjelasan; menganggap sekali klik setuju sudah meninjau | l3-m3-p2 (rencana) |
+| tinjau sampel | memeriksa sebagian hasil secara berkala, bukan semuanya; baru dipertimbangkan setelah masa meninjau semua hasil, dan tidak untuk keputusan berisiko tinggi | "sampling"; memakainya sejak hari pertama | l3-m3-p2 (rencana) |
+| jalur ke orang | cara meneruskan kasus yang tidak boleh atau tidak bisa ditangani otomasi kepada orang yang bertanggung jawab, termasuk saat pengguna minta bicara dengan orang | "eskalasi" tanpa penjelasan; "jalur ke manusia" di usulan kurikulum berarti sama | l3-m2-p1 |
+| catatan versi | daftar singkat perubahan pada instruksi tetap atau bahan acuan: tanggal, apa yang berubah, dan alasannya | "changelog"; menimpa berkas lama tanpa catatan | l3-m2-p5 (rencana) |
+
+Sumber definisi yang bukan arti umum (diakses 4 Des 2026, rincian di `docs/loop/RUJUKAN.md`): rantai langkah, alur tetap, dan agen bersandar pada Claude Academy ("Chaining workflows", "Workflows vs agents", "The agent loop explained") dan artikel Anthropic "Building effective agents"; titik berhenti pada artikel yang sama dan "The agent loop explained"; contoh lama dan jalur ke orang pada Claude Academy "Tying it all together"; titik tinjau manusia pada NIST AI RMF (MAP 3.5, proses pengawasan manusia perlu ditetapkan dan dicatat) dan Claude Academy "Human in the loop". "Kartu rancangan", "tinjau sampel", dan "catatan versi" mengikuti pemakaian di usulan kurikulum.
+
 ## 4. Pasangan yang paling sering tertukar
 
 1. **prompt, perintah, instruksi, permintaan.** Satu prompt memuat instruksi; instruksi memuat perintah. "Permintaan" tetap sah untuk isi email atau permintaan maaf ("tiga kalimat permintaan maaf"). Sebelum L5, pelajaran Level 2 memakai "permintaan" dan "perintah" untuk prompt utuh di 16 tempat, sementara Level 1 memakai "prompt". Sekarang prompt utuh selalu "prompt".

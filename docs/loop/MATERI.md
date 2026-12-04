@@ -108,3 +108,6 @@ Judul dan urutan mengikuti `docs/riset/kurikulum-level3.md` bagian 4. Modul ini 
 | 5 | Proyek akhir: rancang satu otomasi dari awal sampai pemeliharaan | Latihan | belum |
 
 Catatan untuk audit: l3-m3-p1 memuat saran tentang data pelanggan sebagai informasi umum (perlu ditinjau, bukan nasihat hukum). Klaim OWASP merujuk entri LLM03:2026 dan contoh dari LLM06:2025.
+
+## Glosarium Level 3 (cabang `materi-l3`)
+4 Des 2026: sepuluh istilah dari usulan kurikulum ditambahkan ke `docs/loop/GLOSARIUM.md` bagian 3.6 (rantai langkah, alur tetap, agen, titik berhenti, kartu rancangan, contoh lama, titik tinjau manusia, tinjau sampel, jalur ke orang, catatan versi). Penulis pelajaran Level 3 berikutnya memakai bentuk di tabel itu, dan memperbarui kolom "Pertama" bila pelajarannya sudah ditulis.
