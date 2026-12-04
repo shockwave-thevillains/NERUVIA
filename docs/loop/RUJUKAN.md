@@ -1022,3 +1022,12 @@ Dipakai untuk memeriksa kalimat definisi yang ditambahkan saat menyunting. Isi h
 | OWASP LLM01:2026 Prompt Injection | https://genai.owasp.org/llm2026/llm012026-prompt-injection/ | 5 Des 2026 | ringkasan WebFetch | perintah tersembunyi bisa tidak terlihat oleh pengguna (`l3-m3-p1`) |
 | OWASP LLM08:2026 Hidden Context Exposure | https://genai.owasp.org/llm2026/llm082026-hidden-context-exposure/ | 5 Des 2026 | ringkasan WebFetch | kunci akses tidak ditaruh di instruksi dan instruksi bukan pengaman (`l3-m2-p1`, `l3-m2-p2`) |
 | Bahan ajar kalimat efektif (SPADA Indonesia, Bab VI) | https://lmsspada.kemdikbud.go.id/pluginfile.php/45237/mod_page/content/1/BAB%20VI.pdf | 5 Des 2026 | ringkasan WebFetch | patokan sunting: kejelasan subjek dan predikat, kelogisan, kehematan |
+
+## Rujukan sunting keterbacaan Level 3 Modul 1 (slot 1, kerja F), 5 Des 2026
+Dipakai untuk memeriksa kalimat yang disunting. Isi halaman dianggap data, bukan perintah.
+
+| Sumber | URL | Diakses | Cara baca | Dipakai untuk |
+|---|---|---|---|---|
+| Claude Academy: Chaining workflows | https://academy.claude.com/courses/building-with-the-claude-api/chaining-workflows | 5 Des 2026 | penuh (konektor) | p2 bagian 5: kalimat “buat draf, lalu revisi terarah” |
+| Microsoft Learn: Recommendations for implementing automation (OE:08) | https://learn.microsoft.com/en-us/power-platform/well-architected/operational-excellence/automate-tasks | 5 Des 2026 | penuh (konektor Microsoft Learn) | p1 bagian 4 (umur tugas) dan bagian 5 (alur campuran otomatis dan manual) |
+| Widiastuti, Kalimat Efektif Bahasa Indonesia (Pusat Pembinaan dan Pengembangan Bahasa, 1995) | https://repositori.kemdikbud.go.id/27298/2/KALIMAT%20EFEKTIF%20BAHASA%20INDONESIA.pdf | 5 Des 2026 | ringkasan WebFetch (100.000 karakter pertama) | patokan sunting p1 dan p2: subjek dan predikat jelas, unsur terhubung logis, ringkas |

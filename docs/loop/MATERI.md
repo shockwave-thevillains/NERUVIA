@@ -257,3 +257,14 @@ Beberapa kalimat p2 dipendekkan agar tetap 1.100 kata (p1 1.060). Id, status, st
 - Kalimat saran Anthropic tentang Claude Opus 4.5 dan 4.6 di `l3-m2-p2` dibuang (saran audit fakta Modul 2: cepat basi dan terlalu khusus). Butir periksa ulang (b) pada audit itu tidak berlaku lagi.
 
 Untuk penulis p3 sampai p5: pakai “instruksi”, bukan “arahan”. Jumlah kata keenam pelajaran kini 1.097 sampai 1.100, jadi tambahan baru perlu diimbangi pemangkasan.
+
+## Sunting keterbacaan dan tautan Level 3 Modul 1 (slot 1, kerja F, cabang `materi-l3`)
+5 Des 2026: `l3-m1-p1` dan `l3-m1-p2` disunting. Id, status, struktur, jawaban benar, latihan interaktif, dan `kursus.json` tidak berubah. p3 sampai p5 belum ditulis.
+
+- Kalimat: subjek dan acuan diperjelas (kata ganti “ia” untuk kesalahan, “menit sekarang”, “calon” menjadi “calon otomasi”, “tanyakan ke orangnya” menjadi “tanyakan kepada pengirimnya”). Tiga penjelasan jawaban di p2 dipadatkan.
+- Istilah: contoh p2 memakai “menyamarkan” dan penjelasan titik tinjau manusia disamakan dengan GLOSARIUM.
+- Rujukan silang berupa teks: judul pelajaran Level 1 tentang data (p1) dan tentang memecah tugas (p2), judul pelajaran Level 2 tentang mengecek hasil (p2), lanjutan ke rantai langkah (p1) dan ke kartu rancangan serta pengujian (p2).
+- “Alur campuran” di p1 diberi keterangan “otomatis dan manual”, dicocokkan dengan halaman Microsoft.
+- Panjang: p1 1.113 kata (13 di atas 1.100, dalam toleransi 50), p2 1.100 kata. Tambahan baru di p1 perlu diimbangi pemangkasan.
+
+Untuk penulis p3: p2 sudah menyebut bahwa pelajaran berikutnya membahas alur tetap dan agen. Untuk p4 dan p5: p2 meminta pembaca menyimpan catatan rantai untuk dipakai di sana.
