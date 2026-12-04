@@ -1,0 +1,105 @@
+{
+  "id": "l3-m3-p2",
+  "status": "draf",
+  "tujuan": "Setelah pelajaran ini, kamu bisa menempatkan titik tinjau manusia di sebuah alur, menentukan kapan tinjau sampel layak dicoba, dan menulis pemicu penghentian.",
+  "bagian": [
+    {
+      "judul": "Tinjauan yang bisa mengubah hasil",
+      "paragraf": [
+        "Titik tinjau manusia adalah tempat di alur ketika seseorang memeriksa hasil dan memutuskan sebelum hasil diteruskan. Pilihannya nyata: loloskan, ubah, tolak, atau serahkan. Ini berbeda dari cek antarlangkah, yang kadang cukup dikerjakan rumus.",
+        "Menguji sekali tidak cukup. Claude Academy mengingatkan bahwa masukan yang sama bisa menghasilkan jawaban yang sedikit berbeda, dan draf rapi belum tentu benar."
+      ]
+    },
+    {
+      "judul": "Taruh sebelum akibatnya terjadi",
+      "paragraf": [
+        "Tandai tiap langkah yang keluar dari mejamu atau sulit dibatalkan: mengirim pesan, membayar, menghapus, mengubah catatan induk, atau menerbitkan sesuatu. Tinjauan berada tepat sebelum langkah itu. Melihat daftar terkirim sesudahnya tidak mencegah apa pun.",
+        "OWASP, komunitas keamanan aplikasi, menyarankan agar tindakan berdampak besar oleh asisten AI disetujui manusia sebelum dijalankan. Dalam contoh usaha daging di Claude Academy, AI hanya menyarankan pembayaran; pemiliknya yang memutuskan."
+      ]
+    },
+    {
+      "judul": "Bekali peninjau supaya bisa menolak",
+      "paragraf": [
+        "Tunjuk peninjau dan penggantinya. Tampilkan bahan asli di samping hasil AI, beserta beberapa hal yang wajib dicocokkan, misalnya nama, jumlah, tanggal, dan janji. Beri waktu serta wewenang untuk menolak.",
+        "Parasuraman dan Manzey (2010) menyimpulkan bahwa pemula maupun ahli bisa terlalu bersandar pada alat bantu otomatis. Tinjauan lain oleh Goddard dkk. menilai bukti manfaat pelatihan masih campuran. Keduanya bukan tentang chatbot, tetapi niat teliti saja jangan diandalkan.",
+        "ICO, otoritas perlindungan data Inggris, menyarankan beban kerja peninjau yang masuk akal. Ia juga menyarankan pembatalan keputusan AI dicatat beserta alasannya."
+      ]
+    },
+    {
+      "judul": "Tinjau semua dulu, baru pertimbangkan sampel",
+      "paragraf": [
+        "Pada masa awal, periksa semua hasil. Catat tiap hasil: lolos, diubah, atau ditolak, beserta jenis galatnya. Catatan itulah bukti untuk melonggarkan atau memperketat pengawasan.",
+        "Tinjau sampel berarti memeriksa sebagian hasil secara berkala. Tulis syaratnya dulu: jenis kasus, jumlah contoh, batas galat, cara memilih sampel, dan kapan kembali meninjau semua. Misalnya, setelah 50 balasan rutin tanpa galat serius, periksa setiap balasan kelima. Angka itu karangan untuk contoh, bukan standar. Kasus yang tidak biasa tetap diperiksa satu per satu.",
+        "Claude Academy menyarankan kemandirian mengikuti keandalan yang terbukti, lalu diperluas dengan sengaja."
+      ]
+    },
+    {
+      "judul": "Tulis pemicu berhenti sejak awal",
+      "paragraf": [
+        "Pemicu adalah kejadian yang langsung membuat alur ditahan. Contohnya: satu pesan salah alamat, data pribadi ikut tersalin, galat melewati batas, bentuk data sumber berubah, atau antrean tinjau menumpuk.",
+        "Sesudahnya, tahan kiriman, kerjakan manual, beri tahu penanggung jawab, dan sebut siapa yang boleh menyalakan lagi. Kerangka sukarela dari NIST, lembaga standar Amerika Serikat, memuat perlunya mekanisme dan penanggung jawab untuk menonaktifkan sistem AI yang menyimpang dari tujuannya.",
+        "Diam bukan setuju. Periksa nasib hasil yang tidak diputuskan. Dokumentasi Microsoft tentang persetujuan bertahap, fitur pratinjau saat dibaca 4 Desember 2026, menyebut bahwa tahap AI yang gagal memutuskan secara bawaan diteruskan ke tahap berikutnya. Atur agar hasil tanpa keputusan ditahan."
+      ]
+    },
+    {
+      "judul": "Kesalahan yang sering terjadi",
+      "paragraf": [
+        "Pertama, meninjau setelah hasil terkirim. Kedua, peninjau hanya melihat hasil AI tanpa bahan asli. Ketiga, menyetujui puluhan hasil sekaligus tanpa membaca. Keempat, beralih ke sampel karena beberapa hasil pertama tampak bagus. Kelima, menganggap tidak ada jawaban sebagai persetujuan. Keenam, baru memikirkan pemicu berhenti setelah ada keluhan. Ketujuh, tidak mencatat perubahan dan penolakan."
+      ]
+    },
+    {
+      "judul": "Kapan tinjau sampel tidak dipakai",
+      "paragraf": [
+        "Jangan memakai sampel untuk keputusan berisiko tinggi, misalnya pembayaran, penerimaan atau penolakan orang, urusan kesehatan, perkara hukum, atau keluhan yang peka. Periksa satu per satu, atau kerjakan tanpa otomasi.",
+        "Tunda otomasi bila tidak ada orang yang sanggup meninjau tepat waktu. Ini informasi umum, bukan nasihat hukum; tanyakan kewajiban bidangmu kepada pihak berwenang."
+      ]
+    }
+  ],
+  "contoh": {
+    "judul": "Contoh berpasangan (cerita fiktif)",
+    "teks": "Bima, tokoh fiktif dari pelajaran sebelumnya, kini ingin AI menyiapkan balasan untuk pembeli Toko Pena Biru (fiktif). Versi kurang baik: balasan langsung terkirim, dan tiap Jumat ia melihat sekilas daftarnya. Harga lama bisa terkirim berhari-hari. Versi baik: AI hanya membuat draf. Bima melihat pesan pembeli, draf, dan daftar harga berdampingan, lalu mencocokkan barang, jumlah, harga, dan tanggal janji. Ia bisa mengubah atau menolak, dan penggantinya Sinta (fiktif). Draf tanpa keputusan tetap ditahan. Aturan tinjaunya: semua balasan diperiksa selama masa awal. Sampel hanya dipertimbangkan untuk pertanyaan jam buka, bukan harga atau keluhan. Satu balasan salah orang atau salah harga menghentikan pembuatan draf, lalu Bima membalas manual sampai penyebabnya diperbaiki dan diuji ulang. Bedanya: versi baik mencegah sebelum terkirim dan tahu kapan berhenti."
+  },
+  "latihan": {
+    "petunjuk": "Kerjakan di chatbot AI mana pun; pakai usaha atau kegiatan karanganmu sendiri, tanpa menyambungkan akun. Tahap 1 (coba): tulis alur pendek, misalnya membalas pertanyaan jadwal latihan, lalu tanyakan “di langkah mana manusia perlu meninjau?” Simpan jawabannya. Tahap 2 (perbaiki): buat delapan pesan fiktif, dua di antaranya menjebak, misalnya jadwal yang baru berubah dan pengirim yang marah. Minta draf balasan, cocokkan satu per satu dengan bahan aslimu, lalu catat: lolos, diubah, atau ditolak, beserta alasannya. Tahap 3 (bandingkan): bandingkan catatanmu dengan jawaban tahap 1. Tulis aturan tinjau satu halaman: letak titik tinjau, peninjau dan pengganti, hal yang dicocokkan, syarat sampel, pemicu berhenti, dan nasib hasil tanpa keputusan. Daftar periksa: (1) tanpa data pribadi; (2) tinjauan terjadi sebelum hasil keluar; (3) peninjau melihat bahan asli dan bisa menolak; (4) hasil tanpa keputusan ditahan; (5) pemicu berhenti dan siapa yang menyalakan lagi tertulis."
+  },
+  "cek": [
+    {
+      "tanya": "Untuk balasan yang akan dikirim ke pelanggan, di mana titik tinjau manusia ditempatkan?",
+      "opsi": [
+        "Pada akhir minggu, setelah semua balasan sudah terkirim",
+        "Tepat sebelum balasan dikirim kepada pelanggan",
+        "Hanya sesudah ada pelanggan yang menyampaikan keluhan",
+        "Satu kali saja, ketika instruksi pertama kali ditulis"
+      ],
+      "benar": 1,
+      "jelas": "Tinjauan harus bisa mencegah akibat. Pemeriksaan mingguan dan menunggu keluhan datang terlambat, sedangkan memeriksa instruksi sekali tidak memeriksa balasan yang dihasilkan."
+    },
+    {
+      "tanya": "Mengapa tinjau sampel sebaiknya tidak dipakai sejak hari pertama?",
+      "opsi": [
+        "Belum ada catatan tentang jenis dan seringnya galat",
+        "Memeriksa sebagian hasil selalu lebih lama daripada memeriksa semuanya",
+        "Chatbot selalu memberi jawaban yang persis sama untuk masukan yang sama",
+        "Sampel hanya boleh dipakai perusahaan besar yang punya tim pemeriksa"
+      ],
+      "benar": 0,
+      "jelas": "Keputusan melonggarkan pengawasan butuh bukti dari masa meninjau semua. Opsi lain keliru: sampel justru lebih ringan, jawaban bisa berbeda, dan ukuran usaha bukan syaratnya."
+    },
+    {
+      "tanya": "Peninjau di alur milik Ayu (tokoh fiktif) sedang cuti. Draf menumpuk, dan alatnya meneruskan draf yang tidak diputuskan. Apa langkah paling tepat?",
+      "opsi": [
+        "Biarkan diteruskan karena draf sebelumnya hampir selalu terlihat rapi",
+        "Setujui semua draf sekaligus dari ponsel supaya antrean cepat habis",
+        "Tambahkan instruksi agar AI lebih teliti selama peninjau tidak ada",
+        "Tahan draf, tunjuk peninjau pengganti, lalu uji pengaturannya"
+      ],
+      "benar": 3,
+      "jelas": "Tanpa keputusan berarti belum disetujui, jadi draf ditahan dan ada pengganti. Kerapian bukan bukti benar, persetujuan massal bukan tinjauan, dan instruksi tambahan tidak memeriksa."
+    }
+  ],
+  "ringkasan": [
+    "Letakkan titik tinjau sebelum tindakan keluar atau sulit dibatalkan, dengan peninjau yang melihat bahan asli dan boleh menolak.",
+    "Tinjau semua hasil dulu dan catat galatnya; sampel dipertimbangkan dengan syarat tertulis, tidak untuk keputusan berisiko tinggi.",
+    "Tulis pemicu berhenti, nasib hasil tanpa keputusan, dan siapa yang boleh menyalakan lagi sebelum alur dijalankan."
+  ]
+}
