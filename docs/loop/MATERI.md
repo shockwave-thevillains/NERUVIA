@@ -102,6 +102,8 @@ Catatan untuk audit: l3-m2-p1 bagian 3 menyebut pengalihan asisten kustom lama d
 
 Catatan untuk audit l3-m2-p2: saran Anthropic bahwa bahasa terlalu keras bisa membuat aturan diterapkan berlebihan hanya tentang model Claude yang lebih baru (cepat basi). Klaim Google tentang instruksi yang tidak sepenuhnya mencegah pembobolan dan kebocoran, serta contoh uji di Academy, dibaca per 4 Des 2026. Contoh Rudi melanjutkan cerita fiktif l3-m2-p1.
 
+4 Des 2026 (slot 2, kerja B): l3-m2-p1 mendapat latihan kasus tambahan di bidang `interaktif` (dua kasus kerja: syarat surat di loket kelurahan dan bahan acuan tanya jawab cuti; tiga cek tambahan: tugas sekali jalan, kode pintu di instruksi, pertanyaan uji di luar bahan). Dipilih karena latihannya paling pendek di Modul 2 (147 kata, p2 162 kata) dan keduanya belum punya latihan interaktif. Tiga cek tambahan ada di `interaktif` karena validator mengunci tepat tiga soal `cek`. Id, status, dan isi lain tidak berubah. Klaim untuk diperiksa pada audit: pada sebagian layanan, isi berkas unggahan bisa muncul dalam jawaban bagi siapa pun yang boleh memakai asisten (dasar: dokumentasi Microsoft Agent Builder, diperbarui 20 Nov 2026). Semua tokoh dan tempat karangan.
+
 ## Level 3 · Modul 3 · Otomasi yang aman dan bisa dipertanggungjawabkan (cabang `materi-l3`, mulai 4 Des 2026)
 Judul dan urutan mengikuti `docs/riset/kurikulum-level3.md` bagian 4. Modul ini sudah masuk `kursus.json`; Level 3 tetap `segera`. Jenis dan XP tiap pelajaran adalah tafsiran run, belum disetujui Master.
 

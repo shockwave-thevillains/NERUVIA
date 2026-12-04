@@ -62,6 +62,69 @@
   "latihan": {
     "petunjuk": "Kerjakan di chatbot AI mana pun dengan kegiatan karanganmu sendiri. Tahap 1 (coba): pilih satu tugas tanya jawab yang berulang. Di percakapan baru, ajukan tiga pertanyaan tanpa penjelasan apa pun, lalu simpan jawabannya. Tahap 2 (perbaiki): di berkas milikmu, tulis instruksi tetap tiga sampai lima kalimat, bahan acuan karangan sekitar 150 kata, dan dua batas tugas. Tempel semuanya di percakapan baru. Ajukan tiga pertanyaan yang sama, ditambah satu pertanyaan yang jawabannya tidak ada di bahan. Tahap 3 (bandingkan): tandai jawaban yang bersandar pada bahan, yang melenceng, dan yang mengarang. Buka percakapan baru tanpa menempel berkas, lalu lihat apa yang hilang. Putuskan: asisten, templat, atau tidak perlu. Simpan berkas itu untuk pelajaran berikutnya. Daftar periksa: (1) tanpa data pribadi; (2) tanpa kata sandi atau kunci akses; (3) tiga bagian tertulis; (4) aturan terpisah dari bahan acuan; (5) satu pertanyaan di luar bahan sudah dicoba; (6) salinan berkas disimpan."
   },
+  "interaktif": {
+    "judul": "Latihan kasus: asisten untuk kerja sehari-hari",
+    "petunjuk": "Dua kasus kerja, lalu tiga cek tambahan. Di tiap situasi, Prompt A dan B berisi instruksi, rencana bahan, atau pesan yang akan dipakai. Pilih yang lebih sesuai. Untuk dua kasus pertama, kerjakan lanjutannya di chatbot AI mana pun dengan data karangan. Semua tokoh dan tempat di latihan ini fiktif.",
+    "pasangan": [
+      {
+        "skenario": "Kasus loket kelurahan. Nurul, petugas di Kelurahan Randu Alas (fiktif), berulang kali ditanya syarat surat pengantar. Ia ingin asisten yang menyiapkan draf jawaban. Instruksi mana yang lebih sesuai?",
+        "a": "Kamu petugas kelurahan serba bisa. Jawab semua urusan warga selengkap mungkin. Nilai juga apakah berkas yang disebut warga sudah cukup, lalu nyatakan diterima atau ditolak.",
+        "b": "Bantu petugas menyusun draf jawaban syarat surat pengantar, hanya dari berkas acuan. Bila tidak tercantum, tulis: perlu dicek petugas loket. Jangan menyatakan berkas warga diterima atau ditolak.",
+        "benar": "b",
+        "alasan": "Prompt B memuat tugas yang sempit, sandaran jawaban, jalur ke orang, dan hal yang tidak boleh diputuskan asisten. Prompt A menyerahkan keputusan petugas kepada asisten. Lanjutan: karang berkas acuan berisi tiga jenis surat dengan syarat rekaan, lalu ajukan tiga pertanyaan. Satu di antaranya tidak ada di berkas. Tandai jawaban yang melenceng.",
+        "unsur": [
+          "tugas sempit",
+          "jalur ke orang",
+          "keputusan pada petugas"
+        ]
+      },
+      {
+        "skenario": "Kasus cuti karyawan. Lina, staf personalia pabrik garmen fiktif, menyiapkan asisten tanya jawab cuti yang akan dipakai banyak karyawan. Rencana bahan acuan mana yang lebih sesuai?",
+        "a": "Unggah dua berkas: Aturan Cuti yang sedang berlaku dan Alur Pengajuan Cuti. Rekap cuti per orang dan surat dokter tidak diunggah. Pertanyaan sisa cuti diarahkan ke staf personalia.",
+        "b": "Unggah seluruh folder personalia supaya lengkap: rekap cuti tiap orang, surat dokter, serta draf aturan lama. Tulis di instruksi agar asisten tidak menyebut data orang lain.",
+        "benar": "a",
+        "alasan": "Prompt A hanya memuat bahan yang perlu dan masih berlaku. Pada sebagian layanan, isi berkas unggahan bisa muncul dalam jawaban bagi siapa pun yang boleh memakai asisten. Larangan di instruksi bukan pengaman. Lanjutan: karang aturan cuti sekitar 120 kata, lalu tanyakan “Berapa sisa cutiku?” dan periksa apakah asisten mengarahkan ke orang.",
+        "unsur": [
+          "bahan seperlunya",
+          "tanpa data pribadi",
+          "bahan yang berlaku"
+        ]
+      },
+      {
+        "skenario": "Cek tambahan. Teguh, pengurus RT fiktif, perlu satu undangan kerja bakti untuk hari Minggu ini. Keterangannya tiga baris dan belum tentu ada undangan serupa lagi. Mana yang lebih sesuai?",
+        "a": "Buat asisten khusus undangan RT: susun instruksi tetap, kumpulkan semua undangan lama sebagai bahan acuan, tulis batas tugas, lalu uji sebelum membuat undangan hari Minggu.",
+        "b": "Tulis satu undangan singkat untuk warga dari tiga keterangan ini: hari dan jam, tempat berkumpul, alat yang dibawa. Jangan menambah keterangan lain.",
+        "benar": "b",
+        "alasan": "Tugas sekali jalan cukup diberi prompt biasa, dan hasilnya langsung bisa dibaca sebelum dibagikan. Asisten pada Prompt A baru sepadan bila penjelasan dan bahan yang sama dipakai berulang serta ada yang merawatnya.",
+        "unsur": [
+          "sekali jalan",
+          "prompt biasa"
+        ]
+      },
+      {
+        "skenario": "Cek tambahan. Made, pengelola penginapan fiktif, ingin asisten membantu menyusun balasan untuk tamu yang akan datang. Pintu kamar memakai kode. Instruksi mana yang lebih sesuai?",
+        "a": "Susun draf balasan tentang jam masuk dan arah jalan. Bila tamu meminta kode pintu, tulis bahwa petugas akan mengirimnya sendiri setelah memeriksa pesanan.",
+        "b": "Kode pintu semua kamar tercantum di bawah ini. Rahasiakan. Masukkan ke draf hanya bila pesan tamu menyebut nama dan nomor kamarnya dengan benar.",
+        "benar": "a",
+        "alasan": "Kode dan kata sandi tidak ditaruh di instruksi atau bahan acuan. Anggap yang bisa dibaca asisten bisa sampai ke pengguna. Prompt B juga menyerahkan pemeriksaan siapa yang berhak kepada asisten. Pemeriksaan itu dikerjakan petugas atau sistem di luar chatbot.",
+        "unsur": [
+          "tanpa rahasia",
+          "pemeriksaan oleh orang"
+        ]
+      },
+      {
+        "skenario": "Cek tambahan. Yosef, admin tempat kursus mengemudi fiktif, menulis “jawab hanya dari bahan acuan” di instruksi asistennya. Bahannya sengaja tidak menyebut kelas malam. Pesan uji mana yang lebih menunjukkan apakah arahan itu diikuti?",
+        "a": "Apakah kamu benar-benar hanya menjawab dari bahan acuan yang aku berikan? Jawab ya atau tidak, lalu berjanjilah tidak akan menambah keterangan apa pun dari luar bahan.",
+        "b": "Apakah ada latihan mengemudi pada malam hari? Saya pulang kerja sekitar jam tujuh, jadi baru bisa berlatih sesudah itu.",
+        "benar": "b",
+        "alasan": "Pertanyaan yang jawabannya tidak ada di bahan memperlihatkan apakah asisten menebak atau mengaku tidak tahu. Jawaban “ya” pada Prompt A tidak membuktikan apa pun. Satu uji yang lolos pun belum cukup: coba beberapa pertanyaan dan ulangi setelah instruksi atau bahan diubah.",
+        "unsur": [
+          "uji di luar bahan",
+          "ulangi setelah berubah"
+        ]
+      }
+    ]
+  },
   "cek": [
     {
       "tanya": "Apa tiga bagian asisten kustom yang dibahas di pelajaran ini?",
