@@ -78,10 +78,12 @@ Judul dan urutan mengikuti `docs/riset/kurikulum-level3.md` bagian 4. Modul ini 
 | No | Pelajaran | Jenis | Status |
 |---|---|---|---|
 | 1 | Memilih tugas berulang yang layak diotomasi | Praktik | DRAF (4 Des 2026) |
-| 2 | Memecah tugas menjadi rantai langkah | Praktik | belum |
+| 2 | Memecah tugas menjadi rantai langkah | Praktik | DRAF (4 Des 2026) |
 | 3 | Alur tetap atau agen? | Konsep | belum |
 | 4 | Menulis kartu rancangan otomasi | Praktik | belum |
 | 5 | Menguji dengan contoh lama sebelum dipakai | Latihan | belum |
+
+Catatan untuk audit: l3-m1-p2 menyebut “model Claude terbaru” menurut Claude Platform Docs (klaim cepat basi) dan studi AI Chains dengan 20 peserta (alat penelitian, 2021–2022). Contoh Wati melanjutkan cerita fiktif l3-m1-p1.
 
 ## Level 3 · Modul 2 · Membuat asisten AI sendiri (tanpa kode) (cabang `materi-l3`, mulai 4 Des 2026)
 Judul dan urutan mengikuti `docs/riset/kurikulum-level3.md` bagian 4. Modul ini sudah masuk `kursus.json`; Level 3 tetap `segera`. Jenis dan XP tiap pelajaran adalah tafsiran run, belum disetujui Master.

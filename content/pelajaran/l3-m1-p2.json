@@ -1,0 +1,102 @@
+{
+  "id": "l3-m1-p2",
+  "status": "draf",
+  "tujuan": "Setelah pelajaran ini, kamu bisa mengubah satu tugas berulang menjadi rantai langkah yang tiap langkahnya punya masukan, pelaksana, bentuk hasil, dan cek.",
+  "bagian": [
+    {
+      "judul": "Dari satu tugas ke rantai langkah",
+      "paragraf": [
+        "Rantai langkah adalah satu tugas yang dipecah menjadi langkah berurutan. Hasil satu langkah dicek, lalu menjadi masukan langkah berikutnya. Dasarnya ada di pelajaran Level 1 tentang memecah tugas. Kini rantainya harus bisa dipakai ulang setiap pemicunya muncul.",
+        "Pakai calon yang kamu pilih di pelajaran sebelumnya. Anthropic menyebut pola rantai cocok untuk tugas yang bisa dibagi rapi menjadi bagian yang sudah pasti. Waktu tunggu bertambah demi hasil yang diharapkan lebih tepat."
+      ]
+    },
+    {
+      "judul": "Mulai dari hasil akhir, lalu mundur",
+      "paragraf": [
+        "Tulis hasil akhirnya dalam satu kalimat, termasuk pemakainya. Lalu tanyakan berulang: apa yang harus sudah ada sebelum ini? Berhenti di bahan mentah, misalnya pesan masuk atau catatan harian.",
+        "Buat langkah baru bila bentuk hasilnya berubah, cara mengeceknya berbeda, atau pelaksananya berganti. Langkah yang saling menunggu disusun berurutan. Panduan Google Cloud mencatat bahwa bagian yang tidak saling menunggu bisa dikerjakan terpisah, lalu digabung."
+      ]
+    },
+    {
+      "judul": "Isi lima keterangan tiap langkah",
+      "paragraf": [
+        "Tulis lima hal. Masukan: bahan apa yang diterima. Tindakan: satu kata kerja utama, misalnya menyalin, menandai, atau menyusun. Pelaksana: AI, rumus atau templat, atau kamu. Bentuk hasil: misalnya tabel dengan kolom tertentu. Cek: tanda bahwa hasilnya boleh diteruskan. Microsoft Learn juga menyarankan menetapkan bentuk masukan dan keluaran.",
+        "Tidak semua langkah butuh AI. Menjumlahkan angka lebih cocok diserahkan ke rumus spreadsheet. Claude Academy mencatat bahwa pekerjaan tanpa model AI boleh disisipkan di antara langkah."
+      ]
+    },
+    {
+      "judul": "Pasang cek di antara langkah",
+      "paragraf": [
+        "Anthropic menyebut pemeriksaan otomatis di tengah rantai sebagai “gate”, semacam gerbang. Saat berlatih manual, kamulah gerbangnya. Periksa bentuk lebih dulu: semua kolom terisi, tidak ada baris hilang. Lalu periksa isi: angkanya masuk akal dan cocok dengan bahan asli.",
+        "Tentukan juga tindakan saat cek gagal. Jangan teruskan hasilnya. Cari langkah tempat kesalahan pertama muncul, perbaiki di sana, lalu jalankan ulang dari titik itu. Bila keterangannya memang tidak ada, tanyakan ke orangnya. Bila dua kali masih gagal, kerjakan langkah itu dengan tangan."
+      ]
+    },
+    {
+      "judul": "Jalankan manual dan catat",
+      "paragraf": [
+        "Simpan instruksi tiap langkah dengan nomor urut. Jalankan di chatbot, baca hasilnya, lalu tempel hanya bagian yang dibutuhkan langkah berikutnya. Catat langkah yang sering gagal dan menit yang terpakai, termasuk untuk mengecek. Pakai angka itu untuk menghitung ulang hemat bersih.",
+        "Claude Academy menyarankan mencoba dua langkah, yaitu buat lalu revisi terarah, ketika prompt panjang sering melanggar syarat. Dalam penelitian AI Chains dengan 20 peserta, merangkai langkah memperbaiki hasil dan rasa memegang kendali. Itu memakai alat penelitian, jadi uji sendiri. Simpan catatanmu untuk pelajaran tentang merancang dan menguji otomasi."
+      ]
+    },
+    {
+      "judul": "Kesalahan yang sering terjadi",
+      "paragraf": [
+        "Pertama, menulis nama langkah tanpa bentuk hasilnya. Kedua, menggabungkan menyalin, menghitung, dan menulis dalam satu langkah. Ketiga, baru mengecek di ujung rantai. Keempat, menambal hasil akhir padahal sumber salahnya di langkah awal. Kelima, menyuruh AI menghitung total yang bisa dikerjakan rumus. Keenam, membiarkan AI mengisi keterangan kosong dengan tebakan."
+      ]
+    },
+    {
+      "judul": "Kapan tidak perlu rantai",
+      "paragraf": [
+        "Bila satu prompt berkali-kali lolos cek, pertahankan yang sederhana. Dokumen Anthropic menyebut model Claude terbaru menangani sebagian besar penalaran bertahap sendiri. Pemecahan tetap berguna saat hasil antara perlu diperiksa atau urutan perlu dipaksakan.",
+        "Rantai langkah juga kurang pas bila langkah berikutnya baru diketahui setelah melihat temuan di tengah jalan. Pelajaran berikutnya membahas pilihan antara alur tetap dan agen. Tunda pula bila tidak ada orang yang bisa mengecek hasilnya."
+      ]
+    }
+  ],
+  "contoh": {
+    "judul": "Contoh berpasangan (cerita fiktif)",
+    "teks": "Wati, tokoh fiktif dari pelajaran sebelumnya, merekap pesanan Katering Dapur Randu (fiktif). Versi kurang baik: semua pesan ditempel dengan satu prompt, “Rekap, hitung porsi, dan buat catatan dapur.” Totalnya salah, dan ia tidak tahu bagian mana penyebabnya. Versi baik: (1) Wati mengganti nama dengan kode serta menghapus nomor telepon dan alamat. Cek: tidak ada pengenal tersisa. (2) AI menyalin pesan ke tabel berisi kode, menu, porsi, tanggal, dan permintaan khusus; yang kosong ditulis “belum ada”. Cek: semua kode muncul dan porsinya cocok dengan pesan. (3) Wati memutuskan permintaan khusus dan menanyakan yang kosong. Cek: semuanya terjawab. (4) Rumus menjumlahkan porsi per menu dan tanggal. Cek: total semua menu sama dengan total kolom porsi. (5) AI menyusun catatan dapur dari tabel total dan keputusan Wati. Cek: angkanya sama persis, lalu Wati yang mengirim. Bedanya: tiap langkah punya pelaksana dan cek, sehingga salah salin tertangkap sebelum sampai dapur."
+  },
+  "latihan": {
+    "petunjuk": "Kerjakan di chatbot AI mana pun dengan data karanganmu sendiri, tanpa data pribadi. Pilih satu tugas berulang, misalnya rekap peminjaman alat di karang taruna fiktif. Tahap 1 (coba): buat enam catatan pendek, lalu minta semuanya diolah dalam satu prompt. Simpan hasilnya. Tahap 2 (perbaiki): tulis tiga sampai lima langkah beserta lima keterangannya, lalu jalankan satu per satu. Jangan lanjut sebelum cek lolos. Kosongkan satu keterangan bahan dan lihat apakah AI menebak. Tahap 3 (bandingkan): hitung kesalahan yang lolos dan menit yang terpakai pada kedua cara. Daftar periksa: (1) tanpa data pribadi; (2) hasil akhir dan pemakainya tertulis; (3) lima keterangan terisi; (4) hitungan diserahkan ke rumus bila bisa; (5) tindakan saat cek gagal ditulis; (6) catatan rantai disimpan."
+  },
+  "cek": [
+    {
+      "tanya": "Lima keterangan apa yang menurut pelajaran ini ditulis untuk tiap langkah?",
+      "opsi": [
+        "Nama alat, harga alat, jumlah pemakai, tanggal mulai, dan nama pembuat",
+        "Masukan, tindakan, pelaksana, bentuk hasil, dan cek sebelum diteruskan",
+        "Judul, nada bahasa, panjang jawaban, contoh gaya, dan ucapan penutup",
+        "Pemicu, frekuensi, menit kerja, akibat bila salah, dan label pembagian"
+      ],
+      "benar": 1,
+      "jelas": "Lima hal itu membuat langkah bisa dijalankan dan diperiksa. Opsi pertama soal pengadaan alat, opsi ketiga hanya soal gaya tulisan, dan opsi keempat dipakai untuk memilih tugas."
+    },
+    {
+      "tanya": "Mengapa cek dipasang di antara langkah, bukan hanya di ujung rantai?",
+      "opsi": [
+        "Agar AI tidak perlu diberi tahu bentuk hasil yang kamu inginkan",
+        "Agar hasil akhir pasti benar sehingga tidak perlu dibaca lagi",
+        "Agar jumlah langkah bertambah dan rantainya terlihat lebih lengkap",
+        "Agar kesalahan tertangkap sebelum diolah lagi oleh langkah berikutnya"
+      ],
+      "benar": 3,
+      "jelas": "Cek menahan hasil keliru di tempat asalnya. Opsi pertama keliru karena bentuk hasil tetap harus ditulis, opsi kedua menjanjikan terlalu banyak, dan opsi ketiga menambah kerja tanpa manfaat."
+    },
+    {
+      "tanya": "Bagus (tokoh fiktif) merangkai rekap cucian. Di langkah 4, total kilogram tidak cocok dengan catatan masuk. Apa yang sebaiknya ia lakukan?",
+      "opsi": [
+        "Menelusuri sumber salahnya, memperbaiki, lalu menjalankan ulang dari sana",
+        "Mengetik ulang angka total di hasil akhir, lalu mengirimnya seperti biasa",
+        "Meminta AI menyesuaikan angka per baris supaya totalnya menjadi cocok",
+        "Melanjutkan ke langkah 5 dengan harapan selisihnya hilang di sana"
+      ],
+      "benar": 0,
+      "jelas": "Perbaikan dimulai dari tempat salah pertama muncul. Opsi kedua hanya menambal ujung, opsi ketiga mengubah data agar tampak benar, dan opsi keempat membawa kesalahan ke langkah berikutnya."
+    }
+  ],
+  "ringkasan": [
+    "Mulai dari hasil akhir, lalu mundur sampai bahan mentah untuk menemukan urutan langkah.",
+    "Tiap langkah punya masukan, tindakan, pelaksana, bentuk hasil, dan cek; hitungan pasti lebih cocok untuk rumus.",
+    "Saat cek gagal, berhenti, perbaiki sumber salahnya, dan jalankan ulang dari sana."
+  ]
+}

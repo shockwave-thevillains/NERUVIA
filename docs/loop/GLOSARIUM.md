@@ -125,7 +125,9 @@ Istilah diambil dari `docs/riset/kurikulum-level3.md`. Tanda "(rencana)" berarti
 
 | Istilah | Arti di NERUVIA | Hindari atau pakai untuk lain | Pertama |
 |---|---|---|---|
-| rantai langkah | satu tugas yang dipecah menjadi langkah kecil berurutan; hasil satu langkah dicek, lalu menjadi masukan langkah berikutnya | "chaining" tanpa penjelasan; menyamakannya dengan satu prompt panjang | l3-m1-p2 (rencana) |
+| rantai langkah | satu tugas yang dipecah menjadi langkah kecil berurutan; hasil satu langkah dicek, lalu menjadi masukan langkah berikutnya | "chaining" tanpa penjelasan; menyamakannya dengan satu prompt panjang | l3-m1-p2 |
+| pelaksana | siapa atau apa yang mengerjakan satu langkah: AI, rumus atau templat, atau kamu | "aktor" | l3-m1-p2 |
+| cek antarlangkah | pemeriksaan hasil sebelum diteruskan ke langkah berikutnya: bentuk dulu, lalu isi; “gate” hanya saat menyebut sumber | menyamakannya dengan "titik tinjau manusia" (cek bisa dilakukan rumus) atau "titik berhenti" | l3-m1-p2 |
 | alur tetap | alur kerja yang langkah dan urutannya sudah ditentukan sebelum dijalankan; AI boleh mengerjakan suatu langkah, tetapi tidak memilih urutannya | "workflow"; menyebutnya "agen" | l3-m1-p3 (rencana) |
 | agen | AI yang diberi tujuan dan alat, lalu memilih sendiri langkah berikutnya secara berulang sampai selesai atau dihentikan | menyebut setiap chatbot atau asisten kustom "agen"; nama "agen" pada suatu produk bisa bercakupan lain | l3-m1-p3 (rencana) |
 | titik berhenti | syarat yang ditetapkan sebelum alur atau agen dijalankan agar ia berhenti, misalnya tugas selesai, batas percobaan tercapai, atau orang harus memutuskan | "kill switch"; "putaran" saja untuk pengulangan agen (kegagalannya ditulis lengkap: "putaran tanpa henti") | l3-m1-p3 (rencana) |
