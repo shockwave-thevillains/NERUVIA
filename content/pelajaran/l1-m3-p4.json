@@ -1,7 +1,7 @@
 {
   "id": "l1-m3-p4",
   "status": "draf",
-  "tujuan": "Setelah pelajaran ini, kamu bisa memutuskan siapa yang perlu tahu bahwa AI ikut membantu pekerjaanmu, menulis pernyataan bantuan AI yang spesifik, dan menjaga agar karya orang lain tidak terbawa ke hasilmu tanpa sebutan.",
+  "tujuan": "Setelah pelajaran ini, kamu bisa memutuskan siapa yang perlu tahu bantuan AI, menulis pernyataan yang spesifik, dan menjaga agar karya orang lain tidak terbawa tanpa sebutan.",
   "bagian": [
     {
       "judul": "Dua pertanyaan etika yang paling sering muncul",
@@ -13,22 +13,22 @@
     {
       "judul": "Siapa yang perlu tahu",
       "paragraf": [
-        "Kursus Claude Academy tentang ketekunan (diligence) memberi pertanyaan sederhana: siapa yang perlu tahu peran AI dalam pekerjaan ini, kapan, dan sedetail apa? Harapannya berbeda menurut tempat. Dosen, atasan, klien, penerbit, dan panitia lomba bisa punya aturan sendiri.",
-        "Alasan dasarnya adalah kepercayaan. Orang berhak tahu bila AI berperan besar pada sesuatu yang mereka nilai, terima, atau jadikan dasar keputusan. Bila belum ada aturan tertulis, bertanyalah sebelum menyerahkan, bukan sesudah ketahuan."
+        "Claude Academy, lewat kursus ketekunan (diligence), memberi pertanyaan sederhana: siapa yang perlu tahu peran AI dalam pekerjaan ini, kapan, dan sedetail apa? Dosen, atasan, klien, penerbit, dan panitia lomba bisa punya aturan sendiri.",
+        "Alasan dasarnya adalah kepercayaan: orang berhak tahu bila AI berperan besar pada sesuatu yang mereka nilai atau terima. Panduan AI generatif untuk perguruan tinggi dari Direktorat Jenderal Pendidikan Tinggi (2024) meminta tiap kampus menetapkan kebijakannya sendiri. Bila aturan tertulis belum ada, bertanyalah sebelum menyerahkan, bukan sesudah ketahuan."
       ]
     },
     {
       "judul": "Cara menyebut bantuan AI dengan spesifik",
       "paragraf": [
-        "Kalimat “dibantu AI” tidak memberi tahu pembaca apa-apa. Pernyataan yang baik menjawab lima hal: AI membantu pekerjaan apa, alat apa yang dipakai, apa yang kamu periksa, apa yang kamu ubah atau tulis sendiri, dan siapa yang bertanggung jawab atas hasil akhir. Anthropic menyebutnya pernyataan ketekunan, semacam “bagian metode” untuk kerja bersama AI.",
-        "Panduan gaya APA, yang banyak dipakai di dunia akademik, memberi contoh unsur serupa: tanggal pemakaian, apa yang diminta, bagian mana yang berasal dari keluaran AI, dan bagaimana ide dari AI dimasukkan. APA juga menekankan bahwa aturan pastinya mengikuti kebijakan pengajar, institusi, atau penerbit. Karena itu, simpan catatan kecil tiap kali memakai AI."
+        "Kalimat “dibantu AI” tidak memberi tahu pembaca apa-apa. Pernyataan yang baik menjawab lima hal: pekerjaan apa yang dibantu AI, alat apa yang dipakai, apa yang kamu periksa, apa yang kamu ubah sendiri, dan siapa yang bertanggung jawab. Anthropic menyebutnya pernyataan ketekunan, semacam “bagian metode” untuk kerja bersama AI.",
+        "Panduan gaya APA banyak dipakai di dunia akademik. APA menyarankan pernyataan kontribusi berisi tanggal pemakaian, permintaan yang diajukan, bagian tulisan yang memuat keluaran AI, dan cara ide dari AI dipakai. Pernyataan itu baru wajib bila pengajar atau institusi memintanya. Karena itu, simpan catatan kecil tiap kali memakai AI."
       ]
     },
     {
       "judul": "Menghormati karya orang lain",
       "paragraf": [
-        "AI menyusun teks dari pola. Ia bisa menghasilkan kalimat yang mirip tulisan orang lain tanpa menunjukkan asalnya, dan ia biasanya tidak bisa menyebut sumbernya dengan benar. Jadi menjaga agar hasilnya orisinal tetap tugasmu.",
-        "Beberapa kebiasaan membantu: jangan menempelkan karya orang lain secara utuh lalu meminta AI “menulis ulang” untuk diaku sebagai milikmu; bila ide atau data berasal dari orang tertentu, sebutkan orangnya; cek izin atau lisensi sebelum memakai gambar, musik, atau tulisan; dan tanyakan pemilik karya bila kamu ragu. Aturan hak cipta berbeda antarnegara dan masih berkembang. Pelajaran ini bukan nasihat hukum; untuk urusan hukum, tanya pihak berwenang atau ahlinya."
+        "AI menyusun teks dari pola. Ia bisa menghasilkan kalimat yang mirip tulisan orang lain tanpa menunjukkan asalnya, dan biasanya tidak bisa menyebut sumber dengan benar. Menjaga orisinalitas tetap tugasmu.",
+        "Beberapa kebiasaan membantu: jangan menempelkan karya orang lain utuh lalu meminta AI “menulis ulang” untuk diaku sebagai milikmu; sebutkan asal ide atau data; cek izin atau lisensi gambar, musik, dan tulisan; tanyakan pemilik karya bila ragu. Panduan Dikti 2024 menyebut plagiarisme sebagai persoalan etis. Aturan hak cipta berbeda antarnegara dan masih berkembang. Pelajaran ini bukan nasihat hukum; tanyakan pihak berwenang atau ahlinya."
       ]
     },
     {
@@ -47,56 +47,120 @@
     {
       "judul": "Kapan tidak perlu pernyataan panjang, dan kapan jangan mengandalkan AI",
       "paragraf": [
-        "Tidak semua pemakaian butuh pernyataan resmi. Memeriksa ejaan di catatan pribadi atau menanyakan ide nama acara untuk dirimu sendiri biasanya cukup tanpa catatan. APA, misalnya, menyatakan fitur AI bawaan pengolah kata tidak perlu disitasi. Makin besar peran AI, makin banyak orang terdampak, dan makin tinggi taruhannya, makin perlu kamu terbuka.",
-        "Bila tempatmu melarang AI untuk tugas tertentu, patuhi larangan itu. Jangan jadikan AI satu-satunya dasar untuk urusan hukum, kesehatan, atau uang; tanyakan ke pihak yang berwenang."
+        "Tidak semua pemakaian butuh pernyataan resmi. Memeriksa ejaan di catatan pribadi atau menanyakan ide nama acara untuk diri sendiri biasanya cukup tanpa catatan. APA, misalnya, menyatakan fitur AI bawaan pengolah kata umumnya tidak perlu disitasi. Makin besar peran AI, makin banyak orang terdampak, dan makin tinggi taruhannya, makin perlu kamu terbuka.",
+        "Bila tempatmu melarang AI untuk tugas tertentu, patuhi larangan itu. Untuk urusan hukum, kesehatan, atau uang, anggap jawaban AI sebagai bahan awal. Keputusannya ada pada pihak yang berwenang."
       ]
     }
   ],
   "contoh": {
     "judul": "Contoh berpasangan (cerita fiktif)",
-    "teks": "Raka, tokoh fiktif, menulis proposal kegiatan karang taruna dengan bantuan chatbot. Versi kurang baik: ia menempelkan proposal milik karang taruna lain dengan perintah “tulis ulang supaya beda”, lalu mengirim hasilnya tanpa kabar ke siapa pun. Versi baik: ia menulis kerangkanya sendiri, memakai chatbot untuk merapikan bahasa, mencocokkan angka dengan catatan kas, lalu menambah catatan kaki: “Bahasa bagian latar belakang dirapikan dengan chatbot AI; angka dan rencana kegiatan saya periksa dan tulis sendiri; saya bertanggung jawab atas isi proposal.” Ia juga menyebut karang taruna lain sebagai sumber ide jadwal. Bedanya: versi baik menyebut peran AI dengan spesifik, memeriksa hasilnya, dan menyebut asal ide orang lain."
+    "teks": "Raka, tokoh fiktif, menulis proposal kegiatan karang taruna dengan bantuan chatbot. Versi kurang baik: ia menempelkan proposal milik karang taruna lain dengan perintah “tulis ulang supaya beda”, lalu mengirim hasilnya tanpa kabar ke siapa pun. Versi baik: ia menulis kerangkanya sendiri, memakai chatbot untuk merapikan bahasa, mencocokkan angka dengan catatan kas, lalu menambah catatan kaki: “Bahasa bagian latar belakang dirapikan dengan chatbot AI; angka dan rencana kegiatan saya periksa dan tulis sendiri; saya bertanggung jawab atas isi proposal.” Ia juga menyebut karang taruna lain sebagai sumber ide jadwal. Bedanya: versi baik menyebut peran AI dengan spesifik, memeriksa hasil, dan menyebut asal ide."
   },
   "latihan": {
-    "petunjuk": "Kerjakan di chatbot AI mana pun, dengan bahan karanganmu sendiri tanpa data pribadi. Tahap 1 (coba): minta AI merapikan satu paragraf buatanmu, lalu tulis lima hal: bantuannya apa, alatnya apa, apa yang kamu periksa, apa yang kamu ubah, siapa yang bertanggung jawab. Tahap 2 (perbaiki): ubah catatan itu menjadi dua kalimat pernyataan, lalu tanyakan ke AI apa yang masih samar dan perbaiki bagian yang memang samar. Tahap 3 (bandingkan): bandingkan dengan “dibantu AI” saja, lalu putuskan siapa yang perlu menerima pernyataan itu di situasimu. Daftar periksa: (1) tanpa data pribadi; (2) lima unsur terjawab; (3) tidak ada klaim yang belum kamu lakukan; (4) penerima pernyataan jelas; (5) tanggung jawab akhir tertulis atas namamu."
+    "petunjuk": "Kerjakan di chatbot AI mana pun, dengan bahan karanganmu sendiri tanpa data pribadi. Tahap 1 (coba): minta AI merapikan satu paragraf buatanmu, lalu tulis lima hal: bantuannya apa, alatnya apa, apa yang kamu periksa, apa yang kamu ubah, siapa yang bertanggung jawab. Tahap 2 (perbaiki): ubah catatan itu menjadi dua kalimat pernyataan, lalu tanyakan ke AI bagian mana yang masih samar dan perbaiki. Tahap 3 (bandingkan): bandingkan dengan “dibantu AI” saja, lalu tulis ulang untuk dua penerima berbeda, misalnya dosen dan atasan. Daftar periksa: (1) tanpa data pribadi; (2) lima unsur terjawab; (3) tidak ada klaim yang belum kamu lakukan; (4) penerima pernyataan jelas; (5) tanggung jawab akhir tertulis atas namamu."
   },
   "cek": [
     {
       "tanya": "Mana pernyataan bantuan AI yang paling berguna bagi pembaca?",
       "opsi": [
-        "“Tulisan ini dibantu AI.”",
-        "“AI ikut berkontribusi, jadi mohon dimaklumi.”",
-        "“Chatbot AI merapikan bahasa bagian pendahuluan; saya memeriksa dan mengubah isi serta angkanya, dan saya bertanggung jawab atas hasilnya.”",
-        "“Seluruh isi benar karena dibuat AI.”"
+        "“Tulisan ini dibantu AI, jadi mohon dimaklumi bila ada kekurangan di bagian tertentu.”",
+        "“Chatbot AI merapikan bahasa pendahuluan; saya memeriksa dan mengubah isinya, dan saya bertanggung jawab.”",
+        "“Seluruh isi sudah dicek oleh AI sendiri, jadi pembaca tidak perlu lagi memeriksa angkanya.”",
+        "“Saya memakai teknologi terbaru dengan bijak, dan hasilnya sesuai harapan semua pihak terkait.”"
       ],
-      "benar": 2,
-      "jelas": "Pernyataan yang baik menyebut tugas, alat, pemeriksaan, perubahan, dan penanggung jawab. Opsi pertama dan kedua terlalu samar, opsi keempat keliru karena AI bisa salah."
+      "benar": 1,
+      "jelas": "Pernyataan yang baik menyebut tugas, alat, pemeriksaan, perubahan, dan penanggung jawab. Opsi pertama dan keempat terlalu samar; opsi ketiga keliru karena AI bisa salah."
     },
     {
       "tanya": "Kenapa kamu tetap perlu memeriksa apakah hasil AI mengambil dari karya orang lain?",
       "opsi": [
-        "Karena AI selalu menyalin kata demi kata dari satu orang",
-        "Karena AI menyusun teks dari pola dan biasanya tidak bisa menyebut sumbernya dengan benar, jadi kamu yang menyerahkan hasilnya",
-        "Karena pemeriksaan hanya perlu bila AI mengaku menyalin",
-        "Karena pernyataan bantuan AI otomatis melindungi dari keberatan pemilik karya"
+        "Karena AI selalu menyalin satu sumber kata demi kata, sehingga pembaca pasti mengenalinya",
+        "Karena pemeriksaan hanya perlu bila AI sendiri mengaku bahwa ia mengambil dari suatu sumber",
+        "Karena pernyataan bantuan AI yang ditulis rapi otomatis menjadi izin dari pemilik karya",
+        "Karena AI menyusun teks dari pola dan tidak andal menyebut sumber, jadi tanggung jawab ada padamu"
       ],
-      "benar": 1,
-      "jelas": "AI tidak menunjuk asalnya dengan andal, sehingga tanggung jawab ada padamu. Opsi pertama berlebihan, opsi ketiga keliru, opsi keempat salah karena pernyataan bukan izin."
+      "benar": 3,
+      "jelas": "AI tidak menunjuk asal teksnya dengan andal, jadi tanggung jawab ada padamu. Opsi pertama berlebihan, opsi kedua keliru, dan opsi ketiga salah karena pernyataan bukan izin."
     },
     {
       "tanya": "Bu Dian (tokoh fiktif) ingin memakai chatbot untuk draf surat ke klien, tetapi kantornya belum punya aturan AI. Langkah yang paling tepat?",
       "opsi": [
-        "Memakainya diam-diam karena belum ada larangan",
-        "Bertanya ke atasan atau pihak yang berwenang sebelum menyerahkan, lalu memeriksa isi surat dan menyebut bantuan AI bila diminta",
-        "Menyalin pernyataan dari internet agar terlihat resmi",
-        "Tidak pernah memakai AI lagi"
+        "Bertanya ke atasan sebelum menyerahkan, memeriksa isi surat, lalu menyebut bantuan AI sesuai jawabannya",
+        "Memakainya diam-diam karena kantor belum melarang, lalu mengaku hanya bila ada yang bertanya",
+        "Menyalin pernyataan bantuan AI dari internet supaya suratnya terlihat resmi dan lengkap",
+        "Berhenti memakai AI selamanya karena kantor belum punya aturan tertulis tentang hal itu"
       ],
-      "benar": 1,
-      "jelas": "Bertanya lebih dulu dan memeriksa hasil adalah kebiasaan yang jujur. Opsi pertama dan ketiga menutupi, opsi keempat berlebihan."
+      "benar": 0,
+      "jelas": "Bertanya lebih dulu dan memeriksa hasil adalah kebiasaan yang jujur. Opsi kedua menutupi sampai ketahuan, opsi ketiga memakai pernyataan generik, opsi keempat berlebihan."
     }
   ],
   "ringkasan": [
     "Tanyakan siapa yang perlu tahu peran AI dalam pekerjaanmu, dan bertanyalah sebelum menyerahkan bila aturannya belum jelas.",
     "Pernyataan yang baik spesifik: tugas, alat, pemeriksaan, perubahan, dan siapa yang bertanggung jawab; jangan menulis klaim yang belum kamu lakukan.",
     "AI tidak menunjuk sumber dengan andal, jadi kamu yang menjaga agar karya orang lain tidak terbawa tanpa sebutan atau izin."
-  ]
+  ],
+  "interaktif": {
+    "judul": "Latihan cepat: mana pernyataan atau langkah yang lebih jujur dan spesifik?",
+    "petunjuk": "Tidak ada chatbot sungguhan di sini. Untuk tiap situasi, pilih pernyataan atau langkah yang menurutmu lebih sesuai. Setelah memilih, kamu melihat alasannya. Lalu tulis pernyataanmu sendiri di chatbot AI mana pun dengan data karangan. Semua tokoh dan tempat di latihan ini fiktif.",
+    "pasangan": [
+      {
+        "skenario": "Raka (tokoh fiktif) selesai menulis proposal karang taruna. Chatbot hanya merapikan bahasa bagian latar belakang. Pernyataan mana yang lebih berguna bagi pengurus?",
+        "a": "Proposal ini dibantu AI.",
+        "b": "Bahasa bagian latar belakang dirapikan dengan chatbot AI. Angka anggaran saya cocokkan dengan catatan kas, dan dua kalimat tujuan saya tulis ulang sendiri. Saya bertanggung jawab atas isi proposal.",
+        "benar": "b",
+        "alasan": "Pernyataan B menyebut tugas, alat, pemeriksaan, perubahan, dan penanggung jawab. Pernyataan A benar tetapi tidak memberi tahu pengurus apa pun: bagian mana yang dibantu, apa yang diperiksa, dan siapa yang memegang hasilnya.",
+        "unsur": [
+          "tugas",
+          "alat",
+          "pemeriksaan",
+          "perubahan",
+          "penanggung jawab"
+        ]
+      },
+      {
+        "skenario": "Dina (tokoh fiktif) mahasiswa. Dosennya belum menyebut aturan pemakaian AI untuk esai minggu ini. Langkah mana yang lebih tepat?",
+        "a": "Mengirim pesan singkat ke dosen: “Bu, bolehkah saya memakai chatbot untuk merapikan bahasa esai? Bila boleh, bagaimana cara menyebutnya?” Lalu mengikuti jawabannya.",
+        "b": "Memakai chatbot untuk menulis esainya, menyerahkannya tanpa keterangan, dan baru menjelaskan bila nanti ditanya karena belum ada larangan tertulis.",
+        "benar": "a",
+        "alasan": "Belum ada aturan tertulis bukan berarti bebas. Bertanya sebelum menyerahkan menunjukkan itikad baik dan membuat Dina tahu apa yang perlu ia catat. Langkah B menunda kejujuran sampai ketahuan, saat kepercayaan paling mudah rusak.",
+        "unsur": [
+          "bertanya dulu",
+          "aturan tempatmu"
+        ]
+      },
+      {
+        "skenario": "Pak Hadi (tokoh fiktif) memakai chatbot untuk meringkas laporan 20 halaman. Ia baru memeriksa bagian satu dan tiga terhadap laporan asli. Pernyataan mana yang cocok dengan yang ia kerjakan?",
+        "a": "Ringkasan ini disusun chatbot AI. Seluruh isinya sudah saya periksa baris demi baris.",
+        "b": "Ringkasan ini disusun chatbot AI. Baru bagian satu dan tiga yang saya periksa terhadap laporan asli; sisanya belum, jadi jangan dijadikan dasar keputusan dulu.",
+        "benar": "b",
+        "alasan": "Pernyataan bantuan AI adalah klaim tentang caramu bekerja, jadi harus cocok dengan kenyataan. Pernyataan A mengaku lebih banyak daripada yang dilakukan. Pernyataan B jujur; langkah terbaik tetap memeriksa sisanya sebelum menyerahkan.",
+        "unsur": [
+          "pemeriksaan",
+          "klaim harus benar"
+        ]
+      },
+      {
+        "skenario": "Sari (tokoh fiktif) menemukan brosur lomba milik panitia lain yang jadwalnya bagus. Ia perlu membuat brosur lombanya sendiri. Langkah mana yang lebih tepat?",
+        "a": "Menulis kerangka brosur sendiri, memakai ide urutan jadwal dari brosur itu sambil menyebut asalnya, dan memakai chatbot hanya untuk merapikan bahasa.",
+        "b": "Menempelkan seluruh brosur itu ke chatbot dengan perintah “tulis ulang supaya tidak mirip”, lalu memakai hasilnya sebagai karya panitianya sendiri.",
+        "benar": "a",
+        "alasan": "Menyebut asal ide dan menulis sendiri kerangkanya menjaga rasa hormat kepada pembuat brosur. Langkah B memakai AI untuk menyamarkan karya orang lain, dan itu tetap pengambilan tanpa sebutan meski kalimatnya berbeda.",
+        "unsur": [
+          "sebut asal ide",
+          "karya orang lain"
+        ]
+      },
+      {
+        "skenario": "Tono (tokoh fiktif) memakai fitur AI bawaan pengolah kata hanya untuk memperbaiki ejaan di catatan rapat pribadinya. Tidak ada yang meminta catatan itu. Mana yang lebih masuk akal?",
+        "a": "Menambahkan paragraf pernyataan lima unsur di setiap catatan pribadinya, lengkap dengan tanggal dan semua permintaan yang ia ajukan.",
+        "b": "Tidak menulis pernyataan resmi karena perannya kecil dan catatannya untuk diri sendiri, lalu mengikuti aturan tempat kerjanya bila nanti ada yang mewajibkan.",
+        "benar": "b",
+        "alasan": "Tidak semua pemakaian butuh pernyataan panjang. Makin kecil peran AI dan makin sedikit orang terdampak, makin cukup tanpa catatan. Pernyataan lengkap berguna bila AI berperan besar, ada penerima yang menilai, atau aturan memintanya.",
+        "unsur": [
+          "besar kecilnya peran AI",
+          "siapa yang terdampak"
+        ]
+      }
+    ]
+  }
 }
